@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "site_id": "captain-20261224-buy-or-rent-2026",
+  "within_scope_groups": {},
+  "across_scope_groups": {},
+  "summary": {
+    "total_records": 17,
+    "records_parsed": 17,
+    "skipped_records": 0,
+    "present_titles": 17,
+    "absent_titles": 0,
+    "short_titles": 0,
+    "absent_or_short_titles": 0,
+    "within_scope_duplicate_groups": 0,
+    "across_scope_duplicate_groups": 0
+  }
+}

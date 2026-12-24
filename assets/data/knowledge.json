@@ -1,0 +1,2925 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 11,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/buying-versus-renting-a-home-in-the-uk/",
+   "title": "Is Buying Still Worth It in the UK in 2026?",
+   "description": "Buying is not automatically the financially superior choice in 2026.",
+   "word_count": 2821,
+   "section_count": 10,
+   "sections": [
+    {
+     "level": 2,
+     "text": "The £123 monthly gap is a cash-flow snapshot, not a verdict"
+    },
+    {
+     "level": 2,
+     "text": "Location and horizon decide more than the national average"
+    },
+    {
+     "level": 2,
+     "text": "The true cost of buying starts with interest, not the repayment"
+    },
+    {
+     "level": 2,
+     "text": "[Mortgage risk]({{ 'mortgage-risk/' | relative_url }}) in 2026: stress-test the payment, not the headline rate"
+    },
+    {
+     "level": 2,
+     "text": "Renting in 2026: stronger rights, but rent and supply risk remain"
+    },
+    {
+     "level": 2,
+     "text": "A practical decision framework for 2026"
+    },
+    {
+     "level": 2,
+     "text": "Three illustrative households"
+    },
+    {
+     "level": 2,
+     "text": "Common mistakes and when to get advice"
+    },
+    {
+     "level": 2,
+     "text": "Charts and decision tools that make the trade-off visible"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "reported_fact": 6,
+    "statement": 120,
+    "inference": 15,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/deposits-and-taxes/",
+   "title": "Can First Time Buyers Still Afford the Deposit in 2026?",
+   "description": "The cash needed at completion can matter more than the monthly mortgage payment, especially for first-time buyers.",
+   "word_count": 1977,
+   "section_count": 10,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The completion bill is bigger than the deposit"
+    },
+    {
+     "level": 2,
+     "text": "Deposit size changes the mortgage, not just the down payment"
+    },
+    {
+     "level": 2,
+     "text": "Stamp duty after April 2025: a lower threshold, a sharper cliff"
+    },
+    {
+     "level": 2,
+     "text": "Scotland, Wales and Northern Ireland answer differently"
+    },
+    {
+     "level": 2,
+     "text": "First-time buyer schemes help some buyers, not all"
+    },
+    {
+     "level": 2,
+     "text": "A worked completion budget and checklist"
+    },
+    {
+     "level": 2,
+     "text": "Why cutting stamp duty is not a simple fix"
+    },
+    {
+     "level": 2,
+     "text": "Visuals that make the completion bill visible"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 83,
+    "inference": 3,
+    "reported_fact": 6
+   }
+  },
+  {
+   "url": "/stamp-duty-cliff/",
+   "title": "Why the £500,000 stamp duty cliff hits first time buyers",
+   "description": "Crossing £500,000 removes first-time buyer stamp duty relief entirely, adding thousands to the cash needed on completion.",
+   "word_count": 1600,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The bill jumps by about £5,000 at £500,001"
+    },
+    {
+     "level": 2,
+     "text": "London and the South feel the cliff most"
+    },
+    {
+     "level": 2,
+     "text": "How reliable is the market evidence?"
+    },
+    {
+     "level": 2,
+     "text": "Treat £500,000 as a negotiation boundary"
+    },
+    {
+     "level": 2,
+     "text": "What would change the assessment"
+    },
+    {
+     "level": 2,
+     "text": "One chart makes the cliff visible"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 62,
+    "inference": 8,
+    "reported_fact": 5
+   }
+  },
+  {
+   "url": "/mortgage-risk/",
+   "title": "Can Your Household Survive a Two Point Rate Rise?",
+   "description": "A mortgage that works at today's rate can become unaffordable after a remortgage or a base-rate rise.",
+   "word_count": 2225,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "A two-point shock is about £300 a month on a typical loan"
+    },
+    {
+     "level": 2,
+     "text": "2026 showed how quickly the rate path can turn"
+    },
+    {
+     "level": 2,
+     "text": "Fixed, tracker and term-length trade-offs"
+    },
+    {
+     "level": 2,
+     "text": "Stress-testing repayments and remortgage dates"
+    },
+    {
+     "level": 2,
+     "text": "Negative equity and forced-sale risk"
+    },
+    {
+     "level": 2,
+     "text": "Five questions that decide fixed versus tracker"
+    },
+    {
+     "level": 2,
+     "text": "Visuals that make the shock legible"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 96,
+    "inference": 14,
+    "reported_fact": 6,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/can-your-payment-survive-the-2026/",
+   "title": "Can Your Payment Survive the 2026 Remortgage Cliff?",
+   "description": "Almost a million five-year fixes taken out in 2021 are ending in 2026, leaving borrowers to weigh higher fixed rates, trackers and cash buffers.",
+   "word_count": 1664,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Start six months out: four choices, one deadline"
+    },
+    {
+     "level": 2,
+     "text": "The 2021 cohort: a cliff edge, not a single date"
+    },
+    {
+     "level": 2,
+     "text": "Fix or track at the cliff edge"
+    },
+    {
+     "level": 2,
+     "text": "Stress-test the payment, not the headline rate"
+    },
+    {
+     "level": 2,
+     "text": "Cash buffers and forced-sale risk"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 69,
+    "reported_fact": 2,
+    "inference": 10
+   }
+  },
+  {
+   "url": "/regional-gaps/",
+   "title": "Where Does Buying Still Beat Renting in 2026?",
+   "description": "The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland.",
+   "word_count": 1457,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What the 2026 regional evidence actually shows"
+    },
+    {
+     "level": 2,
+     "text": "London versus the North and Midlands: the yield gap explained"
+    },
+    {
+     "level": 2,
+     "text": "Scotland, Wales and Northern Ireland: rules that break a single national comparison"
+    },
+    {
+     "level": 2,
+     "text": "Local price-to-rent and price-change evidence: what is missing"
+    },
+    {
+     "level": 2,
+     "text": "What this means for a household deciding in 2026"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 46,
+    "reported_fact": 3,
+    "inference": 3,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/in-scotland-do-rent-increase-rules-make/",
+   "title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
+   "description": "Scotland's rent-increase rules change how fast the renting side of the break-even grows, and whether buying's edge depends on staying put.",
+   "word_count": 1642,
+   "section_count": 5,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "How Scotland's rent-increase rules work in 2026"
+    },
+    {
+     "level": 2,
+     "text": "What predictable rent rises do to the renting side of break-even"
+    },
+    {
+     "level": 2,
+     "text": "Land and Buildings Transaction Tax, tenancy security and the case for buying in Scotland"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 58,
+    "inference": 4,
+    "reported_fact": 3
+   }
+  },
+  {
+   "url": "/renting-rights/",
+   "title": "How Secure Is Renting Across the UK in 2026?",
+   "description": "Renting in 2026 is shaped by different tenancy, rent-review and deposit rules in each UK nation.",
+   "word_count": 1431,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "England’s no-fault eviction ban changed the default"
+    },
+    {
+     "level": 2,
+     "text": "Notice periods and [joint tenancies]({{ 'joint-tenancies/' | relative_url }}) are where security is tested"
+    },
+    {
+     "level": 2,
+     "text": "Rent increases, deposits and landlord duties: what is settled"
+    },
+    {
+     "level": 2,
+     "text": "Scotland, Wales and Northern Ireland are separate regimes"
+    },
+    {
+     "level": 2,
+     "text": "What this means for a 2026 buy-or-rent decision"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 56,
+    "reported_fact": 5,
+    "speculation": 3,
+    "inference": 5
+   }
+  },
+  {
+   "url": "/joint-tenancies/",
+   "title": "One Tenant Leaves: Can One Notice End Your English Tenancy?",
+   "description": "One joint tenant's notice can end the tenancy for everyone, so sharers need to know how the rule works before signing.",
+   "word_count": 1411,
+   "section_count": 6,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What the rule changed, and what it did not"
+    },
+    {
+     "level": 2,
+     "text": "Joint and several liability makes the exposure uneven"
+    },
+    {
+     "level": 2,
+     "text": "Awareness is low, but turnover data do not show a revolving door"
+    },
+    {
+     "level": 2,
+     "text": "What sharers can do before signing"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 57,
+    "inference": 2,
+    "reported_fact": 5
+   }
+  },
+  {
+   "url": "/true-costs/",
+   "title": "What Does Buying Really Cost Beyond the Mortgage?",
+   "description": "Monthly repayments hide maintenance, fees and lost interest, so break-even depends on how long you stay.",
+   "word_count": 2065,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Mortgage interest versus rent: the payment is not the price"
+    },
+    {
+     "level": 2,
+     "text": "Maintenance, insurance and transaction costs: the bills that decide the margin"
+    },
+    {
+     "level": 2,
+     "text": "Break-even timeline and [deposit opportunity cost]({{ 'if-you-invest-the-deposit-instead/' | relative_url }})"
+    },
+    {
+     "level": 2,
+     "text": "What the 2026 UK backdrop changes"
+    },
+    {
+     "level": 2,
+     "text": "Why credible calculators give different break-even years"
+    },
+    {
+     "level": 2,
+     "text": "Putting the break-even test to work"
+    },
+    {
+     "level": 2,
+     "text": "Common errors that move the answer"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 77,
+    "inference": 9,
+    "disputed": 2,
+    "reported_fact": 3
+   }
+  },
+  {
+   "url": "/if-you-invest-the-deposit-instead/",
+   "title": "If You Invest the Deposit Instead, Does Renting Win?",
+   "description": "Assumptions about what a renter earns on the deposit can move UK break-even from roughly six years to more than a decade.",
+   "word_count": 1818,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What a deposit could realistically earn in 2026"
+    },
+    {
+     "level": 3,
+     "text": "What £30,000 becomes over ten years"
+    },
+    {
+     "level": 2,
+     "text": "How the mechanism moves the break-even"
+    },
+    {
+     "level": 2,
+     "text": "Why calculators disagree: 4% versus 7% and the renter who spends the gap"
+    },
+    {
+     "level": 2,
+     "text": "Stress-testing the assumption: tax, inflation, withdrawal timing and forced moves"
+    },
+    {
+     "level": 2,
+     "text": "When buying still wins—and when renting wins"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 66,
+    "inference": 12,
+    "reported_fact": 2,
+    "speculation": 3
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "It puts average monthly rent at £1,547 against a £1,670 repayment on a new mortgage, using an average asking price of £373,971, a 20% deposit, a 30-year term and a two-year fixed rate of 5.35% .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Mortgage rates had climbed from 4.24% in February to 5.35% by April, which shows how quickly the arithmetic can move .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Zoopla’s December 2026 rental report puts the average rent for a new let at £1,354 a month—£39 more than a year earlier, or £468 more a year—and says rental growth accelerated from 1.6% in February to 3% in October .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Zoopla’s index covers new lets only, so it should not be treated as the same measure as a broad average rent .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Reported data: the April 2026 repayment and rent snapshot , the London rent and price figures , and Zoopla’s new-let data .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Forecasts: Zoopla expects average new-let rents to rise by 3.5% in 2027 and pass £1,400 a month, with higher mortgage rates keeping would-be buyers in the rental market and supply shrinking .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Assumptions: the 20% deposit, 30-year term and 5.35% rate in the national example ; a consumer comparison also illustrates its case with 3% house-price growth .",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "It is an 80% loan-to-value illustration, not a minimum deposit rule .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "London had the highest average rent in the figures reviewed here, at £2,273 a month, while average house prices in London fell by 1.7% in the 12 months to January 2026 according to one London-focused summary of ONS data .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "In parts of the North, Scotland and the Midlands, by contrast, buying can beat renting by hundreds of pounds a month .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "HouseCheckup’s 2026 comparison describes buying as a trade: you exchange flexibility and liquid savings for a leveraged, maintenance-hungry asset, and pay a large non-recoverable transaction cost for the privilege .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "That trade can work if you stay long enough to amortise the costs and are not forced to sell at the wrong moment; it goes badly if a job change, relationship change or financial shock forces a sale .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "A study of first-time buyers in Britain from 1975 to 2011 disaggregated returns by eleven regions and noted how little rigorous research had measured the pure financial returns from buying versus renting .",
+   "modality": "reported_fact",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Using the April 2026 example, a £373,971 home with a 20% deposit means a mortgage of about £299,177 .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "In the first year, roughly £15,900 of the £20,000 paid goes on interest and only about £4,150 reduces the loan .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "One consumer comparison suggests budgeting 1–2% of property value a year for maintenance, which on a £373,971 home would be £3,740 to £7,480 .",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "The 1–2% rule is a blunt planning assumption, not a prediction, but it is a useful reminder that boilers, roofs and decoration do not wait for a convenient year .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "So are estate-agent and legal costs when you sell .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "A buyer who has to sell during a downturn can turn a temporary price fall into a permanent loss .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "London prices fell 1.7% in the year to January 2026 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "On the same £299,177 loan over 30 years, a half-percentage-point rise adds roughly £90–£95 a month; a full point adds about £190; a two-point rise adds close to £400 .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "The Resolution Foundation’s 2026 Living Wage calculation starts from what families need to get by, which is a better prompt to build a full household budget than to rely on a repayment-to-income ratio alone .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "In 2026, England’s Renters’ Rights Act and Scotland’s rent-control measures are among the live changes landlords and tenants have to track; a landlord briefing published in 2026 brings together the Act, Scottish rent-cap material and English Housing Survey context .",
+   "modality": "reported_fact",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "A comparative review of tenancy terms across the four UK nations confirms that there is no single UK rulebook .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "In England, the Renters’ Rights Act is the main reform to follow; in Scotland, rent-review and rent-control rules have been an active policy issue .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Zoopla’s December 2026 report expects new-let rents to rise by 3.5% in 2027, with average rents passing £1,400 a month, while higher mortgage rates keep some would-be buyers renting and supply remains tight .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Buying can provide security and control, but it also makes those changes more expensive to execute .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "A deposit that uses every liquid pound leaves you exposed to a boiler failure or a lost job .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Renting is not “throwing money away” if it preserves the option to move and keeps your savings liquid .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Average London rent is £2,273 a month, and London prices fell 1.7% in the year to January 2026 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "In parts of the North, Scotland and the Midlands, buying can beat renting by hundreds of pounds a month .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "On the April 2026 figures, the buyer pays £123 more a month than the renter before ownership costs, but reduces the loan by about £4,150 in year one .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Add maintenance of 1–2% of value and the early cash position is worse .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "The buyer’s case rests on staying long enough for principal repayment and any price growth to outweigh those costs, and on being able to resist a forced sale .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "That ignores maintenance, insurance, service charges, purchase tax, legal costs, selling costs and the opportunity cost of the deposit .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "A second is treating the 20% deposit in a national example as a rule, or assuming a lender will accept a borrower just because the deposit is large .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Access to mortgages and tenancies is not evenly distributed, and a 2026 financial inclusion monitor highlights who is most likely to be excluded .",
+   "modality": "inference",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Assuming 3% house-price growth as a fact rather than an assumption .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/buying-versus-renting-a-home-in-the-uk/",
+   "text": "Treating the Renters’ Rights Act or Scottish rent controls as if the same rules apply across the UK .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "In England and Northern Ireland, first-time buyer relief now covers the first £300,000 of a home, with 5% on the portion from £300,000 to £500,000 and no relief above £500,000 .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "That changed in April 2025, when the nil-rate threshold fell from £425,000 to £300,000 .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Scotland's relief is capped at a £175,000 nil band, while Wales has no first-time buyer relief .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "A 2026 cost guide puts the extra costs beyond the deposit typically at £2,500–£12,000, and more for leasehold flats or additional properties .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Lenders and solicitors will ask for proof of funds covering both the deposit and these fees before completion .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "For a first-time buyer, one 2026 breakdown lists conveyancing at roughly £850–£1,500, searches at £250–£450, a survey at £150–£1,500, and a mortgage product fee of £0–£999 or more, before removals, insurance and Land Registry costs .",
+   "modality": "inference",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "On the average first-time buyer property of around £227,000 used in that guide, all-in upfront costs beyond the deposit typically add £3,000–£6,000 .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "In England and Northern Ireland, first-time buyers pay no SDLT up to £300,000 and 5% on the portion from £300,000 to £500,000 .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Those standard bands are 0% up to £125,000, 2% from £125,000 to £250,000, 5% from £250,000 to £925,000, 10% from £925,000 to £1.5m, and 12% above that .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Each rate applies only to the part of the price inside its band .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Just above £500,000, the relief disappears and standard rates apply, producing a jump of several thousand pounds .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "HMRC figures disclosed through a freedom-of-information request found that the average SDLT paid by first-time buyer relief claimants who had a liable transaction in 2024–25 was £4,073 .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "A separate estate-agency analysis reported that 30% of first-time buyers in England bought above £300,000 in 2026, the highest proportion on record and double the share a decade earlier; in London, 78% bought above £300,000 and the average bill was put at £12,690 .",
+   "modality": "reported_fact",
+   "markers": [
+    8,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "| Nation | Purchase tax | First-time buyer position in 2026 | |---|---|---| | England | SDLT | No SDLT up to £300,000; 5% from £300,000 to £500,000; no relief above £500,000 | | --- | --- | --- | | Northern Ireland | SDLT | Same first-time buyer relief as England | | --- | --- | --- | | Scotland | LBTT | First-time buyer relief raises the nil band to £175,000, worth up to £600 | | Wales | LTT | No first-time buyer relief |",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "For Scotland, the £600 figure is the maximum saving from the higher nil band; standard LBTT bands still apply above it .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "For Wales, first-time buyers pay LTT under the standard residential bands, with no equivalent relief .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "In all four nations, the rates are banded, so only the portion of the price within each band is taxed at that rate .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "If you already own a property, additional-property surcharges and different relief rules can apply, so the first-time buyer tables should not be used without checking your own position .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "The Resolution Foundation says that on paper it would halve the deposit needed and cut lenders' income requirements by 18% .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "The typical price cap is one-third higher than the average first-time buyer price, and in 71% of areas a family would need a higher income to buy a Your First Home property at the cap than the average-priced first-time buyer home .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "The Resolution Foundation concludes that the scheme will help few families who could not already buy .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Take a first-time buyer home at £227,000, the average used in one 2026 guide .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Add £3,000–£6,000 for fees beyond the deposit, and the 5% buyer needs roughly £14,350–£17,350 in cash at completion, while the 10% buyer needs roughly £25,700–£28,700 .",
+   "modality": "inference",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "In England or Northern Ireland, a £227,000 first-time purchase would pay no SDLT under the £300,000 threshold .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "At £310,000, the 5% deposit rises to £15,500 and SDLT adds £500—5% of the £10,000 above £300,000 .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "England and Northern Ireland use SDLT, Scotland uses LBTT, and Wales uses LTT; the first-time buyer reliefs are not the same .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Relief stops rather than tapering, so a purchase just above the threshold can cost several thousand pounds more .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Conveyancing, searches, survey, mortgage fee, removals, insurance and Land Registry charges belong in the cash plan, not in a separate “later” budget .",
+   "modality": "statement",
+   "markers": [
+    4,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "A boiler repair or income shock after completion is exactly when a buyer has least room to absorb it .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Lenders may require a letter for a gift, and scheme properties have eligibility and price-cap rules .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "A detailed simulation of the English housing market estimated that abolishing stamp duty for main homes would cost £9–11 billion a year in lost revenue while making almost no difference to house prices, rents or people's ability to buy .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deposits-and-taxes/",
+   "text": "Earlier analysis of a temporary stamp duty cut argued that it would help keep prices high and make it harder for first-time buyers to get on the ladder .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "At £500,000 a qualifying first-time buyer pays £10,000 in Stamp Duty Land Tax (SDLT); at £500,001, first-time buyer relief is withdrawn completely and the bill rises to £15,000.05 .",
+   "modality": "statement",
+   "markers": [
+    4,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "Confidence in the tax arithmetic and legal rule is high because it comes from HMRC and published rates .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "A qualifying buyer pays nothing on the first £300,000, then 5% on the portion from £300,000 to £500,000 .",
+   "modality": "statement",
+   "markers": [
+    4,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "Standard bands are 0% up to £125,000, 2% from £125,000 to £250,000, 5% from £250,000 to £925,000, 10% from £925,000 to £1.5m and 12% above that, with each rate charged only on the part of the price in that band .",
+   "modality": "statement",
+   "markers": [
+    4,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "The buyer still pays 5% on the £200,000 above £300,000, which is £10,000 .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "Moving from £505,000 to below £500,000 can save more than the price reduction alone once the tax change is counted: a £6,000 reduction in price can produce a saving of £11,000 or more in total cash for a qualifying buyer .",
+   "modality": "reported_fact",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "HM Land Registry provisional data put the average London first-time buyer price at £466,851 in July 2026 .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "An analysis by Connells Group reported that 30% of first-time buyers in England bought above £300,000 in 2026, the highest proportion on record, and that 78% of London first-time buyers did so .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "It also put the average stamp duty bill for first-time buyers in London at £12,690 .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "A consumer analysis of HM Land Registry data also reports 4,541 sales at exactly £500,000, a pattern consistent with buyers bunching at or below the threshold .",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "The statutory rule is unambiguous: relief is available only for purchases of £500,000 or less .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "The tax jump is large—about £5,000 at the boundary—and it falls due at completion, when buyers are already cash-constrained .",
+   "modality": "inference",
+   "markers": [
+    4,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "The London figures suggest many first-time buyers are operating near or above the cliff .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "Sellers and estate agents know the threshold exists, so some buyers negotiate below it rather than paying the cliff .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "The market evidence on who actually crosses the line is thinner than the tax evidence: the Connells figures are an estate-agency analysis, and the exact-£500,000 sales count comes from a consumer data review rather than an official publication .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "The Treasury has looked at replacing stamp duty with a property tax on sales above £500,000 , and Zoopla has called for the 5% SDLT band to be raised to £500,000 .",
+   "modality": "statement",
+   "markers": [
+    3,
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "At £500,001 with the same deposit percentage, the deposit is about £50,000 and SDLT is £15,000, so the requirement is about £65,000 .",
+   "modality": "inference",
+   "markers": [
+    4,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "This £500,000 cliff applies to SDLT in England and Northern Ireland; Scotland and Wales use different purchase taxes and reliefs .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "Relief requires qualifying first-time status and intended occupation as the only or main home; shared ownership can have separate SDLT rules .",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "A purchase at £510,000 costs £5,500 more in SDLT than one at £500,000, as well as £10,000 more in price .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "A reduction from just above £500,000 to £500,000 can save about £5,000 in tax and the price reduction on top .",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "Your First Home and other first-time buyer schemes have property and price-cap conditions; the stamp duty bill still needs to be modelled separately .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "The Treasury’s review of a property tax on sales above £500,000 is a signal of possible future change, not a current rule .",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "Zoopla’s proposal to raise the 5% band to £500,000 would reduce transaction costs for buyers in southern England, but it is a proposal rather than policy .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "The risk became concrete in 2026: nearly 971,105 five-year fixes taken out in 2021 were due to renew, many from sub-2% deals .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "Trackers looked cheaper than fixes in May, but only if rates did not rise ; by autumn, cheap fixes were being pulled .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "That matters for the 2021 cohort, because many five-year fixes opened then carried rates below 2% .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "December 2025 to January 2026: The Bank of England cut Bank Rate to 3.75%, and FCA data obtained by Compare the Market showed 971,105 five-year fixed products opened in 2021 were due to renew .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "The average of the lowest five-year remortgage rates across ten major lenders was 3.89% in January .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "February 2026: One broker guide described Bank Rate as held at 3.75% and put the number of homeowners reaching the end of fixed deals in 2026 at 1.8 million .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "May 2026: The Guardian reported that trackers looked much cheaper than fixed deals, provided interest rates did not rise, while some experts warned of increases later in the year .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "October 2026: The Sun reported that the number of fixed-rate deals under 5% had collapsed from 1,494 to nine in weeks, and that around 700,000 fixes were due to expire before Christmas .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "December 2026: Consumer guides put Bank Rate at 4% .",
+   "modality": "statement",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "The 3.89% figure was an average of the lowest rates advertised by ten lenders, not what every remortgaging household would be offered .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "In late 2023, with Bank Rate held at 5.25%, average fixed rates had only just fallen below 6% .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "In 2024, mortgage rates were creeping up again and borrowers were again weighing whether to lock in or track .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "By November 2026, first-time buyer guides still framed the same three-way menu: fixed, tracker or variable .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "Fixed-rate deal: The rate is fixed for the deal period, typically two to ten years .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "Early repayment charges (ERCs) are commonly around 1–5% of the loan during the fixed period, often tiered .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "Tracker: The rate is Bank Rate plus a stated margin, such as “Bank Rate + 0.74%” .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "When Bank Rate changes, the tracker rate usually changes from the start of the next month .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "Lifetime trackers often have no ERC, while time-limited “penalty trackers” may .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "Trackers are often marketed on a lower initial rate than a comparable fix , but the borrower carries the risk of every increase.",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "Discount variable or SVR: A discount deal charges the lender’s SVR minus a set percentage for a period; because the SVR can change at the lender’s discretion, the discount is less transparent than a tracker .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "After a fix ends, the loan normally reverts to the SVR unless the borrower switches .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "A borrower who cannot remortgage may revert to the SVR after the fix ends .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "A 2025 US Treasury working paper found that mortgage rate shocks affected house prices more in cities where more borrowers had high debt burdens, consistent with credit constraints and price frictions .",
+   "modality": "inference",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mortgage-risk/",
+   "text": "The US evidence on high-debt areas suggests these risks can cluster rather than cancel out .",
+   "modality": "inference",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Around 971,000 households are estimated to roll off a cheap fix in 2026, many from five-year deals agreed in 2021 .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "L&C Mortgages' analysis, reported by Housing News, puts the average five-year remortgage rate at 5.16% in November 2026, against 1.30% in November 2021, and calculates a £407 monthly increase—£4,884 a year—on a £200,000 25-year repayment mortgage .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Lenders typically write to borrowers three to six months before a fixed deal ends .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Lenders signed up to the government's Mortgage Charter agreed to let borrowers lock in a new deal up to six months ahead , and offers are usually valid for three to six months .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "It can complete in days and usually involves less legal and valuation work than switching lender .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "It is the dominant route: UK Finance estimates £279bn of product transfers in 2026 against £80bn of remortgaging to a new lender .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Switching lender typically takes 8–12 weeks and can cost £300–£1,000 in valuation and legal fees, although some deals offer free legals .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "It may access a better rate, but affordability, loan-to-value and credit checks can limit the options .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "L&C calculates that a 0.25 percentage-point Bank Rate rise would add about £28 a month on its £200,000 example .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "It is not a fixed deal and can be several percentage points above a new fix or tracker .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "The roughly 971,000 figure is a projection for households reaching the end of a fixed deal in 2026, with the 2021 five-year vintage at the centre of the wave .",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "UK Finance expects around 1.8 million fixed deals to end in 2026 in total, including two-year fixes taken out in 2024 .",
+   "modality": "statement",
+   "markers": [
+    4,
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Bank Rate was held at 3.75% on 30 July 2026 and stood at 4% by December .",
+   "modality": "statement",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "L&C's analysis shows the average five-year fixed remortgage rate among ten leading lenders climbing from 1.30% in November 2021 to 5.16% in November 2026 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Borrowers with less equity fared worse: the average two-year fix at 95% loan-to-value rose from 2.84% to 5.75% over the same period .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "The average two-year remortgage rate was 5.13%, almost identical to the average five-year rate of 5.16% .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "A full percentage point would add roughly £120 a month on the same £200,000 loan, and a two-point rise about £246 .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Early repayment charges may also make it costly to leave a fix early .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "The decision changes when you replace “can I pay the new rate?” with “can I pay the new rate after a shock?” Work through the following tests using your own balance, remaining term and loan-to-value, because the payment depends on all three .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Include the product fee, valuation, legal costs and any early repayment charge .",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "A 0.25-point rise is about £28 a month on the L&C example; a one-point rise is about £120 .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Payment-shock and remortgage-savings calculators are useful for comparing scenarios, but they are indicative and depend on the rate, fee and term assumptions entered .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "If the value falls, loan-to-value rises and a new-lender remortgage becomes harder, leaving a product transfer as the practical route .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "A product transfer may still be available, but it may not be the most competitive rate .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "MoneyWise UK advises comparing product transfers and remortgages and checking Mortgage Charter options before missing a payment .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-your-payment-survive-the-2026/",
+   "text": "Waiting until the fix ends can leave the borrower on the standard variable rate .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "The clearest regional pattern in the available evidence runs between London and the South East, where high property values and tighter rental yields make ownership economics harder, and northern England and parts of the Midlands, where lower entry prices and steadier rental demand make the landlord case easier .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "First, outcomes vary sharply by region and are becoming more pronounced through 2026, with property values, rental yields and local economic fundamentals pulling in different directions , .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "Second, growth is geographically concentrated: Zoopla research cited in one 2026 regional analysis found that around half of UK homes increased in value during 2025, but growth was heavily concentrated in specific regions while others saw little or no movement .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "Third, landlord confidence is stronger in northern regions and parts of the Midlands than in London and the South East, where higher property values and tighter yield margins are prompting some owners to reconsider their portfolios or look at emerging commuter towns .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "The same analysis notes that landlords are prioritising areas with stronger rental growth potential and less regulatory pressure, which suggests regional differences are now being driven as much by local market conditions as by national interest rates .",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "A tighter yield, as reported in London and the South East , means rent is low relative to property values.",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "In northern regions and parts of the Midlands, the evidence points the other way: relatively stable rental demand and more affordable entry prices .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "None of the three 2026 sources offers that granularity, and two of them are explicitly written for landlords and brokers rather than tenants or first-time buyers , .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "In London and the South East, where values are high and yields tight , a renter with a short or uncertain stay has a stronger case for waiting and keeping the deposit liquid, especially if local price growth has been flat.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "In northern England and parts of the Midlands, where entry prices are lower and rental demand steadier , buying can be more competitive on a long horizon, but only after local maintenance, insurance and transaction costs are included.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "If around half of UK homes rose in value during 2025 while others saw little or no movement , then a buyer in a flat local market is taking on transaction costs and mortgage interest without the price-growth offset that a national model might assume.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "A landlord cannot raise rent more than once every 12 months, must give at least three months' notice using the official notice, and the tenant can challenge the increase through Rent Service Scotland , .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "There is currently no statutory cap on the size of an increase because no Rent Control Area has been designated, even though the Housing (Scotland) Act 2025 created the framework for them , .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "What applies now (2026): one increase per 12-month period, three months' notice on the prescribed form, and a right to challenge through Rent Service Scotland , .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "The 2025 Act allows Rent Control Areas with a cap of CPI plus 1% up to a 6% maximum, but no area has been designated, and the most significant adjudication changes are not due until April 2027 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "The rules sit inside Private Residential Tenancies (PRTs), the open-ended tenancy regime created by the Private Housing (Tenancies) (Scotland) Act 2016 .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "For a rent increase, the landlord must wait at least 12 months between increases, give the tenant at least three months' notice, and use the official rent-increase notice rather than an informal letter or email .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "A tenant who thinks the proposed increase is unjustified can challenge it through Rent Service Scotland, which is the adjudication route rather than a simple cap .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "It gives Scottish Ministers power to designate local Rent Control Areas and sets the cap formula at CPI plus 1%, subject to a 6% maximum, with exemptions for new-build, build-to-rent, mid-market and long-vacant properties .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "None of that has practical effect yet because no Rent Control Area has been designated , .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "The Act received Royal Assent on 6 November 2025 and its provisions are being switched on in stages: some are already in force, some were activated in October 2026, and the most significant changes to rent adjudication are not live until April 2027 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "From 1 April 2026, local councils also gained statutory powers to collect rental data directly from landlords and tenants within their boundaries .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "A limit of one increase every 12 months, with three months' notice, removes the risk of repeated mid-year rises and gives a tenant a known window in which to plan, move or challenge .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "The challenge route through Rent Service Scotland can test an increase, but it is not a cap and does not guarantee the tenant's preferred figure , .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "PRTs are open-ended, and the rent-increase rules constrain both the frequency and the notice period for increases .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "The renter's distinctive risks are also unchanged: rent can still rise once a year in Scotland, there is no cap in force outside a designated Rent Control Area, and the 2026–2027 changes to adjudication are not yet fully live , .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "The most consequential policy change would be the designation of Rent Control Areas with the CPI-plus-1%, 6%-maximum cap actually in force , .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/in-scotland-do-rent-increase-rules-make/",
+   "text": "The April 2027 adjudication changes are the other item to watch .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "The Renters’ Rights Act 2025 abolished section 21 “no-fault” evictions and converted assured shorthold tenancies into periodic tenancies .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "Scotland, Wales and Northern Ireland remain separate regimes: the Act is largely England-only, although specific anti-discrimination provisions extend to Scotland and Wales .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "The Act is being phased in, so not every provision was live on day one .",
+   "modality": "statement",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "The Renters’ Rights Act abolished section 21 notices and converted every existing AST in England on 30 April 2026 into an assured periodic tenancy .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "The Act also tightens the rules on rent increases, advance rent and bidding wars .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "That package is meant to give renters more ability to stay in their homes, build lives in their communities and avoid the risk of homelessness .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "Legislation.gov.uk records that the Act is updated only for changes in force by a particular date, and that some changes may be brought into force later .",
+   "modality": "speculation",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "The government published a phased implementation roadmap for the private rented sector .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "One government guide was written while the legislation was still a Bill and points readers to a separate current landlord guide .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "Under the new rules he was able to give two months’ notice and leave rather than being tied in for the full academic year .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "The BBC reported that students welcomed the freedom, while landlords warned of higher rents and harder letting .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "What changed is that the Act abolished the fixed-term AST that used to stop the rule operating during the fixed term, and it gave a longer notice period .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "On rent increases, the Act’s direction is clear: it tightens the rules compared with the previous regime .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "The same applies to advance rent and bidding wars, which the Act also addresses .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "Commentators note that renters gain more security and flexibility but may need to plan more carefully around moving, budgeting and maintaining the property .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "Savills notes that it is largely England-only, although specific anti-discrimination provisions extend to Scotland and Wales .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "It also does not apply to licences, holiday lets, company lets or tenancies where the rent exceeds £100,000 a year .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "Legal500 describes critical jurisdictional differences across the UK’s four nations .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "A landlord can still seek possession on statutory grounds, rent can still be reviewed under the applicable rules, and joint tenants face the one-out-all-out risk .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "England’s periodic tenancy rules do not answer a Scottish, Welsh or Northern Irish question .",
+   "modality": "statement",
+   "markers": [
+    3,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "In a joint tenancy, one tenant’s notice can end the whole arrangement .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "The Act tightens rent-increase rules, but the tenant still needs to know the timing and process .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "Some provisions were phased in, and the Act’s text records future changes .",
+   "modality": "statement",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "Student landlords warned of higher rents after the Act, but that is a prediction rather than settled evidence .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can now operate from the start of the tenancy rather than being held off by a fixed term .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "The practical risk is real but unevenly evidenced: a survey of nearly 700 people in co-living accommodation found 67% unaware of the rule , while early agency data suggests tenants overall are staying put rather than leaving more often .",
+   "modality": "inference",
+   "markers": [
+    4,
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "The rule that one joint tenant’s notice can end a periodic tenancy for all was confirmed by the House of Lords more than thirty years ago, with case law roots going back to 1830 .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "The Act’s contribution was to abolish the fixed-term assured shorthold tenancy (AST) that usually prevented the rule from operating during the fixed term, and to lengthen the notice period .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "A legal analysis of the reforms warns that housemates can now terminate a tenancy from the very start of the term, leaving joint tenants exposed to sudden, unwanted endings .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "The resulting notice period is commonly described as two months .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "A joint tenancy is one tenancy held by several people, not several tenancies stacked together .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "In Wales, occupation contracts use a different mechanism that makes adding and removing contract-holders easier .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "Each joint tenant is liable for the whole rent, not merely a share, so if one stops paying the landlord may pursue any of the others for the full amount .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "It also means a tenant who moves out remains liable while the tenancy continues, whatever private arrangement they made with the others; that agreement does not bind the landlord .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "It found that 67% were unaware that one housemate’s decision to leave could end their joint tenancy with about two months’ notice .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "Lomond’s quarterly report for July to September 2026—the first full quarter after the Act—found the number of homes returning to let in its South region was 55% lower than a year earlier, with falls of 10.9% in the North West and 14% in the Midlands .",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    6,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "The interpretation offered is that tenants no longer face a fixed-term renewal date prompting a stay-or-go decision, and many are choosing to stay rather than re-enter a competitive rental market .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "A separate survey by the campaign group Generation Rent, drawn from its supporters and without published polling detail, reported fewer evictions and said around half of those evicted were facing a landlord sale .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "These findings challenge the fear that the Act would create a “revolving door” of short tenancies .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "If it is joint, one tenant’s notice can end it for all .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "The commonly cited period is two months .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "A departing joint tenant can remain liable for the whole rent while the tenancy continues, and a private agreement among sharers does not bind the landlord .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/joint-tenancies/",
+   "text": "Most landlords and agents had to give tenants the official Renters’ Rights Act information sheet by 31 May 2026, with a potential fine of up to £7,000 for failure .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "In 2026, UK mortgage rates around 6% for a five-year fix and flat house-price growth make that horizon unusually sensitive to assumptions .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "One simplified UK model puts break-even at roughly three to seven years across £200,000–£400,000 price points ; a model using a higher investment return can push it to 12 years or make renting win over 30 .",
+   "modality": "inference",
+   "markers": [
+    1,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "A proper buy-versus-rent comparison needs at least a dozen cost streams; comparing the mortgage payment with the rent is dangerously incomplete .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "ONS private rents in the UK were up 3.8% over the year to September, according to one late-2026 summary .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "A common planning assumption is 1% of property value a year , but that is a blunt rule rather than a forecast: roofs, boilers and decoration do not arrive in convenient annual instalments, and one UK guide argues that maintenance reality is one of the costs most calculators omit .",
+   "modality": "disputed",
+   "markers": [
+    8,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "They are separate from the mortgage and can be substantial, yet they are easily missed in a simple rent-versus-mortgage comparison .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Buildings and home insurance are another owner cost; US-style models typically include home insurance alongside property tax, maintenance and homeowners’ association dues , and UK buyers should likewise add buildings cover rather than assume the mortgage is the only housing bill .",
+   "modality": "statement",
+   "markers": [
+    6,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "In England, standard Stamp Duty Land Tax starts at £125,000, with 2% on the portion from £125,000 to £250,000 and 5% on the portion from £250,000 to £925,000; first-time buyers have a higher zero-rate threshold .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Legal fees, surveys, valuations and moving costs sit on top of the tax, and estate-agent and legal costs arrive again when you sell .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "One model defines annual buying cost as mortgage interest plus tax, insurance and maintenance, adds the opportunity cost of the down payment, and compares that with rent growing annually; break-even is the first year cumulative buying cost falls below cumulative renting cost .",
+   "modality": "reported_fact",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Other models take a wealth approach: they simulate the buyer’s equity and the renter’s invested savings, then ask which path leaves more wealth at the chosen horizon .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "One UK calculator assumes a 4% return on the deposit ; another assumes 7%, citing a historic FTSE average .",
+   "modality": "statement",
+   "markers": [
+    8,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "A US model illustrates the sensitivity starkly: at a 4% investment return, buying breaks even at around year 12; at 6% or more, renting can win over the full 30 years .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "For a £300,000 home, a 10% deposit, a 4.5% mortgage over 25 years, 1% annual maintenance, a 4% deposit return and rent of £1,400 a month, one calculator estimates a £1,501 mortgage payment, a £101 monthly gap in favour of renting, and a break-even of about six years .",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "The same table estimates roughly three years at £200,000, five years at £250,000, seven years at £350,000 and six years at £400,000 .",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Many models assume the renter invests the down payment, the purchase costs and any monthly saving from renting .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "On the cost side, the average five-year fixed mortgage rate was 6.00% on 30 October according to Moneyfacts, and most economists expected Bank Rate to rise from 3.75% to 4% on 5 November .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "On the rent side, UK private rents were up 3.8% over the year to September , which makes renting more expensive over time and can shorten break-even.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "House prices were flat—Nationwide recorded 0.5% annual growth in October —which weakens the price-growth part of the buying case.",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "One UK long-term comparison argues that the conventional “renting is dead money” wisdom survived because it happened to be true for much of the past four decades, but that in 2025 the cost of buying had risen enough to make the financial case genuinely uncertain over medium-term horizons, particularly in expensive markets .",
+   "modality": "disputed",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "A buyer should stress-test the mortgage at a higher rate than the headline fix, rather than assume the 4.5% or 5% default in a calculator is the rate they will actually pay .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "One US calculator includes closing costs of 3% of the home price and insurance of 0.685% of value .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Another adds property tax, homeowners’ association dues and maintenance .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "A third assumes the renter invests the down payment and any monthly savings .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "A UK model uses a 4% return on the deposit and 1% maintenance , while another UK calculator uses a 7% FTSE-based return .",
+   "modality": "statement",
+   "markers": [
+    8,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Some tools present a net present cost analysis rather than a simple cumulative-cost comparison , and international indicators such as the OECD’s housing-cost measure track owning versus renting costs but are not a UK break-even calculation .",
+   "modality": "statement",
+   "markers": [
+    10,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "A national average hides the difference between a low-price market where buying can be cheaper each month and an expensive market where rent lagged prices .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Include the relevant property tax in your nation—England’s SDLT thresholds are one example —plus legal, survey, valuation and moving costs .",
+   "modality": "statement",
+   "markers": [
+    11,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Include maintenance, buildings insurance and service charges; do not rely on a 1% rule as if it were precise , .",
+   "modality": "statement",
+   "markers": [
+    8,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Estate-agent and legal costs on exit, plus a realistic return on the deposit, belong in the comparison .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "The most common error is comparing rent with the mortgage payment and stopping there .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "A second is treating a calculator’s maintenance, investment-return and price-growth assumptions as facts rather than editable inputs , .",
+   "modality": "statement",
+   "markers": [
+    8,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "A third is assuming the renter invests the difference; many do not, and the model’s result can flip if that assumption is removed .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/true-costs/",
+   "text": "Other traps include ignoring service charges and sale costs on flats , using one nation’s property-tax regime across the UK , treating a fixed-rate deal as fixed for the life of the loan , and using a national average when the local price-to-rent ratio is the variable that matters most .",
+   "modality": "statement",
+   "markers": [
+    2,
+    8,
+    12,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/if-you-invest-the-deposit-instead/",
+   "text": "Low return, long stay: a cash-like 3% return and a 10-year-plus stay leave buying competitive in many UK markets; simplified UK rules often put buying ahead after about five to seven years .",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/if-you-invest-the-deposit-instead/",
+   "text": "Renter spends the gap: if the deposit return is not actually earned, or the monthly saving is spent, the opportunity-cost argument collapses and buying looks stronger .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/if-you-invest-the-deposit-instead/",
+   "text": "The opportunity cost of a deposit is the return you give up by locking the money into property; it is not a payment to anyone, which is why it is so easily overlooked .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/if-you-invest-the-deposit-instead/",
+   "text": "Cash has the advantage of certainty, but inflation can erode it: one analysis found that after inflation, interest and fees, cash fell 40.5% in real terms over 20 years, while a diversified portfolio rose .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/if-you-invest-the-deposit-instead/",
+   "text": "UK households are already heavily weighted toward cash and house-price appreciation, which means many renters would not actually achieve a high investment return even if the arithmetic assumes one .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/if-you-invest-the-deposit-instead/",
+   "text": "The same £30,000 deposit can therefore produce different break-even answers depending on what the renter does with their cash flow, not just what the calculator says about markets .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/if-you-invest-the-deposit-instead/",
+   "text": "Simplified UK rules sometimes put buying ahead after five years or more, while also finding that renting is cheaper month-to-month in many local areas .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/if-you-invest-the-deposit-instead/",
+   "text": "Cash that earns 3% when inflation is 4% loses purchasing power; over 20 years, one analysis found cash fell 40.5% in real terms after inflation and fees, while a diversified portfolio rose .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/if-you-invest-the-deposit-instead/",
+   "text": "Simplified UK comparisons often put buying ahead over seven years or more outside the most expensive markets, while short-term monthly comparisons frequently favour renting .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  }
+ ]
+}

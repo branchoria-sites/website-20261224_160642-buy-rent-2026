@@ -1,0 +1,1212 @@
+{
+  "site_id": "captain-20261224-buy-or-rent-2026",
+  "status": "measured",
+  "pages_read": 17,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Buying_versus_rentin_b29a1f.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Is Buying Still Worth It in the UK in 2026?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The £123 monthly gap is a cash-flow snapshot, not a verdict",
+            "position": 654,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 11244,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 11389,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Location and horizon decide more than the national average",
+            "position": 13822,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The true cost of buying starts with interest, not the repayment",
+            "position": 20207,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mortgage risk in 2026: stress-test the payment, not the headline rate",
+            "position": 30364,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Renting in 2026: stronger rights, but rent and supply risk remain",
+            "position": 34970,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A practical decision framework for 2026",
+            "position": 41155,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Three illustrative households",
+            "position": 47181,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Common mistakes and when to get advice",
+            "position": 53959,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Charts and decision tools that make the trade-off visible",
+            "position": 60361,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 61408,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can First Time Buyers Still Afford the Deposit in 2026?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 925,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 5134,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5279,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The completion bill is bigger than the deposit",
+            "position": 6775,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Deposit size changes the mortgage, not just the down payment",
+            "position": 12193,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stamp duty after April 2025: a lower threshold, a sharper cliff",
+            "position": 13545,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Scotland, Wales and Northern Ireland answer differently",
+            "position": 23693,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "First-time buyer schemes help some buyers, not all",
+            "position": 33586,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A worked completion budget and checklist",
+            "position": 37526,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why cutting stamp duty is not a simple fix",
+            "position": 50323,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visuals that make the completion bill visible",
+            "position": 54860,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 56433,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Deposits and taxes: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Deposits and taxes",
+            "position": 40,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why the £500,000 stamp duty cliff hits first time buyers",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 848,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4384,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4529,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The bill jumps by about £5,000 at £500,001",
+            "position": 6036,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "London and the South feel the cliff most",
+            "position": 14401,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How reliable is the market evidence?",
+            "position": 20613,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Treat £500,000 as a negotiation boundary",
+            "position": 31620,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would change the assessment",
+            "position": 42451,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "One chart makes the cliff visible",
+            "position": 47757,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 49196,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Buying versus renting a home in the UK in 2026: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Buying versus renting a home in the UK in 2026",
+            "position": 68,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Your Household Survive a Two Point Rate Rise?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 924,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4573,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4718,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A two-point shock is about £300 a month on a typical loan",
+            "position": 6230,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "2026 showed how quickly the rate path can turn",
+            "position": 9662,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Fixed, tracker and term-length trade-offs",
+            "position": 23615,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stress-testing repayments and remortgage dates",
+            "position": 33561,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Negative equity and forced-sale risk",
+            "position": 39722,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Five questions that decide fixed versus tracker",
+            "position": 43892,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visuals that make the shock legible",
+            "position": 46226,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 47277,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Bill Tracker Notebook: Monthly Bill Payment Planner and Organizer for Financial",
+            "position": 52661,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Bill Tracker Notebook: Monthly Bill Payment Planner and Organizer for Financial",
+            "position": 57247,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Bill Payment Organizer: Bill and Expense Tracker | Monthly Bill Payment & Organi",
+            "position": 62596,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Monthly Bill Payment and Organizer : Financial Budgeting Logbook for Monthly Bil",
+            "position": 67917,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 72054,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Mortgage risk: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Mortgage risk",
+            "position": 35,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Your Payment Survive the 2026 Remortgage Cliff?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1049,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1194,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2660,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Start six months out: four choices, one deadline",
+            "position": 6883,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 2021 cohort: a cliff edge, not a single date",
+            "position": 17446,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Fix or track at the cliff edge",
+            "position": 28606,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stress-test the payment, not the headline rate",
+            "position": 33952,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Cash buffers and forced-sale risk",
+            "position": 41678,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 47568,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Where Does Buying Still Beat Renting in 2026?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 851,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 996,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2512,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the 2026 regional evidence actually shows",
+            "position": 5795,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "London versus the North and Midlands: the yield gap explained",
+            "position": 12395,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Scotland, Wales and Northern Ireland: rules that break a single national comparison",
+            "position": 17446,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Local price-to-rent and price-change evidence: what is missing",
+            "position": 19797,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What this means for a household deciding in 2026",
+            "position": 24708,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 29640,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Regional gaps: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Regional gaps",
+            "position": 35,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1072,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1217,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2647,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How Scotland's rent-increase rules work in 2026",
+            "position": 11270,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What predictable rent rises do to the renting side of break-even",
+            "position": 21445,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Land and Buildings Transaction Tax, tenancy security and the case for buying in Scotland",
+            "position": 29981,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 40244,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "1903: Map of Scotland Antique Framing Wall Print Xmas gift gifts Filler EB14",
+            "position": 46071,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Edinburgh Scotland Metro Style Transport Art Map Print A3 A4",
+            "position": 51502,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Physical Map of Scotland - Scottish Physical Wall Map, Poster of Scotland",
+            "position": 56945,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Scotland Fantasy Map Print, A3 A2 A1 Scottish Poster, Geeky Gift for him her",
+            "position": 62396,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 66639,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Secure Is Renting Across the UK in 2026?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 851,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 996,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2511,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "England’s no-fault eviction ban changed the default",
+            "position": 8746,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Notice periods and joint tenancies are where security is tested",
+            "position": 17440,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Rent increases, deposits and landlord duties: what is settled",
+            "position": 22273,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Scotland, Wales and Northern Ireland are separate regimes",
+            "position": 27470,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What this means for a 2026 buy-or-rent decision",
+            "position": 32955,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 44004,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Renting rights: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Renting rights",
+            "position": 36,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "One Tenant Leaves: Can One Notice End Your English Tenancy?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1041,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1186,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2662,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the rule changed, and what it did not",
+            "position": 9074,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Joint and several liability makes the exposure uneven",
+            "position": 17970,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Awareness is low, but turnover data do not show a revolving door",
+            "position": 22374,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What sharers can do before signing",
+            "position": 33189,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 41136,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 9,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What Does Buying Really Cost Beyond the Mortgage?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 652,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3877,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4022,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mortgage interest versus rent: the payment is not the price",
+            "position": 5486,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Maintenance, insurance and transaction costs: the bills that decide the margin",
+            "position": 9514,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Break-even timeline and deposit opportunity cost",
+            "position": 18465,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the 2026 UK backdrop changes",
+            "position": 27266,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why credible calculators give different break-even years",
+            "position": 32839,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Putting the break-even test to work",
+            "position": 40605,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Common errors that move the answer",
+            "position": 47837,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 56327,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "If You Invest the Deposit Instead, Does Renting Win?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 978,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1512,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1657,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a deposit could realistically earn in 2026",
+            "position": 6664,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "What £30,000 becomes over ten years",
+            "position": 12399,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the mechanism moves the break-even",
+            "position": 14510,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why calculators disagree: 4% versus 7% and the renter who spends the gap",
+            "position": 17639,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stress-testing the assumption: tax, inflation, withdrawal timing and forced moves",
+            "position": 22030,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "When buying still wins—and when renting wins",
+            "position": 25856,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 27986,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "True costs: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in True costs",
+            "position": 32,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

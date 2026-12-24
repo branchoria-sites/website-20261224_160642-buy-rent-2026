@@ -1,0 +1,58 @@
+{
+  "selection_strategy": "legacy-resolvers",
+  "ui_priority": "home-first",
+  "site_shape": {
+    "report_count": 11,
+    "max_level": 3,
+    "deep_report_count": 5,
+    "level_1_count": 1,
+    "level_counts": {
+      "1": 1,
+      "2": 5,
+      "3": 5
+    },
+    "max_children_any_node": 5,
+    "p90_children": 3,
+    "p90_topic_children": 5,
+    "avg_children": 1.67,
+    "primary_branch_count": 5,
+    "visible_nodes_depth_2": 6,
+    "visible_nodes_depth_3": 11,
+    "max_depth": 2,
+    "max_breadth": 5,
+    "breadth_by_depth": {
+      "0": 1,
+      "1": 5,
+      "2": 5
+    },
+    "p90_card_title_length": 24,
+    "p90_page_title_length": 43,
+    "root_density_tier": "balanced",
+    "top_branch_density_counts": {
+      "sparse": 0,
+      "balanced": 1,
+      "dense": 0,
+      "very-dense": 0
+    },
+    "long_card_title_branch_count": 0,
+    "p90_title_length": 24,
+    "long_title_branch_count": 0,
+    "single_root_tree": true,
+    "topic_labels": [
+      "Is Buying Still Worth It in the UK in 2026?"
+    ]
+  },
+  "selected": {
+    "site_visual_identity": "editorial-atlas",
+    "site_visual_identity_source": "remote_model",
+    "site_visual_identity_confidence": "high",
+    "visual_profile": "editorial",
+    "layout_archetype": "magazine",
+    "home_layout_mode": "vertical",
+    "auto_home_layout_mode": "cluster",
+    "hierarchy_viz_mode": "tree-diagram",
+    "palette": "forge-slate",
+    "motif": "horizon"
+  },
+  "candidates": []
+}

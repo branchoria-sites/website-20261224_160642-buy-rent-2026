@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://branchoria-sites.github.io/website-20261224_160642-buy-rent-2026/sitemap.xml

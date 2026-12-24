@@ -1,0 +1,362 @@
+{
+  "generated_at_utc": "2026-12-24T15:52:38.504196Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 11,
+    "pages_with_zero_infographics": 6,
+    "pages_review_recommended": 6,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 6
+    }
+  },
+  "pages": [
+    {
+      "basename": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_index",
+      "title": "Deposits and taxes: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_index",
+      "title": "Buying versus renting a home in the UK in 2026: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_index",
+      "title": "Mortgage risk: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_index",
+      "title": "Regional gaps: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_index",
+      "title": "Renting rights: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_index",
+      "title": "True costs: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f",
+      "title": "Is Buying Still Worth It in the UK in 2026?",
+      "infographic_count": 3,
+      "templates": [
+        "versus",
+        "prism",
+        "timeline_chain"
+      ],
+      "roles": [
+        "comparison",
+        "taxonomy",
+        "chronology"
+      ],
+      "titles": [
+        "Renting vs Buying Cost Trade offs",
+        "UK Property Ownership Cost Breakdown",
+        "Housing Decision Framework for 2026"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.1,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c",
+      "title": "Can First Time Buyers Still Afford the Deposit in 2026?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "tug_of_war",
+        "diverging_bars"
+      ],
+      "roles": [
+        "chronology",
+        "other",
+        "data"
+      ],
+      "titles": [
+        "First Time Buyer Completion Layers",
+        "Regional UK Purchase Tax Rules",
+        "LTV Tiers and Mortgage Rates"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de",
+      "title": "Why the £500,000 stamp duty cliff hits first time buyers",
+      "infographic_count": 3,
+      "templates": [
+        "diverging_bars",
+        "process_steps",
+        "timeline_chain"
+      ],
+      "roles": [
+        "data",
+        "process",
+        "chronology"
+      ],
+      "titles": [
+        "The £500,000 SDLT Cliff",
+        "Negotiating Near the Threshold",
+        "London Market SDLT Impact"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
+      "title": "Can Your Household Survive a Two Point Rate Rise?",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "grid_stats",
+        "quadrant"
+      ],
+      "roles": [
+        "process",
+        "data",
+        "comparison"
+      ],
+      "titles": [
+        "2026 Mortgage Renewal Time line",
+        "£250,000 Loan Rate Shock",
+        "Fixed vs Tracker Trade offs"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467",
+      "title": "Can Your Payment Survive the 2026 Remortgage Cliff?",
+      "infographic_count": 3,
+      "templates": [
+        "quadrant",
+        "timeline_staircase",
+        "timeline_horizon"
+      ],
+      "roles": [
+        "comparison",
+        "chronology",
+        "chronology"
+      ],
+      "titles": [
+        "Mortgage Renewal Options Comparison",
+        "Six Month Mortgage Stress Test",
+        "L&C 2026 Payment Projections"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
+      "title": "Where Does Buying Still Beat Renting in 2026?",
+      "infographic_count": 3,
+      "templates": [
+        "cards_grid",
+        "myth_facts",
+        "process_pipeline"
+      ],
+      "roles": [
+        "summary",
+        "myth_busting",
+        "process"
+      ],
+      "titles": [
+        "UK Regional Property Market Drivers",
+        "Rent versus Buy Decision Factors",
+        "Local Market Verification Checklist"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
+      "title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_snake",
+        "myth_facts",
+        "timeline_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "myth_busting",
+        "chronology"
+      ],
+      "titles": [
+        "Scotland's 2026 Rent Increase Process",
+        "LBTT and Scottish Property Risks",
+        "Housing (Scotland) Act 2025 Roadmap"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.111,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
+      "title": "How Secure Is Renting Across the UK in 2026?",
+      "infographic_count": 3,
+      "templates": [
+        "list_vertical",
+        "versus",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "summary",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "England's Renters’ Rights Act 2025 Changes",
+        "Scotland and Wales Tenancy Differences",
+        "Joint Tenancy and Deposit Checks"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+      "title": "One Tenant Leaves: Can One Notice End Your English Tenancy?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "fact_box_sidebar",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "summary"
+      ],
+      "titles": [
+        "Renters’ Rights Act Notice Flow",
+        "Tenant Awareness vs Market Data",
+        "Joint Tenancy Protection Checklist"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2",
+      "title": "What Does Buying Really Cost Beyond the Mortgage?",
+      "infographic_count": 3,
+      "templates": [
+        "tree_map",
+        "comparison_columns",
+        "process_chevrons"
+      ],
+      "roles": [
+        "taxonomy",
+        "comparison",
+        "process"
+      ],
+      "titles": [
+        "Hidden Ownership Costs Beyond Mortgages",
+        "2026 UK Buy vs Rent Comparison",
+        "Seven Steps for Break even Testing"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4",
+      "title": "If You Invest the Deposit Instead, Does Renting Win?",
+      "infographic_count": 3,
+      "templates": [
+        "pyramid_levels",
+        "cards_grid",
+        "venn"
+      ],
+      "roles": [
+        "taxonomy",
+        "summary",
+        "comparison"
+      ],
+      "titles": [
+        "Ten Year Deposit Growth Projections",
+        "Realistic Deposit Investment Bands",
+        "Rent vs Buy Decision Drivers"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

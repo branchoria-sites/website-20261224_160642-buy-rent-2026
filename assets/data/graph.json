@@ -1,0 +1,322 @@
+{
+ "nodes": [
+  {
+   "id": "/buying-versus-renting-a-home-in-the-uk/",
+   "label": "Is Buying Still Worth It in the UK in 2026?",
+   "kind": "page",
+   "words": 2821
+  },
+  {
+   "id": "/deposits-and-taxes/",
+   "label": "Can First Time Buyers Still Afford the Deposit in 2026?",
+   "kind": "page",
+   "words": 1977
+  },
+  {
+   "id": "/stamp-duty-cliff/",
+   "label": "Why the £500,000 stamp duty cliff hits first time buyers",
+   "kind": "page",
+   "words": 1600
+  },
+  {
+   "id": "/mortgage-risk/",
+   "label": "Can Your Household Survive a Two Point Rate Rise?",
+   "kind": "page",
+   "words": 2225
+  },
+  {
+   "id": "/can-your-payment-survive-the-2026/",
+   "label": "Can Your Payment Survive the 2026 Remortgage Cliff?",
+   "kind": "page",
+   "words": 1664
+  },
+  {
+   "id": "/regional-gaps/",
+   "label": "Where Does Buying Still Beat Renting in 2026?",
+   "kind": "page",
+   "words": 1457
+  },
+  {
+   "id": "/in-scotland-do-rent-increase-rules-make/",
+   "label": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
+   "kind": "page",
+   "words": 1642
+  },
+  {
+   "id": "/renting-rights/",
+   "label": "How Secure Is Renting Across the UK in 2026?",
+   "kind": "page",
+   "words": 1431
+  },
+  {
+   "id": "/joint-tenancies/",
+   "label": "One Tenant Leaves: Can One Notice End Your English Tenancy?",
+   "kind": "page",
+   "words": 1411
+  },
+  {
+   "id": "/true-costs/",
+   "label": "What Does Buying Really Cost Beyond the Mortgage?",
+   "kind": "page",
+   "words": 2065
+  },
+  {
+   "id": "/if-you-invest-the-deposit-instead/",
+   "label": "If You Invest the Deposit Instead, Does Renting Win?",
+   "kind": "page",
+   "words": 1818
+  }
+ ],
+ "edges": [
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "/deposits-and-taxes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "/renting-rights/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "/renting-rights/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "/can-your-payment-survive-the-2026/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "/deposits-and-taxes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "/joint-tenancies/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "/deposits-and-taxes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "/renting-rights/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "/deposits-and-taxes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "/stamp-duty-cliff/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "/deposits-and-taxes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "/renting-rights/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "/renting-rights/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "/deposits-and-taxes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "/joint-tenancies/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "/if-you-invest-the-deposit-instead/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "/renting-rights/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "/true-costs/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "/deposits-and-taxes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "/if-you-invest-the-deposit-instead/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "/renting-rights/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "/in-scotland-do-rent-increase-rules-make/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "/true-costs/",
+   "kind": "links_to"
+  }
+ ]
+}
