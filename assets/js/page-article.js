@@ -1013,49 +1013,6 @@
     });
   }
 
-  function createActionIcon(kind) {
-    if (kind === "download") {
-      return ""
-        + "<svg viewBox=\"0 0 24 24\" focusable=\"false\" aria-hidden=\"true\">"
-        + "<path d=\"M12 3v11\"></path>"
-        + "<path d=\"m7 11 5 5 5-5\"></path>"
-        + "<path d=\"M5 20h14\"></path>"
-        + "</svg>";
-    }
-    return ""
-      + "<svg viewBox=\"0 0 24 24\" focusable=\"false\" aria-hidden=\"true\">"
-      + "<path d=\"M15 8a3 3 0 1 0-2.83-4\"></path>"
-      + "<path d=\"M6 14a3 3 0 1 0 2.83 4\"></path>"
-      + "<path d=\"M18 21a3 3 0 1 0 0-6\"></path>"
-      + "<path d=\"m8.59 15.51 6.83 3.98\"></path>"
-      + "<path d=\"m15.41 4.51-6.82 3.98\"></path>"
-      + "</svg>";
-  }
-
-  function createActionButton(kind, label, options) {
-    var settings = options || {};
-    var button = document.createElement("button");
-    button.type = "button";
-    button.className = "page-action-button";
-    if (settings.iconOnly) {
-      button.classList.add("page-action-button-icon");
-    }
-    if (settings.title) {
-      button.title = settings.title;
-      button.setAttribute("aria-label", settings.title);
-    } else if (label) {
-      button.setAttribute("aria-label", label);
-    }
-    button.innerHTML = ""
-      + "<span class=\"page-action-icon\" aria-hidden=\"true\">"
-      + createActionIcon(kind)
-      + "</span>"
-      + "<span class=\"page-action-label\">"
-      + String(label || "")
-      + "</span>";
-    return button;
-  }
-
   function buildAssetSharePayload(assetData) {
     var fallbackTitle = String(document.title || "Infographic").trim();
     var label = String((assetData && assetData.label) || "").trim();
@@ -1197,7 +1154,6 @@
         image: imageNode,
         host: getImageActionHost(imageNode, article),
         url: assetUrl,
-        downloadName: getFileNameFromUrl(assetUrl, "image"),
         label: displayLabel
       });
     });
@@ -1221,8 +1177,7 @@
       image: heroImage,
       host: heroMedia,
       url: assetUrl,
-      downloadName: getFileNameFromUrl(assetUrl, "image"),
-          label: String(heroImage.getAttribute("alt") || document.title || "Page preview").trim()
+      label: String(heroImage.getAttribute("alt") || document.title || "Page preview").trim()
     };
   }
 
@@ -1862,18 +1817,38 @@
     if (!article) {
       return;
     }
-    var tables = article.querySelectorAll("table");
-    if (!tables.length) {
+    var candidates = article.querySelectorAll("table, figure, pre");
+    if (!candidates.length) {
       return;
     }
+    function isScrollable(node) {
+      if (node.scrollWidth <= node.clientWidth + 1) {
+        return false;
+      }
+      var style = window.getComputedStyle(node);
+      return style.overflowX === "auto" || style.overflowX === "scroll";
+    }
     function mark() {
-      for (var i = 0; i < tables.length; i += 1) {
-        var table = tables[i];
-        if (table.hasAttribute("tabindex")) {
+      for (var i = 0; i < candidates.length; i += 1) {
+        var node = candidates[i];
+        if (node.tagName === "TABLE") {
+          var table = node;
+          if (table.hasAttribute("tabindex")) {
+            continue;
+          }
+          if (table.scrollWidth > table.clientWidth + 1) {
+            table.setAttribute("tabindex", "0");
+          }
           continue;
         }
-        if (table.scrollWidth > table.clientWidth + 1) {
-          table.setAttribute("tabindex", "0");
+        if (isScrollable(node)) {
+          if (!node.hasAttribute("tabindex")) {
+            node.setAttribute("tabindex", "0");
+            node.setAttribute("data-scroll-region", "true");
+          }
+        } else if (node.getAttribute("data-scroll-region") === "true") {
+          node.removeAttribute("tabindex");
+          node.removeAttribute("data-scroll-region");
         }
       }
     }

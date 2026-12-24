@@ -4,67 +4,67 @@
    "id": "/buying-versus-renting-a-home-in-the-uk/",
    "label": "Is Buying Still Worth It in the UK in 2026?",
    "kind": "page",
-   "words": 2821
+   "words": 2870
   },
   {
    "id": "/deposits-and-taxes/",
    "label": "Can First Time Buyers Still Afford the Deposit in 2026?",
    "kind": "page",
-   "words": 1977
+   "words": 2026
   },
   {
    "id": "/stamp-duty-cliff/",
    "label": "Why the £500,000 stamp duty cliff hits first time buyers",
    "kind": "page",
-   "words": 1600
+   "words": 1649
   },
   {
    "id": "/mortgage-risk/",
    "label": "Can Your Household Survive a Two Point Rate Rise?",
    "kind": "page",
-   "words": 2225
+   "words": 2274
   },
   {
    "id": "/can-your-payment-survive-the-2026/",
    "label": "Can Your Payment Survive the 2026 Remortgage Cliff?",
    "kind": "page",
-   "words": 1664
+   "words": 1713
   },
   {
    "id": "/regional-gaps/",
    "label": "Where Does Buying Still Beat Renting in 2026?",
    "kind": "page",
-   "words": 1457
+   "words": 1506
   },
   {
    "id": "/in-scotland-do-rent-increase-rules-make/",
    "label": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
    "kind": "page",
-   "words": 1642
+   "words": 1691
   },
   {
    "id": "/renting-rights/",
    "label": "How Secure Is Renting Across the UK in 2026?",
    "kind": "page",
-   "words": 1431
+   "words": 1480
   },
   {
    "id": "/joint-tenancies/",
    "label": "One Tenant Leaves: Can One Notice End Your English Tenancy?",
    "kind": "page",
-   "words": 1411
+   "words": 1462
   },
   {
    "id": "/true-costs/",
    "label": "What Does Buying Really Cost Beyond the Mortgage?",
    "kind": "page",
-   "words": 2065
+   "words": 2114
   },
   {
    "id": "/if-you-invest-the-deposit-instead/",
    "label": "If You Invest the Deposit Instead, Does Renting Win?",
    "kind": "page",
-   "words": 1818
+   "words": 1867
   }
  ],
  "edges": [
@@ -240,7 +240,7 @@
   },
   {
    "source": "/joint-tenancies/",
-   "target": "/if-you-invest-the-deposit-instead/",
+   "target": "/in-scotland-do-rent-increase-rules-make/",
    "kind": "links_to"
   },
   {
@@ -250,17 +250,7 @@
   },
   {
    "source": "/joint-tenancies/",
-   "target": "/regional-gaps/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/joint-tenancies/",
    "target": "/renting-rights/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/joint-tenancies/",
-   "target": "/true-costs/",
    "kind": "links_to"
   },
   {

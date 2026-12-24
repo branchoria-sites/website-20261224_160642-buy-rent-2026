@@ -333,10 +333,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -488,8 +488,8 @@ next_link:
   permalink: /true-costs/
   short_title: True costs
   heading_title: What Does Buying Really Cost Beyond the Mortgage?
-date: '2026-12-24 15:50:57'
-last_modified_at: '2026-12-24 15:50:57'
+date: '2026-12-24 20:16:31'
+last_modified_at: '2026-12-24 20:16:31'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-overview-social-762d905afd.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-overview.webp
@@ -500,6 +500,19 @@ image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-ov
 share_hook: Renting in 2026 is shaped by different tenancy, rent-review and deposit rules in each UK nation.
 social_card_layout: image
 social_image_alt: Preview card for "How Secure Is Renting Across the UK in 2026?", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  key_facts:
+  - Identify the nation and tenancy type. England’s periodic tenancy rules do not answer a Scottish, Welsh or Northern Irish question.
+  - Read the notice terms before signing. In a joint tenancy, one tenant’s notice can end the whole arrangement.
+  - Check the rent-review procedure. The Act tightens rent-increase rules, but the tenant still needs to know the timing and process.
+  - Confirm deposit protection separately. Keep the scheme details and prescribed information; do not assume the Act replaces them.
+  - Check the commencement date. Some provisions were phased in, and the Act’s text records future changes.
+  - Treat landlord warnings as claims, not outcomes. Student landlords warned of higher rents after the Act, but that is a prediction rather than settled evidence.
+  summary: 'Since 1 May 2026, private renters in England have had a substantially different legal position from tenants elsewhere in the UK. The Renters’ Rights Act 2025 abolished section 21 “no-fault” evictions and converted assured shorthold tenancies into periodic tenancies. Scotland, Wales and Northern Ireland remain separate regimes: the Act is largely England-only, although specific anti-discrimination provisions extend…'
+  heading: Buying versus rentin renters rights tenan
+source_count: 8
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -538,7 +551,7 @@ Since 1 May 2026, private renters in England have had a substantially different 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
 
 ## England’s no-fault eviction ban changed the default {#englands-no-fault-eviction-ban-changed-the-default}
 
@@ -560,7 +573,7 @@ Joint tenancies carry a sharper risk. The “one out, all out” rule—where on
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 ## Rent increases, deposits and landlord duties: what is settled {#rent-increases-deposits-and-landlord-duties-what-is-settled}
 
@@ -582,7 +595,7 @@ For a buy-versus-rent comparison, this is more than legal detail. Two households
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## What this means for a 2026 buy-or-rent decision {#what-this-means-for-a-2026-buy-or-rent-decision}
 
@@ -605,11 +618,11 @@ For a first-time visitor, the bottom line is that 2026 renting is not one UK sys
 
 ## Endnotes {#endnotes}
 
-1. BBC, “Students like new tenancy freedoms - but landlords warn of higher rents.” [https://www.bbc.co.uk/news/articles/cqx29lnzr48po](https://www.bbc.co.uk/news/articles/cqx29lnzr48po) Accessed 23 December 2026.
-2. GOV.UK, “Guide to the Renters’ Rights Act.” [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act) Accessed 23 December 2026.
-3. Savills, “Renters’ Rights Act.” [https://www.savills.co.uk/landing-pages/landscope/rentersrightsactnovember2025.pdf](https://www.savills.co.uk/landing-pages/landscope/rentersrightsactnovember2025.pdf) Accessed 23 December 2026.
-4. GOV.UK, “Implementing the Renters’ Rights Act 2025: Our roadmap for reforming the private rented sector.” [https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector](https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector) Accessed 23 December 2026.
-5. HuffPost UK, “What The Renter’s Rights Act May Mean For Landlords And Tenants.” [https://www.huffingtonpost.co.uk/entry/renters-rights-act-rules-tenants-landlords\_uk\_69eb86ffe4b08330e41bf58f](https://www.huffingtonpost.co.uk/entry/renters-rights-act-rules-tenants-landlords_uk_69eb86ffe4b08330e41bf58f) Accessed 23 December 2026.
-6. Legislation.gov.uk, “Renters’ Rights Act 2025.” [https://www.legislation.gov.uk/ukpga/2025/26/contents](https://www.legislation.gov.uk/ukpga/2025/26/contents) Accessed 23 December 2026.
-7. LandlordZone, “Joint tenancies – what changed under the Renters’ Rights Act?” [https://www.landlordzone.co.uk/news/joint-tenancies---what-changed-under-the-renters-rights-act](https://www.landlordzone.co.uk/news/joint-tenancies---what-changed-under-the-renters-rights-act) Accessed 23 December 2026.
-8. Legal500, “Tenancy In England After The Renters’ Rights Act 2025.” [https://www.legal500.com/intelligence/united-kingdom/real-estate-and-construction/tenancy-in-england-after-the-renters-rights-act-2025](https://www.legal500.com/intelligence/united-kingdom/real-estate-and-construction/tenancy-in-england-after-the-renters-rights-act-2025) Accessed 23 December 2026.
+1.<a id="endnote-1"></a>BBC, “Students like new tenancy freedoms - but landlords warn of higher rents.” [https://www.bbc.co.uk/news/articles/cqx29lnzr48po](https://www.bbc.co.uk/news/articles/cqx29lnzr48po) Accessed 23 December 2026.
+2.<a id="endnote-2"></a>GOV.UK, “Guide to the Renters’ Rights Act.” [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act) Accessed 23 December 2026.
+3.<a id="endnote-3"></a>Savills, “Renters’ Rights Act.” [https://www.savills.co.uk/landing-pages/landscope/rentersrightsactnovember2025.pdf](https://www.savills.co.uk/landing-pages/landscope/rentersrightsactnovember2025.pdf) Accessed 23 December 2026.
+4.<a id="endnote-4"></a>GOV.UK, “Implementing the Renters’ Rights Act 2025: Our roadmap for reforming the private rented sector.” [https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector](https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector) Accessed 23 December 2026.
+5.<a id="endnote-5"></a>HuffPost UK, “What The Renter’s Rights Act May Mean For Landlords And Tenants.” [https://www.huffingtonpost.co.uk/entry/renters-rights-act-rules-tenants-landlords\_uk\_69eb86ffe4b08330e41bf58f](https://www.huffingtonpost.co.uk/entry/renters-rights-act-rules-tenants-landlords_uk_69eb86ffe4b08330e41bf58f) Accessed 23 December 2026.
+6.<a id="endnote-6"></a>Legislation.gov.uk, “Renters’ Rights Act 2025.” [https://www.legislation.gov.uk/ukpga/2025/26/contents](https://www.legislation.gov.uk/ukpga/2025/26/contents) Accessed 23 December 2026.
+7.<a id="endnote-7"></a>LandlordZone, “Joint tenancies – what changed under the Renters’ Rights Act?” [https://www.landlordzone.co.uk/news/joint-tenancies---what-changed-under-the-renters-rights-act](https://www.landlordzone.co.uk/news/joint-tenancies---what-changed-under-the-renters-rights-act) Accessed 23 December 2026.
+8.<a id="endnote-8"></a>Legal500, “Tenancy In England After The Renters’ Rights Act 2025.” [https://www.legal500.com/intelligence/united-kingdom/real-estate-and-construction/tenancy-in-england-after-the-renters-rights-act-2025](https://www.legal500.com/intelligence/united-kingdom/real-estate-and-construction/tenancy-in-england-after-the-renters-rights-act-2025) Accessed 23 December 2026.

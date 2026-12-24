@@ -1,0 +1,98 @@
+{
+  "pages": [
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Is Buying Still Worth It in the UK in 2026?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Can First Time Buyers Still Afford the Deposit in 2026?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Why the £500,000 stamp duty cliff hits first time buyers"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 2,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Can Your Household Survive a Two Point Rate Rise?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Can Your Payment Survive the 2026 Remortgage Cliff?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Where Does Buying Still Beat Renting in 2026?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "How Secure Is Renting Across the UK in 2026?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "One Tenant Leaves: Can One Notice End Your English Tenancy?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "What Does Buying Really Cost Beyond the Mortgage?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "If You Invest the Deposit Instead, Does Renting Win?"
+    }
+  ],
+  "role_counts": {
+    "overview": 11
+  },
+  "schema_version": 1,
+  "site": {
+    "archetype": "consumer_research",
+    "brief_chars": 1752,
+    "confidence": "medium",
+    "scores": {
+      "consumer_research": 8.0,
+      "decision": 5.800000000000001,
+      "educational": 0.0,
+      "historical": 2.0999999999999996
+    },
+    "source": "brief",
+    "workflow_config_found": true
+  }
+}

@@ -1239,8 +1239,6 @@
       "[tabindex]:not([tabindex='-1'])"
     ].join(",");
 
-    sidebar.setAttribute("role", "dialog");
-    sidebar.setAttribute("aria-modal", "true");
     sidebar.setAttribute("tabindex", "-1");
 
     var getFocusableNodes = function () {
@@ -1307,6 +1305,13 @@
       var drawerQueryMatches = Boolean(
         window.matchMedia && window.matchMedia(getArticleDrawerMediaQuery()).matches
       );
+      if (drawerQueryMatches && isOpen) {
+        sidebar.setAttribute("role", "dialog");
+        sidebar.setAttribute("aria-modal", "true");
+      } else {
+        sidebar.removeAttribute("role");
+        sidebar.removeAttribute("aria-modal");
+      }
       if (!drawerQueryMatches) {
         sidebar.removeAttribute("aria-hidden");
         return;

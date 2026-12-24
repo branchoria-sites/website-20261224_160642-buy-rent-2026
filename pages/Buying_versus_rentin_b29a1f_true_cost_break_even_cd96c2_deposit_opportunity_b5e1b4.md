@@ -334,10 +334,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -461,8 +461,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-24 15:51:12'
-last_modified_at: '2026-12-24 15:51:12'
+date: '2026-12-24 20:16:50'
+last_modified_at: '2026-12-24 20:16:50'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4-overview-social-56883f216b.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4-overview.webp
@@ -473,6 +473,18 @@ image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_de
 share_hook: What a deposit could realistically earn in 2026 UK savings and investments
 social_card_layout: image
 social_image_alt: Preview card for "If You Invest the Deposit Instead, Does Renting Win?", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  key_facts:
+  - 'Low return, long stay: a cash-like 3% return and a 10-year-plus stay leave buying competitive in many UK markets; simplified UK rules often put buying ahead after about five to seven years.'
+  - 'Higher return, flat prices: a 7% investment return against flat house prices makes the same deposit worth about £29,000 more after ten years, which can add several years to break-even.'
+  - 'Renter spends the gap: if the deposit return is not actually earned, or the monthly saving is spent, the opportunity-cost argument collapses and buying looks stronger.'
+  - 'Mixed savings and investments: a medium-term horizon might use a blend of cash, bonds and equities, with a return above cash but with the risk that the fund is lower when the deposit is needed.'
+  - 'Equity-heavy investing: historically higher expected returns come with volatility. A renter who may buy in three years cannot safely rely on a 7% annual return arriving on schedule.'
+  summary: 'If a renter genuinely invests the deposit and the monthly savings from renting, deposit opportunity cost can move the UK break-even from roughly five to seven years into double digits—or make buying lose over a full 30-year horizon. The mechanism is simple: a £30,000 deposit left invested at 3% becomes about £40,300 after ten years; at 7% it becomes about £59,000. That £18,700 gap is a real difference in wealth, not…'
+  heading: Buying versus rentin true cost break even deposit opportunity
+source_count: 5
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -535,7 +547,7 @@ UK households are already heavily weighted toward cash and house-price appreciat
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 ### What £30,000 becomes over ten years {#what-30000-becomes-over-ten-years}
 
@@ -567,7 +579,7 @@ Leverage is the buyer’s counterweight. On a £300,000 home with a 10% deposit,
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Why calculators disagree: 4% versus 7% and the renter who spends the gap {#why-calculators-disagree-4-versus-7-and-the-renter-who-spends-the-gap}
 
@@ -579,7 +591,7 @@ A fair comparison also needs both sides. A renter who invests the deposit but fa
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
 
 ## Stress-testing the assumption: tax, inflation, withdrawal timing and forced moves {#stress-testing-the-assumption-tax-inflation-withdrawal-timing-and-forced-moves}
 
@@ -609,12 +621,12 @@ The practical test is not “what return could I get on the deposit?” but “w
 
 ## Endnotes {#endnotes}
 
-1. The Opportunity Cost of a House Deposit Explained. [https://www.propertypassport.uk/guides/opportunity-cost-of-house-deposit-explained](https://www.propertypassport.uk/guides/opportunity-cost-of-house-deposit-explained) (accessed 24 December 2026).
-2. Rent vs Buy Calculator UK 2026: Break-Even & Savings. [https://www.moneymeister.co.uk/tools/rent-vs-buy-calculator](https://www.moneymeister.co.uk/tools/rent-vs-buy-calculator) (accessed 24 December 2026).
-3. Rent vs Buy UK 2026 \| Costs & Break-Even Guide. [https://mmdai.net/uk/rent-vs-buy-explained/](https://mmdai.net/uk/rent-vs-buy-explained/) (accessed 24 December 2026).
+1.<a id="endnote-1"></a>The Opportunity Cost of a House Deposit Explained. [https://www.propertypassport.uk/guides/opportunity-cost-of-house-deposit-explained](https://www.propertypassport.uk/guides/opportunity-cost-of-house-deposit-explained) (accessed 24 December 2026).
+2.<a id="endnote-2"></a>Rent vs Buy Calculator UK 2026: Break-Even & Savings. [https://www.moneymeister.co.uk/tools/rent-vs-buy-calculator](https://www.moneymeister.co.uk/tools/rent-vs-buy-calculator) (accessed 24 December 2026).
+3.<a id="endnote-3"></a>Rent vs Buy UK 2026 \| Costs & Break-Even Guide. [https://mmdai.net/uk/rent-vs-buy-explained/](https://mmdai.net/uk/rent-vs-buy-explained/) (accessed 24 December 2026).
 
 | --- | --- |
-4. The UK's savings opportunity \| J.P. Morgan Asset Management. [https://am.jpmorgan.com/gb/en/asset-management/adv/insights/market-insights/market-updates/the-uks-savings-opportunity/](https://am.jpmorgan.com/gb/en/asset-management/adv/insights/market-insights/market-updates/the-uks-savings-opportunity/) (accessed 24 December 2026).
+4.<a id="endnote-4"></a>The UK's savings opportunity \| J.P. Morgan Asset Management. [https://am.jpmorgan.com/gb/en/asset-management/adv/insights/market-insights/market-updates/the-uks-savings-opportunity/](https://am.jpmorgan.com/gb/en/asset-management/adv/insights/market-insights/market-updates/the-uks-savings-opportunity/) (accessed 24 December 2026).
 
 | --- | --- |
-5. The opportunity cost of holding cash \| Barclays. [https://home.barclays/insights/2026/02/Missed-Opportunity-Cost-Of-Cash/](https://home.barclays/insights/2026/02/Missed-Opportunity-Cost-Of-Cash/) (accessed 24 December 2026).
+5.<a id="endnote-5"></a>The opportunity cost of holding cash \| Barclays. [https://home.barclays/insights/2026/02/Missed-Opportunity-Cost-Of-Cash/](https://home.barclays/insights/2026/02/Missed-Opportunity-Cost-Of-Cash/) (accessed 24 December 2026).

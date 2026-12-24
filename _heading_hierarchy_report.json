@@ -49,43 +49,43 @@
           {
             "level": 2,
             "text": "Mortgage risk in 2026: stress-test the payment, not the headline rate",
-            "position": 30364,
+            "position": 30389,
             "id": null
           },
           {
             "level": 2,
             "text": "Renting in 2026: stronger rights, but rent and supply risk remain",
-            "position": 34970,
+            "position": 34995,
             "id": null
           },
           {
             "level": 2,
             "text": "A practical decision framework for 2026",
-            "position": 41155,
+            "position": 41180,
             "id": null
           },
           {
             "level": 2,
             "text": "Three illustrative households",
-            "position": 47181,
+            "position": 47231,
             "id": null
           },
           {
             "level": 2,
             "text": "Common mistakes and when to get advice",
-            "position": 53959,
+            "position": 54034,
             "id": null
           },
           {
             "level": 2,
             "text": "Charts and decision tools that make the trade-off visible",
-            "position": 60361,
+            "position": 60436,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 61408,
+            "position": 61483,
             "id": null
           }
         ],
@@ -154,37 +154,67 @@
           {
             "level": 2,
             "text": "Scotland, Wales and Northern Ireland answer differently",
-            "position": 23693,
+            "position": 23718,
             "id": null
           },
           {
             "level": 2,
             "text": "First-time buyer schemes help some buyers, not all",
-            "position": 33586,
+            "position": 33611,
             "id": null
           },
           {
             "level": 2,
             "text": "A worked completion budget and checklist",
-            "position": 37526,
+            "position": 37551,
             "id": null
           },
           {
             "level": 2,
             "text": "Why cutting stamp duty is not a simple fix",
-            "position": 50323,
+            "position": 50373,
             "id": null
           },
           {
             "level": 2,
             "text": "Visuals that make the completion bill visible",
-            "position": 54860,
+            "position": 54935,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 56879,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Rambo Movie Poster V2 - First Blood | Official Wall Art A4 A3",
+            "position": 62657,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "First Blood Rambo Newspaper Poster Print",
+            "position": 68022,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Oasis glossy poster print A4 - Celebrating the first 3 studio albums released.",
+            "position": 73052,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "FIRST COW ORIGINAL UK QUAD CINEMA FILM POSTER - DRAMA POSTERS",
+            "position": 77672,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 56433,
+            "position": 81902,
             "id": null
           }
         ],
@@ -197,7 +227,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 13,
+          "total_headings": 18,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -280,31 +310,61 @@
           {
             "level": 2,
             "text": "How reliable is the market evidence?",
-            "position": 20613,
+            "position": 20638,
             "id": null
           },
           {
             "level": 2,
             "text": "Treat £500,000 as a negotiation boundary",
-            "position": 31620,
+            "position": 31645,
             "id": null
           },
           {
             "level": 2,
             "text": "What would change the assessment",
-            "position": 42451,
+            "position": 42501,
             "id": null
           },
           {
             "level": 2,
             "text": "One chart makes the cliff visible",
-            "position": 47757,
+            "position": 47832,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 49642,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Our First Home Keyring Set Couple Gift New Home Housewarming Keychains",
+            "position": 55338,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Personalised First Home Keyrings, New Home Keyrings, House Keyrings Set",
+            "position": 60186,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Personalised Keyring - House Home Office - First New Home - Any Name - Black",
+            "position": 64300,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Pair of Personalised Our First Home Keyrings with Giftbox | New Home Gift | Hous",
+            "position": 68436,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 49196,
+            "position": 71780,
             "id": null
           }
         ],
@@ -317,7 +377,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 16,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -400,67 +460,67 @@
           {
             "level": 2,
             "text": "Fixed, tracker and term-length trade-offs",
-            "position": 23615,
+            "position": 23640,
             "id": null
           },
           {
             "level": 2,
             "text": "Stress-testing repayments and remortgage dates",
-            "position": 33561,
+            "position": 33586,
             "id": null
           },
           {
             "level": 2,
             "text": "Negative equity and forced-sale risk",
-            "position": 39722,
+            "position": 39772,
             "id": null
           },
           {
             "level": 2,
             "text": "Five questions that decide fixed versus tracker",
-            "position": 43892,
+            "position": 43967,
             "id": null
           },
           {
             "level": 2,
             "text": "Visuals that make the shock legible",
-            "position": 46226,
+            "position": 46301,
             "id": null
           },
           {
             "level": 2,
             "text": "Marketplace Samples",
-            "position": 47277,
+            "position": 47352,
             "id": "merchant-block-title"
           },
           {
             "level": 3,
             "text": "Bill Tracker Notebook: Monthly Bill Payment Planner and Organizer for Financial",
-            "position": 52661,
+            "position": 52736,
             "id": null
           },
           {
             "level": 3,
             "text": "Bill Tracker Notebook: Monthly Bill Payment Planner and Organizer for Financial",
-            "position": 57247,
+            "position": 57322,
             "id": null
           },
           {
             "level": 3,
             "text": "Bill Payment Organizer: Bill and Expense Tracker | Monthly Bill Payment & Organi",
-            "position": 62596,
+            "position": 62671,
             "id": null
           },
           {
             "level": 3,
             "text": "Monthly Bill Payment and Organizer : Financial Budgeting Logbook for Monthly Bil",
-            "position": 67917,
+            "position": 67992,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 72054,
+            "position": 72129,
             "id": null
           }
         ],
@@ -544,37 +604,67 @@
           {
             "level": 2,
             "text": "Start six months out: four choices, one deadline",
-            "position": 6883,
+            "position": 6908,
             "id": null
           },
           {
             "level": 2,
             "text": "The 2021 cohort: a cliff edge, not a single date",
-            "position": 17446,
+            "position": 17471,
             "id": null
           },
           {
             "level": 2,
             "text": "Fix or track at the cliff edge",
-            "position": 28606,
+            "position": 28656,
             "id": null
           },
           {
             "level": 2,
             "text": "Stress-test the payment, not the headline rate",
-            "position": 33952,
+            "position": 34002,
             "id": null
           },
           {
             "level": 2,
             "text": "Cash buffers and forced-sale risk",
-            "position": 41678,
+            "position": 41753,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 48014,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Best TV Series Posters Most Popular TV Shows Drama Poster Art Prints Wall Decor",
+            "position": 53810,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "TWO WEEKS IN SEPTEMBER Film Poster UK Quad Cinema Movie 40 x 30” Rare Original",
+            "position": 59239,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Horse Print Two Grey Horses Wall Art Equestrian Poster Framed Unframed A4 A3 A2",
+            "position": 64287,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Lock Stock & Two Smoking Barrels Original Quad Poster",
+            "position": 68890,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 47568,
+            "position": 73110,
             "id": null
           }
         ],
@@ -587,7 +677,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 10,
+          "total_headings": 15,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -625,37 +715,37 @@
           {
             "level": 2,
             "text": "What the 2026 regional evidence actually shows",
-            "position": 5795,
+            "position": 5820,
             "id": null
           },
           {
             "level": 2,
             "text": "London versus the North and Midlands: the yield gap explained",
-            "position": 12395,
+            "position": 12420,
             "id": null
           },
           {
             "level": 2,
             "text": "Scotland, Wales and Northern Ireland: rules that break a single national comparison",
-            "position": 17446,
+            "position": 17496,
             "id": null
           },
           {
             "level": 2,
             "text": "Local price-to-rent and price-change evidence: what is missing",
-            "position": 19797,
+            "position": 19847,
             "id": null
           },
           {
             "level": 2,
             "text": "What this means for a household deciding in 2026",
-            "position": 24708,
+            "position": 24783,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 29640,
+            "position": 29715,
             "id": null
           }
         ],
@@ -745,49 +835,49 @@
           {
             "level": 2,
             "text": "What predictable rent rises do to the renting side of break-even",
-            "position": 21445,
+            "position": 21470,
             "id": null
           },
           {
             "level": 2,
             "text": "Land and Buildings Transaction Tax, tenancy security and the case for buying in Scotland",
-            "position": 29981,
+            "position": 30031,
             "id": null
           },
           {
             "level": 2,
             "text": "Marketplace Samples",
-            "position": 40244,
+            "position": 40319,
             "id": "merchant-block-title"
           },
           {
             "level": 3,
             "text": "1903: Map of Scotland Antique Framing Wall Print Xmas gift gifts Filler EB14",
-            "position": 46071,
+            "position": 46146,
             "id": null
           },
           {
             "level": 3,
             "text": "Edinburgh Scotland Metro Style Transport Art Map Print A3 A4",
-            "position": 51502,
+            "position": 51577,
             "id": null
           },
           {
             "level": 3,
             "text": "Physical Map of Scotland - Scottish Physical Wall Map, Poster of Scotland",
-            "position": 56945,
+            "position": 57020,
             "id": null
           },
           {
             "level": 3,
             "text": "Scotland Fantasy Map Print, A3 A2 A1 Scottish Poster, Geeky Gift for him her",
-            "position": 62396,
+            "position": 62471,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 66639,
+            "position": 66714,
             "id": null
           }
         ],
@@ -838,37 +928,37 @@
           {
             "level": 2,
             "text": "England’s no-fault eviction ban changed the default",
-            "position": 8746,
+            "position": 8771,
             "id": null
           },
           {
             "level": 2,
             "text": "Notice periods and joint tenancies are where security is tested",
-            "position": 17440,
+            "position": 17465,
             "id": null
           },
           {
             "level": 2,
             "text": "Rent increases, deposits and landlord duties: what is settled",
-            "position": 22273,
+            "position": 22323,
             "id": null
           },
           {
             "level": 2,
             "text": "Scotland, Wales and Northern Ireland are separate regimes",
-            "position": 27470,
+            "position": 27520,
             "id": null
           },
           {
             "level": 2,
             "text": "What this means for a 2026 buy-or-rent decision",
-            "position": 32955,
+            "position": 33030,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 44004,
+            "position": 44079,
             "id": null
           }
         ],
@@ -946,37 +1036,37 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 2662,
+            "position": 2692,
             "id": null
           },
           {
             "level": 2,
             "text": "What the rule changed, and what it did not",
-            "position": 9074,
+            "position": 9104,
             "id": null
           },
           {
             "level": 2,
             "text": "Joint and several liability makes the exposure uneven",
-            "position": 17970,
+            "position": 18000,
             "id": null
           },
           {
             "level": 2,
             "text": "Awareness is low, but turnover data do not show a revolving door",
-            "position": 22374,
+            "position": 22429,
             "id": null
           },
           {
             "level": 2,
             "text": "What sharers can do before signing",
-            "position": 33189,
+            "position": 33269,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 41136,
+            "position": 41241,
             "id": null
           }
         ],
@@ -1039,37 +1129,37 @@
           {
             "level": 2,
             "text": "Break-even timeline and deposit opportunity cost",
-            "position": 18465,
+            "position": 18490,
             "id": null
           },
           {
             "level": 2,
             "text": "What the 2026 UK backdrop changes",
-            "position": 27266,
+            "position": 27291,
             "id": null
           },
           {
             "level": 2,
             "text": "Why credible calculators give different break-even years",
-            "position": 32839,
+            "position": 32864,
             "id": null
           },
           {
             "level": 2,
             "text": "Putting the break-even test to work",
-            "position": 40605,
+            "position": 40655,
             "id": null
           },
           {
             "level": 2,
             "text": "Common errors that move the answer",
-            "position": 47837,
+            "position": 47887,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 56327,
+            "position": 56402,
             "id": null
           }
         ],
@@ -1126,37 +1216,37 @@
           {
             "level": 3,
             "text": "What £30,000 becomes over ten years",
-            "position": 12399,
+            "position": 12424,
             "id": null
           },
           {
             "level": 2,
             "text": "How the mechanism moves the break-even",
-            "position": 14510,
+            "position": 14535,
             "id": null
           },
           {
             "level": 2,
             "text": "Why calculators disagree: 4% versus 7% and the renter who spends the gap",
-            "position": 17639,
+            "position": 17689,
             "id": null
           },
           {
             "level": 2,
             "text": "Stress-testing the assumption: tax, inflation, withdrawal timing and forced moves",
-            "position": 22030,
+            "position": 22105,
             "id": null
           },
           {
             "level": 2,
             "text": "When buying still wins—and when renting wins",
-            "position": 25856,
+            "position": 25931,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 27986,
+            "position": 28061,
             "id": null
           }
         ],

@@ -333,10 +333,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -488,8 +488,8 @@ prev_link:
   permalink: /renting-rights/
   short_title: Renting rights
   heading_title: How Secure Is Renting Across the UK in 2026?
-date: '2026-12-24 15:50:58'
-last_modified_at: '2026-12-24 15:50:58'
+date: '2026-12-24 20:16:35'
+last_modified_at: '2026-12-24 20:16:35'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-overview-social-0df49424c9.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-overview.webp
@@ -500,6 +500,12 @@ image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-ov
 share_hook: Monthly repayments hide maintenance, fees and lost interest, so break-even depends on how long you stay.
 social_card_layout: image
 social_image_alt: Preview card for "What Does Buying Really Cost Beyond the Mortgage?", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  summary: The true cost of buying a home in 2026 is not the monthly mortgage repayment. It is the interest that disappears, plus maintenance, buildings insurance, service charges, purchase and sale costs, and the return the deposit could have earned elsewhere. Break-even is the number of years you must stay for the cumulative unrecoverable cost of owning—after crediting equity and any price growth—to fall below the cost of…
+  heading: Buying versus rentin true cost break even
+source_count: 15
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -558,7 +564,7 @@ Those costs explain why buying is a bet on duration. A buyer pays a large entry 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 ## Break-even timeline and [deposit opportunity cost]({{ 'if-you-invest-the-deposit-instead/' | relative_url }})
 
@@ -588,7 +594,7 @@ That is why a single “break-even year” should be treated as a scenario, not 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Putting the break-even test to work {#putting-the-break-even-test-to-work}
 
@@ -616,22 +622,22 @@ Other traps include ignoring service charges and sale costs on flats<span class=
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 
-1. Rent vs Buy Calculator 2026 — True Break-Even & Cost Comparison. [https://rentingvsbuycalculator.com/](https://rentingvsbuycalculator.com/) (accessed 24 December 2026).
-2. Renting vs buying in 2026: the true monthly cost, break-even years and how the answer changes by region. [https://www.buyrentauction.com/guides/renting-vs-buying-2026](https://www.buyrentauction.com/guides/renting-vs-buying-2026) (accessed 24 December 2026).
-3. Rent vs Buy Calculator: Total Cost & Break-Even \| CalcWise. [https://www.calcwise.tools/calculators/rent-vs-buy](https://www.calcwise.tools/calculators/rent-vs-buy) (accessed 24 December 2026).
-4. Rent vs. Buy Calculator 2026 - Break-even & True Cost. [https://calcforu.com/en/rent-vs-buy-calculator](https://calcforu.com/en/rent-vs-buy-calculator) (accessed 24 December 2026).
-5. Rent vs Buy Calculator — Break-Even Year & True Cost \| FreeToolHub. [https://freetoolhub.org/rent-vs-buy-calculator/](https://freetoolhub.org/rent-vs-buy-calculator/) (accessed 24 December 2026).
-6. Rent vs Buy Calculator (Break-Even & Total Cost). [https://calculator.academy/rent-vs-buy-calculator/](https://calculator.academy/rent-vs-buy-calculator/) (accessed 24 December 2026).
-7. Renting vs Owning Long Term UK \| Break-Even Calculator \| Poqet. [https://poqet.io/renting-vs-owning-long-term-uk/](https://poqet.io/renting-vs-owning-long-term-uk/) (accessed 24 December 2026).
-8. UK Rent vs Buy Calculator · Is It Worth Buying? [https://ukfinancecalculator.co.uk/rent-vs-buy-calculator.html](https://ukfinancecalculator.co.uk/rent-vs-buy-calculator.html) (accessed 24 December 2026).
-9. Rent vs Buy Break-Even Calculator. [https://calculatorhub.com/tools/rent-vs-buy-breakeven-calculator/](https://calculatorhub.com/tools/rent-vs-buy-breakeven-calculator/) (accessed 24 December 2026).
-10. Figure 1.5. The cost of owning versus renting a home remains high. [https://statlinks.oecdcode.org/102014111P1G026.XLS](https://statlinks.oecdcode.org/102014111P1G026.XLS) (accessed 24 December 2026).
-11. Buy vs Rent Calculator — How to Compare the True Cost. [https://www.propertypassport.uk/guides/buy-vs-rent-calculator-how-to-compare-true-cost](https://www.propertypassport.uk/guides/buy-vs-rent-calculator-how-to-compare-true-cost) (accessed 24 December 2026).
-12. Rent vs Buy in the UK 2026: Calculate Your Break-Even Point. [https://www.cost-saver.co.uk/blog/rent-vs-buy-reality-mistakes-hidden-costs](https://www.cost-saver.co.uk/blog/rent-vs-buy-reality-mistakes-hidden-costs) (accessed 24 December 2026).
-13. Rent vs Buy Calculator — True Long-Term Cost Comparison 2026. [https://truevaluecalc.com/rent-vs-buy-calculator/](https://truevaluecalc.com/rent-vs-buy-calculator/) (accessed 24 December 2026).
-14. Rent vs Buy Calculator UK 2026 \| Compare. [https://ukcalculator.com/rent-vs-buy-calculator.html](https://ukcalculator.com/rent-vs-buy-calculator.html) (accessed 24 December 2026).
-15. Renting vs Buying a Home in 2026: Net Present Cost Analysis. [https://calchub.uk/compare/renting-vs-buying-2026/](https://calchub.uk/compare/renting-vs-buying-2026/) (accessed 24 December 2026).
+1.<a id="endnote-1"></a>Rent vs Buy Calculator 2026 — True Break-Even & Cost Comparison. [https://rentingvsbuycalculator.com/](https://rentingvsbuycalculator.com/) (accessed 24 December 2026).
+2.<a id="endnote-2"></a>Renting vs buying in 2026: the true monthly cost, break-even years and how the answer changes by region. [https://www.buyrentauction.com/guides/renting-vs-buying-2026](https://www.buyrentauction.com/guides/renting-vs-buying-2026) (accessed 24 December 2026).
+3.<a id="endnote-3"></a>Rent vs Buy Calculator: Total Cost & Break-Even \| CalcWise. [https://www.calcwise.tools/calculators/rent-vs-buy](https://www.calcwise.tools/calculators/rent-vs-buy) (accessed 24 December 2026).
+4.<a id="endnote-4"></a>Rent vs. Buy Calculator 2026 - Break-even & True Cost. [https://calcforu.com/en/rent-vs-buy-calculator](https://calcforu.com/en/rent-vs-buy-calculator) (accessed 24 December 2026).
+5.<a id="endnote-5"></a>Rent vs Buy Calculator — Break-Even Year & True Cost \| FreeToolHub. [https://freetoolhub.org/rent-vs-buy-calculator/](https://freetoolhub.org/rent-vs-buy-calculator/) (accessed 24 December 2026).
+6.<a id="endnote-6"></a>Rent vs Buy Calculator (Break-Even & Total Cost). [https://calculator.academy/rent-vs-buy-calculator/](https://calculator.academy/rent-vs-buy-calculator/) (accessed 24 December 2026).
+7.<a id="endnote-7"></a>Renting vs Owning Long Term UK \| Break-Even Calculator \| Poqet. [https://poqet.io/renting-vs-owning-long-term-uk/](https://poqet.io/renting-vs-owning-long-term-uk/) (accessed 24 December 2026).
+8.<a id="endnote-8"></a>UK Rent vs Buy Calculator · Is It Worth Buying? [https://ukfinancecalculator.co.uk/rent-vs-buy-calculator.html](https://ukfinancecalculator.co.uk/rent-vs-buy-calculator.html) (accessed 24 December 2026).
+9.<a id="endnote-9"></a>Rent vs Buy Break-Even Calculator. [https://calculatorhub.com/tools/rent-vs-buy-breakeven-calculator/](https://calculatorhub.com/tools/rent-vs-buy-breakeven-calculator/) (accessed 24 December 2026).
+10.<a id="endnote-10"></a>Figure 1.5. The cost of owning versus renting a home remains high. [https://statlinks.oecdcode.org/102014111P1G026.XLS](https://statlinks.oecdcode.org/102014111P1G026.XLS) (accessed 24 December 2026).
+11.<a id="endnote-11"></a>Buy vs Rent Calculator — How to Compare the True Cost. [https://www.propertypassport.uk/guides/buy-vs-rent-calculator-how-to-compare-true-cost](https://www.propertypassport.uk/guides/buy-vs-rent-calculator-how-to-compare-true-cost) (accessed 24 December 2026).
+12.<a id="endnote-12"></a>Rent vs Buy in the UK 2026: Calculate Your Break-Even Point. [https://www.cost-saver.co.uk/blog/rent-vs-buy-reality-mistakes-hidden-costs](https://www.cost-saver.co.uk/blog/rent-vs-buy-reality-mistakes-hidden-costs) (accessed 24 December 2026).
+13.<a id="endnote-13"></a>Rent vs Buy Calculator — True Long-Term Cost Comparison 2026. [https://truevaluecalc.com/rent-vs-buy-calculator/](https://truevaluecalc.com/rent-vs-buy-calculator/) (accessed 24 December 2026).
+14.<a id="endnote-14"></a>Rent vs Buy Calculator UK 2026 \| Compare. [https://ukcalculator.com/rent-vs-buy-calculator.html](https://ukcalculator.com/rent-vs-buy-calculator.html) (accessed 24 December 2026).
+15.<a id="endnote-15"></a>Renting vs Buying a Home in 2026: Net Present Cost Analysis. [https://calchub.uk/compare/renting-vs-buying-2026/](https://calchub.uk/compare/renting-vs-buying-2026/) (accessed 24 December 2026).

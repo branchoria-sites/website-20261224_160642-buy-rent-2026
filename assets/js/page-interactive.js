@@ -2,7 +2,8 @@
    Reads /assets/data/{knowledge,timeline,graph}.json and enhances the page. */
 (function () {
   "use strict";
-  var base = document.documentElement.getAttribute("data-site-baseurl") || "";
+  var base = (document.body && document.body.getAttribute("data-site-baseurl")) ||
+    document.documentElement.getAttribute("data-site-baseurl") || "";
   if (base === "/") base = "";
   var DATA = base + "/assets/data/";
 

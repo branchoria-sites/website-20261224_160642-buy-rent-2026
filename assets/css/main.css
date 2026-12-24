@@ -932,7 +932,6 @@ a.citation-chip:focus-visible,
 .site-search-result:focus-visible {
   border-color: color-mix(in srgb, var(--card-border) 50%, var(--brand) 50%);
   background: color-mix(in srgb, var(--surface-alt) 82%, var(--brand) 18%);
-  outline: none;
 }
 
 .site-search-result-kicker {
@@ -1031,7 +1030,6 @@ a.citation-chip:focus-visible,
 .site-search-more-button:focus-visible {
   border-color: color-mix(in srgb, var(--brand) 50%, var(--surface-border));
   background: color-mix(in srgb, var(--brand) 10%, var(--surface));
-  outline: none;
 }
 
 .search-page {
@@ -2324,6 +2322,9 @@ a.article-hero-stat:focus-visible {
 }
 
 .article-hero-highlights-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
   color: inherit;
   text-decoration: none;
   text-underline-offset: 0.2em;
@@ -2726,7 +2727,9 @@ body.page-article .page-tools,
   text-decoration: none;
   font-family: var(--font-heading-stack);
   font-weight: 700;
-  display: block;
+  display: flex;
+  align-items: center;
+  min-height: 24px;
 }
 
 .article-branch-section ul {
@@ -3285,7 +3288,7 @@ body.page-article a.citation-inline-link {
 }
 
 body.page-article a.citation-chip {
-  min-height: 1.3rem;
+  min-height: 24px;
   padding: 0.1rem 0.48rem;
   border-color: color-mix(in srgb, var(--cite-chip-border) 72%, var(--brand) 28%);
   background: color-mix(in srgb, var(--surface) 82%, var(--brand) 18%);
@@ -4823,7 +4826,7 @@ a.citation-inline-link:hover {
 a.citation-chip {
   display: inline-flex;
   align-items: center;
-  min-height: 1.2rem;
+  min-height: 24px;
   padding: 0.08rem 0.42rem;
   border-radius: 999px;
   border: 1px solid var(--cite-chip-border);
@@ -14925,7 +14928,7 @@ body.page-home .home-adaptive-home--focused-tree .home-vertical-node[data-semant
   }
 
   .ct-node[data-semantic-level="l1"] .ct-node-badge {
-    height: 1.34rem;
+    height: 24px;
     padding: 0 0.34rem;
     font-size: max(0.75rem, calc(0.73 * var(--reading-font-size)));
   }
@@ -17428,7 +17431,7 @@ body.page-article #page-sidebar .sidebar-link.is-current {
 }
 
 body.page-article .page-toc[data-page-toc-mode="flat"] .page-toc-row > a {
-  min-height: 0;
+  min-height: 24px;
   padding: 0.5rem 0.54rem;
   border: 0;
   border-radius: 5px;
@@ -17715,6 +17718,15 @@ body.page-article .citation-popover {
   body.page-article .article-body > .content-enhancement {
     background: #fff !important;
     box-shadow: none !important;
+  }
+
+  /* A printed page box is 624-1,056 CSS px, so the media-type-less width tiers above
+     apply on paper and outrank the earlier print block's unqualified hide: (0-2-1) for
+     body.page-article .mobile-page-tools, (0-3-1) for its [open] spelling. Only this
+     block sits after both tiers, and [open] has to be spelled to beat the band. */
+  body.page-article .mobile-page-tools,
+  body.page-article .mobile-page-tools[open] {
+    display: none !important;
   }
 }
 

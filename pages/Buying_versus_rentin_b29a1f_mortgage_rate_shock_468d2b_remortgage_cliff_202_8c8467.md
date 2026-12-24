@@ -334,10 +334,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -458,8 +458,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-24 15:51:08'
-last_modified_at: '2026-12-24 15:51:08'
+date: '2026-12-24 20:16:44'
+last_modified_at: '2026-12-24 20:16:44'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467-overview-social-53f08871cd.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467-overview.webp
@@ -470,6 +470,19 @@ image: /assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_rem
 share_hook: Almost a million five-year fixes taken out in 2021 are ending in 2026, leaving borrowers to weigh higher fixed rates, trackers and cash buffers.
 social_card_layout: image
 social_image_alt: Preview card for "Can Your Payment Survive the 2026 Remortgage Cliff?", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  key_facts:
+  - Standard variable rate. This is what you fall onto if you do nothing. It is not a fixed deal and can be several percentage points above a new fix or tracker. It should be a last resort, not a plan.
+  - Write down the exact end date, current balance, remaining term and loan-to-value. A £200,000 loan over 25 years is not the same as a £300,000 loan over 18 years.
+  - 'Get two written numbers: your lender''s product-transfer rate and at least one whole-of-market remortgage quote. Include the product fee, valuation, legal costs and any early repayment charge.'
+  - 'Run three budgets: the renewal rate, renewal plus one point and renewal plus two points. On the £200,000 example those are £1,188, £1,308 and £1,434 a month. If only the first works, a fix is the safer choice.'
+  - If you are considering a tracker, add the next Bank Rate move before you sign. A 0.25-point rise is about £28 a month on the L&C example; a one-point rise is about £120.
+  - Check whether the deal can be changed before completion if rates fall. Some lenders allow a switch to a better deal; others do not. Do not assume it.
+  summary: Start six months before the fix ends, and treat the lender's standard variable rate as a failure state rather than a default. Around 971,000 households are estimated to roll off a cheap fix in 2026, many from five-year deals agreed in 2021. L&C Mortgages' analysis, reported by Housing News, puts the average five-year remortgage rate at 5.16% in November 2026, against 1.30% in November 2021, and calculates a £407…
+  heading: Buying versus rentin mortgage rate shock remortgage cliff 202
+source_count: 9
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -508,7 +521,7 @@ Start six months before the fix ends, and treat the lender's standard variable r
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
 
 ## Start six months out: four choices, one deadline {#start-six-months-out-four-choices-one-deadline}
 
@@ -544,7 +557,7 @@ These are averages and illustrations, not offers. The 971,000 estimate counts ho
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 ## Fix or track at the cliff edge {#fix-or-track-at-the-cliff-edge}
 
@@ -573,7 +586,7 @@ If the only way to afford the new payment is to extend the term, treat that as a
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Cash buffers and forced-sale risk {#cash-buffers-and-forced-sale-risk}
 
@@ -587,14 +600,325 @@ Borrowers should contact their lender early. MoneyWise UK advises comparing prod
 
 <figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467-Illustration-3-dark.svg" | relative_url }}" alt="L&amp;C 2026 Payment Projections" data-theme-src-dark="{{ "/assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">L&amp;C 2026 Payment Projections</span></figcaption></figure>
 
+
+<section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
+<div class="fr-section-shell">
+<div class="fr-section-header">
+<div class="fr-section-heading">
+<p class="fr-section-kicker">eBay marketplace picks</p>
+<h2 class="fr-heading" id="merchant-block-title">Marketplace Samples</h2>
+</div>
+
+<p class="fr-intro">Live-tested eBay searches with available results related to this page.</p>
+
+<div class="fr-ebay-market-toolbar">
+<label class="fr-ebay-market-label" for="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie">Shop location</label>
+<div class="fr-ebay-market-picker">
+<span class="fr-ebay-market-current">Using<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-selected-market-flag aria-hidden="true"></span><strong data-ebay-selected-market-label>UK</strong></span>
+<button type="button" class="fr-ebay-market-trigger" data-ebay-market-trigger aria-haspopup="listbox" aria-expanded="false">
+<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-trigger-market-flag aria-hidden="true"></span>
+<span data-ebay-trigger-market-label>UK</span>
+</button>
+<select class="fr-ebay-market-select" id="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie" data-ebay-market-select aria-label="Choose eBay shop location">
+<option value="EBAY_GB" selected>UK</option><option value="EBAY_US">USA</option><option value="EBAY_CA">Canada</option><option value="EBAY_AU">Australia</option><option value="EBAY_IE">Ireland</option>
+</select>
+<div class="fr-ebay-market-menu" data-ebay-market-menu role="listbox" hidden>
+<button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_GB" aria-selected="true"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" aria-hidden="true"></span><span>UK</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_US" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-us" aria-hidden="true"></span><span>USA</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_CA" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ca" aria-hidden="true"></span><span>Canada</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_AU" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-au" aria-hidden="true"></span><span>Australia</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_IE" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ie" aria-hidden="true"></span><span>Ireland</span></button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="fr-ebay-market-panel" data-ebay-market-panel="EBAY_GB" data-ebay-market-default="1">
+<p class="fr-ebay-query-context">Selected from<a href="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="two poster -book -books -dvd" data-ebay-reference="can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d" target="_blank" rel="sponsored nofollow noopener noreferrer">two poster</a> on<span data-ebay-domain-label>eBay.co.uk</span>.</p>
+<div class="fr-books-grid">
+
+<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="1" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:16:46Z">
+<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/121493180526?_skw=two+poster+-book+-books+-dvd&amp;hash=item1c498ed06e%3Ag%3AK6MAAOSwdhxiB8-1&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLJfajPsbADY7yGCI0UcfA9grudvc06zCp%2BO%2Fca3y2k3w6QPO2iKs93t0MQjzeLrAi0x8XI7jXBgl2P8RIJZ2qcixAN2zEXqnpfbz4WhiCwzwC7fgXYdA7X6MH%2FognU%2FtU5QgnO2O3XobWDZmTYTNVcO9e5GFy%2FIWRszkIA30yh1Gh0maPJNHn8uEXh3ArKOOadkclNTVARwjC7GGm4vJU6X%2BEMkgrszkkqDlNZfvu15MwykJeDHTLjDlfdwW2GY7gN8MuIM0JmikK7xwFrqpnYjPzW5LtMDo8%2FxuJ8fMlbniNWpcuEnsb8cGVCFSfjqDU%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Best TV Series Posters Most Popular TV Shows Drama Poster Art Prints Wall Decor"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/79f7bd26efc4b39507f3.jpg' | relative_url }}" alt="Listing image for Best TV Series Posters Most Popular TV Shows Drama Poster Art Prints Wall Decor" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
+<div class="fr-book-info">
+<p class="fr-book-kicker">Current eBay listing</p>
+<h3 class="fr-book-title">
+<a href="https://www.ebay.co.uk/itm/121493180526?_skw=two+poster+-book+-books+-dvd&amp;hash=item1c498ed06e%3Ag%3AK6MAAOSwdhxiB8-1&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLJfajPsbADY7yGCI0UcfA9grudvc06zCp%2BO%2Fca3y2k3w6QPO2iKs93t0MQjzeLrAi0x8XI7jXBgl2P8RIJZ2qcixAN2zEXqnpfbz4WhiCwzwC7fgXYdA7X6MH%2FognU%2FtU5QgnO2O3XobWDZmTYTNVcO9e5GFy%2FIWRszkIA30yh1Gh0maPJNHn8uEXh3ArKOOadkclNTVARwjC7GGm4vJU6X%2BEMkgrszkkqDlNZfvu15MwykJeDHTLjDlfdwW2GY7gN8MuIM0JmikK7xwFrqpnYjPzW5LtMDo8%2FxuJ8fMlbniNWpcuEnsb8cGVCFSfjqDU%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Best TV Series Posters Most Popular TV Shows Drama Poster Art Prints Wall Decor</a>
+</h3>
+<p class="fr-listing-meta"><span class="fr-listing-price">GBP 5.49</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: poster-print-uk (99.8% positive)</span><span>Located in: UK</span></p>
+<div class="fr-book-actions">
+<a href="https://www.ebay.co.uk/itm/121493180526?_skw=two+poster+-book+-books+-dvd&amp;hash=item1c498ed06e%3Ag%3AK6MAAOSwdhxiB8-1&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLJfajPsbADY7yGCI0UcfA9grudvc06zCp%2BO%2Fca3y2k3w6QPO2iKs93t0MQjzeLrAi0x8XI7jXBgl2P8RIJZ2qcixAN2zEXqnpfbz4WhiCwzwC7fgXYdA7X6MH%2FognU%2FtU5QgnO2O3XobWDZmTYTNVcO9e5GFy%2FIWRszkIA30yh1Gh0maPJNHn8uEXh3ArKOOadkclNTVARwjC7GGm4vJU6X%2BEMkgrszkkqDlNZfvu15MwykJeDHTLjDlfdwW2GY7gN8MuIM0JmikK7xwFrqpnYjPzW5LtMDo8%2FxuJ8fMlbniNWpcuEnsb8cGVCFSfjqDU%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
+            View listing on eBay
+</a>
+</div>
+</div>
+</article>
+
+<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="2" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:16:46Z">
+<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/267771978812?_skw=two+poster+-book+-books+-dvd&amp;hash=item3e5874243c%3Ag%3A0OoAAeSwFCdp8jmx&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI0Sz1fm3DwYT%2F%2BUejENC5mXznzn%2Bvjly%2FVn0%2BO6PUAgWO84LBs0BEU29HyJDL%2BmnKO92XDlmYPYr0a9cpaIP2UFnqPVJftnKt6oXTfKHuNkXlePLPyoRQDwxPjvxutsDkWZX7re44GN2J9aigWjsqP29NfCkHjui9mD%2FdvqnnFnVklpRcMvVKoXhF7gjwUzj535jRNm3GRo1vJjgqMmIAvgGs74J2cGH0vH6IKl8EsXsYWPPD%2BeGCTQCaQ4jT6z8Y05HO2b7%2FOLL7uBeSRQZqAWl%2FasLCMlS2IJQLBze%2BrUOGPVQ3uxF6euWBv7eQFC34%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: TWO WEEKS IN SEPTEMBER Film Poster UK Quad Cinema Movie 40 x 30” Rare Original"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/a4cfddf69658a2067389.jpg' | relative_url }}" alt="Listing image for TWO WEEKS IN SEPTEMBER Film Poster UK Quad Cinema Movie 40 x 30” Rare Original" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
+<div class="fr-book-info">
+<p class="fr-book-kicker">Current eBay listing</p>
+<h3 class="fr-book-title">
+<a href="https://www.ebay.co.uk/itm/267771978812?_skw=two+poster+-book+-books+-dvd&amp;hash=item3e5874243c%3Ag%3A0OoAAeSwFCdp8jmx&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI0Sz1fm3DwYT%2F%2BUejENC5mXznzn%2Bvjly%2FVn0%2BO6PUAgWO84LBs0BEU29HyJDL%2BmnKO92XDlmYPYr0a9cpaIP2UFnqPVJftnKt6oXTfKHuNkXlePLPyoRQDwxPjvxutsDkWZX7re44GN2J9aigWjsqP29NfCkHjui9mD%2FdvqnnFnVklpRcMvVKoXhF7gjwUzj535jRNm3GRo1vJjgqMmIAvgGs74J2cGH0vH6IKl8EsXsYWPPD%2BeGCTQCaQ4jT6z8Y05HO2b7%2FOLL7uBeSRQZqAWl%2FasLCMlS2IJQLBze%2BrUOGPVQ3uxF6euWBv7eQFC34%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">TWO WEEKS IN SEPTEMBER Film Poster UK Quad Cinema Movie 40 x 30” Rare Original</a>
+</h3>
+<p class="fr-listing-meta"><span class="fr-listing-price">GBP 120.30</span><span class="fr-listing-shipping">Shipping GBP 3.92</span><span>Used</span><span>Seller: rebel10 (100.0% positive)</span><span>Located in: UK</span></p>
+<div class="fr-book-actions">
+<a href="https://www.ebay.co.uk/itm/267771978812?_skw=two+poster+-book+-books+-dvd&amp;hash=item3e5874243c%3Ag%3A0OoAAeSwFCdp8jmx&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI0Sz1fm3DwYT%2F%2BUejENC5mXznzn%2Bvjly%2FVn0%2BO6PUAgWO84LBs0BEU29HyJDL%2BmnKO92XDlmYPYr0a9cpaIP2UFnqPVJftnKt6oXTfKHuNkXlePLPyoRQDwxPjvxutsDkWZX7re44GN2J9aigWjsqP29NfCkHjui9mD%2FdvqnnFnVklpRcMvVKoXhF7gjwUzj535jRNm3GRo1vJjgqMmIAvgGs74J2cGH0vH6IKl8EsXsYWPPD%2BeGCTQCaQ4jT6z8Y05HO2b7%2FOLL7uBeSRQZqAWl%2FasLCMlS2IJQLBze%2BrUOGPVQ3uxF6euWBv7eQFC34%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
+            View listing on eBay
+</a>
+</div>
+</div>
+</article>
+
+<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="3" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:16:46Z">
+<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/206786742478?_skw=two+poster+-book+-books+-dvd&amp;hash=item30257348ce%3Ag%3Ap9sAAeSw5dtrK7Ym&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Horse Print Two Grey Horses Wall Art Equestrian Poster Framed Unframed A4 A3 A2"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/220b914d9ad2c824116c.jpg' | relative_url }}" alt="Listing image for Horse Print Two Grey Horses Wall Art Equestrian Poster Framed Unframed A4 A3 A2" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
+<div class="fr-book-info">
+<p class="fr-book-kicker">Current eBay listing</p>
+<h3 class="fr-book-title">
+<a href="https://www.ebay.co.uk/itm/206786742478?_skw=two+poster+-book+-books+-dvd&amp;hash=item30257348ce%3Ag%3Ap9sAAeSw5dtrK7Ym&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Horse Print Two Grey Horses Wall Art Equestrian Poster Framed Unframed A4 A3 A2</a>
+</h3>
+<p class="fr-listing-meta"><span class="fr-listing-price">GBP 44.99</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: robinlaneprints (0.0% positive)</span><span>Located in: UK</span></p>
+<div class="fr-book-actions">
+<a href="https://www.ebay.co.uk/itm/206786742478?_skw=two+poster+-book+-books+-dvd&amp;hash=item30257348ce%3Ag%3Ap9sAAeSw5dtrK7Ym&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
+            View listing on eBay
+</a>
+</div>
+</div>
+</article>
+
+<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="4" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:16:46Z">
+<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/298735976233?_skw=two+poster+-book+-books+-dvd&amp;hash=item458e0d3f29%3Ag%3ApJYAAeSwNsFqo9Gy&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJi9H5CKIHuqkj32FyU%2BNV6%2BHp8KbdNjo3kEkVQw%2BPm8J3YKMh0cdyiJi68szk77ZFKnRj56vdgIyHcpToQKdglt2pQEM9nQIdJCMwqpsD9et7SWVdybds6HrNqy6BNvsSajM2EAcJg8hmAvqeSAgUdXri6jfVk%2Bzyk9sgGa4Wle9fmXYu81lI43gTZaX8U4uQcoxEfph%2FyJMx%2FSSj1rNa6vX2UwbDsRUMzkFFZ%2BaKtssAnx0P9VgCZQgYFBm3rj8NL3WU3GQgWoLjNhswZ0W%2FHoxiTW1TnirVyAgy%2FPKOe8KMRxujwDGFKsHEVcFWEy7o%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Lock Stock &amp; Two Smoking Barrels Original Quad Poster"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/39f7a79c32551208e487.jpg' | relative_url }}" alt="Listing image for Lock Stock &amp; Two Smoking Barrels Original Quad Poster" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
+<div class="fr-book-info">
+<p class="fr-book-kicker">Current eBay listing</p>
+<h3 class="fr-book-title">
+<a href="https://www.ebay.co.uk/itm/298735976233?_skw=two+poster+-book+-books+-dvd&amp;hash=item458e0d3f29%3Ag%3ApJYAAeSwNsFqo9Gy&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJi9H5CKIHuqkj32FyU%2BNV6%2BHp8KbdNjo3kEkVQw%2BPm8J3YKMh0cdyiJi68szk77ZFKnRj56vdgIyHcpToQKdglt2pQEM9nQIdJCMwqpsD9et7SWVdybds6HrNqy6BNvsSajM2EAcJg8hmAvqeSAgUdXri6jfVk%2Bzyk9sgGa4Wle9fmXYu81lI43gTZaX8U4uQcoxEfph%2FyJMx%2FSSj1rNa6vX2UwbDsRUMzkFFZ%2BaKtssAnx0P9VgCZQgYFBm3rj8NL3WU3GQgWoLjNhswZ0W%2FHoxiTW1TnirVyAgy%2FPKOe8KMRxujwDGFKsHEVcFWEy7o%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Lock Stock &amp; Two Smoking Barrels Original Quad Poster</a>
+</h3>
+<p class="fr-listing-meta"><span class="fr-listing-price">GBP 99.99</span><span class="fr-listing-shipping">Shipping GBP 4.27</span><span>Used</span><span>Seller: mr-99p_again (100.0% positive)</span><span>Located in: UK</span></p>
+<div class="fr-book-actions">
+<a href="https://www.ebay.co.uk/itm/298735976233?_skw=two+poster+-book+-books+-dvd&amp;hash=item458e0d3f29%3Ag%3ApJYAAeSwNsFqo9Gy&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJi9H5CKIHuqkj32FyU%2BNV6%2BHp8KbdNjo3kEkVQw%2BPm8J3YKMh0cdyiJi68szk77ZFKnRj56vdgIyHcpToQKdglt2pQEM9nQIdJCMwqpsD9et7SWVdybds6HrNqy6BNvsSajM2EAcJg8hmAvqeSAgUdXri6jfVk%2Bzyk9sgGa4Wle9fmXYu81lI43gTZaX8U4uQcoxEfph%2FyJMx%2FSSj1rNa6vX2UwbDsRUMzkFFZ%2BaKtssAnx0P9VgCZQgYFBm3rj8NL3WU3GQgWoLjNhswZ0W%2FHoxiTW1TnirVyAgy%2FPKOe8KMRxujwDGFKsHEVcFWEy7o%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="two poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
+            View listing on eBay
+</a>
+</div>
+</div>
+</article>
+</div>
+
+<div class="fr-section-footer">
+<a class="fr-browse-more" href="https://www.ebay.co.uk/sch/i.html?_nkw=two+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="two poster -book -books -dvd" data-ebay-reference="can-your-payment-survive-the-2026-can-your-payment-survive-the-2026-remortgage-cliff-buying-vers-two-poster-book-books-d" target="_blank" rel="sponsored nofollow noopener noreferrer">
+          Browse more on<span data-ebay-domain-label>eBay.co.uk</span>
+</a>
+<p class="fr-disclosure">Example items shown for inspiration; availability and pricing can change. Buying vs Renting in the UK 2026 may earn a commission if you purchase through outbound eBay links.</p>
+</div>
+</div>
+</div>
+
+<script type="text/javascript">
+(function () {
+  if (window.PhoenixAffiliateLocation) return;
+  var localeMarketMap = {"de": "EBAY_DE", "de-at": "EBAY_AT", "de-ch": "EBAY_CH", "de-de": "EBAY_DE", "en": "EBAY_US", "en-au": "EBAY_AU", "en-ca": "EBAY_CA", "en-gb": "EBAY_GB", "en-ie": "EBAY_IE", "en-nz": "EBAY_AU", "en-uk": "EBAY_GB", "en-us": "EBAY_US", "es": "EBAY_ES", "es-es": "EBAY_ES", "fr": "EBAY_FR", "fr-be": "EBAY_BE", "fr-ca": "EBAY_CA", "fr-fr": "EBAY_FR", "it": "EBAY_IT", "it-it": "EBAY_IT", "nl": "EBAY_NL", "nl-be": "EBAY_BE", "nl-nl": "EBAY_NL"};
+  var timezoneRules = [{"market": "EBAY_IE", "pattern": "^Europe/Dublin$"}, {"market": "EBAY_GB", "pattern": "^Europe/(London|Belfast)$"}, {"market": "EBAY_CA", "pattern": "^America/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Saskatoon|Whitehorse|Dawson|Moncton|Glace_Bay|Goose_Bay|Iqaluit|Yellowknife|Inuvik|Rankin_Inlet|Resolute|Cambridge_Bay|Fort_Nelson|Creston|Dawson_Creek)$"}, {"market": "EBAY_US", "pattern": "^America/"}, {"market": "EBAY_DE", "pattern": "^Europe/Berlin$"}, {"market": "EBAY_FR", "pattern": "^Europe/Paris$"}, {"market": "EBAY_IT", "pattern": "^Europe/Rome$"}, {"market": "EBAY_ES", "pattern": "^Europe/Madrid$"}, {"market": "EBAY_AU", "pattern": "^Australia/"}, {"market": "EBAY_AU", "pattern": "^Pacific/(Auckland|Chatham)$"}];
+  function normalize(value) {
+    return String(value || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
+  }
+  function localeMatches() {
+    var languages = [];
+    var exactMarket = '';
+    var languageMarket = '';
+    try {
+      if (navigator.languages && navigator.languages.length) languages = Array.prototype.slice.call(navigator.languages);
+      else if (navigator.language) languages = [navigator.language];
+    } catch (err) {}
+    for (var i = 0; i< languages.length; i += 1) {
+      var normalized = normalize(languages[i]);
+      if (!normalized) continue;
+      if (localeMarketMap[normalized]) {
+        exactMarket = localeMarketMap[normalized];
+        break;
+      }
+      var languageOnly = normalized.split('-')[0];
+      if (!languageMarket && localeMarketMap[languageOnly]) languageMarket = localeMarketMap[languageOnly];
+    }
+    return { exact: exactMarket, language: languageMarket };
+  }
+  function inferFromLocale() {
+    var matches = localeMatches();
+    return matches.exact || matches.language || '';
+  }
+  function inferFromTimezone() {
+    var tz = '';
+    try { tz = String(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch (err) {}
+    if (!tz) return '';
+    for (var i = 0; i< timezoneRules.length; i += 1) {
+      var rule = timezoneRules[i] || {};
+      try {
+        if (new RegExp(rule.pattern).test(tz)) return rule.market;
+      } catch (err) {}
+    }
+    return '';
+  }
+  function inferMarket(available, options) {
+    available = Array.isArray(available) ? available : [];
+    options = options || {};
+    var storageKey = options.storageKey || 'phoenix-affiliate-market';
+    try {
+      var saved = window.localStorage && localStorage.getItem(storageKey);
+      if (saved && available.indexOf(saved) >= 0) return saved;
+    } catch (err) {}
+    var timezoneMarket = inferFromTimezone();
+    if (timezoneMarket && available.indexOf(timezoneMarket) >= 0) return timezoneMarket;
+    var localeMarkets = localeMatches();
+    if (localeMarkets.exact && available.indexOf(localeMarkets.exact) >= 0) return localeMarkets.exact;
+    if (localeMarkets.language && available.indexOf(localeMarkets.language) >= 0) return localeMarkets.language;
+    if (options.defaultMarket && available.indexOf(options.defaultMarket) >= 0) return options.defaultMarket;
+    return available[0] || '';
+  }
+  window.PhoenixAffiliateLocation = {
+    normalize: normalize,
+    inferMarket: inferMarket,
+    inferFromLocale: inferFromLocale,
+    inferFromTimezone: inferFromTimezone
+  };
+})();
+</script>
+<script type="text/javascript">
+(function () {
+  var sections = document.querySelectorAll('[data-ebay-localized-links]');
+  if (!sections.length) return;
+  var markets = {"EBAY_AU": {"campaign_id": "5339151051", "domain_label": "eBay.com.au", "label": "Australia", "mkrid": "705-53470-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com.au/sch/i.html?_nkw={query}"}, "EBAY_CA": {"campaign_id": "5339151051", "domain_label": "eBay.ca", "label": "Canada", "mkrid": "706-53473-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ca/sch/i.html?_nkw={query}"}, "EBAY_GB": {"campaign_id": "5339151051", "domain_label": "eBay.co.uk", "label": "UK", "mkrid": "710-53481-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.co.uk/sch/i.html?_nkw={query}"}, "EBAY_IE": {"campaign_id": "5339151051", "domain_label": "eBay.ie", "label": "Ireland", "mkrid": "5282-53468-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ie/sch/i.html?_nkw={query}"}, "EBAY_US": {"campaign_id": "5339151051", "domain_label": "eBay.com", "label": "USA", "mkrid": "711-53200-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com/sch/i.html?_nkw={query}"}};
+  var defaultMarket = "EBAY_GB";
+  function encodeQuery(value) {
+    return encodeURIComponent(String(value || '').replace(/\s+/g, ' ').trim()).replace(/%20/g, '+');
+  }
+  function buildUrl(query, reference, marketId) {
+    var cfg = markets[marketId] || markets[defaultMarket];
+    if (!cfg) return '#';
+    var template = String(cfg.url_template || 'https://www.ebay.com/sch/i.html?_nkw={query}');
+    var url = template.replace('{query}', encodeQuery(query || '')).replace('{query_plain}', String(query || ''));
+    var joiner = url.indexOf('?') >= 0 ? '&' : '?';
+    var params = [];
+    if (cfg.mkrid) params.push('mkrid=' + encodeURIComponent(cfg.mkrid));
+    if (cfg.campaign_id) params.push('campid=' + encodeURIComponent(cfg.campaign_id));
+    params.push('mkevt=1');
+    params.push('mkcid=1');
+    params.push('toolid=' + encodeURIComponent(cfg.tool_id || '10001'));
+    if (reference) params.push('customid=' + encodeURIComponent(reference).slice(0, 256));
+    return url + joiner + params.join('&');
+  }
+  function domainLabel(marketId) {
+    var cfg = markets[marketId] || markets[defaultMarket] || {};
+    return cfg.domain_label || 'eBay';
+  }
+  function flagClass(marketId) {
+    return 'fr-ebay-market-flag fr-ebay-market-flag--' + String(marketId || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
+  }
+  function closeMenu(section) {
+    var menu = section.querySelector('[data-ebay-market-menu]');
+    var trigger = section.querySelector('[data-ebay-market-trigger]');
+    var picker = section.querySelector('.fr-ebay-market-picker');
+    if (menu) menu.hidden = true;
+    if (trigger) trigger.setAttribute('aria-expanded', 'false');
+    if (picker) picker.classList.remove('fr-ebay-market-picker--open');
+  }
+  function availableMarkets(section) {
+    var select = section.querySelector('[data-ebay-market-select]');
+    if (select) {
+      return Array.prototype.slice.call(select.options)
+        .map(function (option) { return option.value; })
+        .filter(function (marketId) { return !!markets[marketId]; });
+    }
+    return Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]'))
+      .map(function (button) { return button.getAttribute('data-ebay-market-button'); })
+      .filter(function (marketId) { return !!markets[marketId]; });
+  }
+  function applyMarket(section, marketId, persist) {
+    var available = availableMarkets(section);
+    if (available.indexOf(marketId)< 0) marketId = available[0] || defaultMarket;
+    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-localized-link]')).forEach(function (link) {
+      var query = link.getAttribute('data-ebay-query') || '';
+      var reference = link.getAttribute('data-ebay-reference') || '';
+      link.setAttribute('href', buildUrl(query, reference, marketId));
+    });
+    var select = section.querySelector('[data-ebay-market-select]');
+    if (select && available.indexOf(marketId) >= 0) select.value = marketId;
+    var selectedText = marketId;
+    if (select && select.selectedIndex >= 0) selectedText = select.options[select.selectedIndex].text;
+    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-label]')).forEach(function (label) {
+      label.textContent = selectedText;
+    });
+    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-flag], [data-ebay-trigger-market-flag]')).forEach(function (flag) {
+      flag.className = flagClass(marketId);
+    });
+    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-trigger-market-label]')).forEach(function (label) {
+      label.textContent = selectedText;
+    });
+    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-domain-label]')).forEach(function (label) {
+      label.textContent = domainLabel(marketId);
+    });
+    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
+      button.setAttribute('aria-selected', button.getAttribute('data-ebay-market-option') === marketId ? 'true' : 'false');
+    });
+    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
+      var active = button.getAttribute('data-ebay-market-button') === marketId;
+      button.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    section.setAttribute('data-ebay-selected-market', marketId);
+    if (persist) {
+      try { if (window.localStorage) localStorage.setItem('phoenix-ebay-market', marketId); } catch (err) {}
+    }
+    closeMenu(section);
+  }
+  sections.forEach(function (section) {
+    if (section.getAttribute('data-ebay-localized-init') === '1') return;
+    section.setAttribute('data-ebay-localized-init', '1');
+    var available = availableMarkets(section);
+    var marketId = defaultMarket;
+    if (window.PhoenixAffiliateLocation && window.PhoenixAffiliateLocation.inferMarket) {
+      marketId = window.PhoenixAffiliateLocation.inferMarket(available, {
+        storageKey: 'phoenix-ebay-market',
+        defaultMarket: defaultMarket
+      });
+    } else if (available.indexOf(defaultMarket)< 0) {
+      marketId = available[0] || defaultMarket;
+    }
+    var select = section.querySelector('[data-ebay-market-select]');
+    if (select) {
+      select.addEventListener('change', function () {
+        applyMarket(section, select.value, true);
+      });
+    }
+    var trigger = section.querySelector('[data-ebay-market-trigger]');
+    var menu = section.querySelector('[data-ebay-market-menu]');
+    if (trigger && menu) {
+      trigger.addEventListener('click', function (event) {
+        event.stopPropagation();
+        var expanded = trigger.getAttribute('aria-expanded') === 'true';
+        menu.hidden = expanded;
+        trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+        var picker = trigger.closest('.fr-ebay-market-picker');
+        if (picker) picker.classList.toggle('fr-ebay-market-picker--open', !expanded);
+      });
+      Array.prototype.slice.call(menu.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
+        button.addEventListener('click', function (event) {
+          event.stopPropagation();
+          applyMarket(section, button.getAttribute('data-ebay-market-option'), true);
+        });
+      });
+      document.addEventListener('click', function () { closeMenu(section); });
+    }
+    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
+      button.addEventListener('click', function () {
+        applyMarket(section, button.getAttribute('data-ebay-market-button'), true);
+      });
+    });
+    applyMarket(section, marketId, false);
+  });
+})();
+</script>
+</section>
+
 ## Endnotes {#endnotes}
 
-1. MoneyWise UK, "Mortgage Payment Shock 2026: What to Do If Your Fixed Rate Ends This Year." [https://moneywiseuk.co.uk/mortgage-payment-shock-2026-what-to-do-if-your-fixed-rate-ends-this-year/](https://moneywiseuk.co.uk/mortgage-payment-shock-2026-what-to-do-if-your-fixed-rate-ends-this-year/) Accessed 23 December 2026.
-2. RateRefix, "Mortgage payment shock: 971k UK households face the 2026 cliff." [https://raterefix.co.uk/guides/mortgage-payment-shock-explained/](https://raterefix.co.uk/guides/mortgage-payment-shock-explained/) Accessed 23 December 2026.
-3. Housing News, "L&C: borrowers coming off 5-year fixes face near £5,000 annual remortgage payment rise." [https://housingnews.uk/26-11-lc-borrowers-coming-off-5-year-fixes-face-near-ps5000-annual-remortgage-payment-rise-4-november-2026](https://housingnews.uk/26-11-lc-borrowers-coming-off-5-year-fixes-face-near-ps5000-annual-remortgage-payment-rise-4-november-2026) Accessed 23 December 2026.
-4. Mortgage Explained, "The 2026 fixed-rate cliff, tracked." [https://mortgageexplained.co.uk/data/fixed-rate-cliff-2026/](https://mortgageexplained.co.uk/data/fixed-rate-cliff-2026/) Accessed 23 December 2026.
-5. The Mortgage Genie, "Remortgage Timeline Checklist: 2026 Process & Steps." [https://themortgagegenie.co.uk/blog/remortgage-timeline-planning-checklist/](https://themortgagegenie.co.uk/blog/remortgage-timeline-planning-checklist/) Accessed 23 December 2026.
-6. Zirovalten, "Mortgage Cliff Edge 2026: When Your 2021 Fix Ends." [https://zirovalten.info/mortgage-cliff-edge-2021-fixed-rate-ends/](https://zirovalten.info/mortgage-cliff-edge-2021-fixed-rate-ends/) Accessed 23 December 2026.
-7. Kumberi, "Remortgage In 2026? Rate Shock On A Timeline." [https://www.kumberi.co.uk/decisions/remortgage](https://www.kumberi.co.uk/decisions/remortgage) Accessed 23 December 2026.
-8. Lurvo Digital, "Fixed-Rate Mortgage Expiries 2026 — Remortgage Opportunity." [https://lurvodigital.com/resources/fixed-rate-mortgage-expiries-2026/](https://lurvodigital.com/resources/fixed-rate-mortgage-expiries-2026/) Accessed 23 December 2026.
-9. Mortgage Explained, "Mortgage data and tools." [https://mortgageexplained.co.uk/data/](https://mortgageexplained.co.uk/data/) Accessed 23 December 2026.
+1.<a id="endnote-1"></a>MoneyWise UK, "Mortgage Payment Shock 2026: What to Do If Your Fixed Rate Ends This Year." [https://moneywiseuk.co.uk/mortgage-payment-shock-2026-what-to-do-if-your-fixed-rate-ends-this-year/](https://moneywiseuk.co.uk/mortgage-payment-shock-2026-what-to-do-if-your-fixed-rate-ends-this-year/) Accessed 23 December 2026.
+2.<a id="endnote-2"></a>RateRefix, "Mortgage payment shock: 971k UK households face the 2026 cliff." [https://raterefix.co.uk/guides/mortgage-payment-shock-explained/](https://raterefix.co.uk/guides/mortgage-payment-shock-explained/) Accessed 23 December 2026.
+3.<a id="endnote-3"></a>Housing News, "L&C: borrowers coming off 5-year fixes face near £5,000 annual remortgage payment rise." [https://housingnews.uk/26-11-lc-borrowers-coming-off-5-year-fixes-face-near-ps5000-annual-remortgage-payment-rise-4-november-2026](https://housingnews.uk/26-11-lc-borrowers-coming-off-5-year-fixes-face-near-ps5000-annual-remortgage-payment-rise-4-november-2026) Accessed 23 December 2026.
+4.<a id="endnote-4"></a>Mortgage Explained, "The 2026 fixed-rate cliff, tracked." [https://mortgageexplained.co.uk/data/fixed-rate-cliff-2026/](https://mortgageexplained.co.uk/data/fixed-rate-cliff-2026/) Accessed 23 December 2026.
+5.<a id="endnote-5"></a>The Mortgage Genie, "Remortgage Timeline Checklist: 2026 Process & Steps." [https://themortgagegenie.co.uk/blog/remortgage-timeline-planning-checklist/](https://themortgagegenie.co.uk/blog/remortgage-timeline-planning-checklist/) Accessed 23 December 2026.
+6.<a id="endnote-6"></a>Zirovalten, "Mortgage Cliff Edge 2026: When Your 2021 Fix Ends." [https://zirovalten.info/mortgage-cliff-edge-2021-fixed-rate-ends/](https://zirovalten.info/mortgage-cliff-edge-2021-fixed-rate-ends/) Accessed 23 December 2026.
+7.<a id="endnote-7"></a>Kumberi, "Remortgage In 2026? Rate Shock On A Timeline." [https://www.kumberi.co.uk/decisions/remortgage](https://www.kumberi.co.uk/decisions/remortgage) Accessed 23 December 2026.
+8.<a id="endnote-8"></a>Lurvo Digital, "Fixed-Rate Mortgage Expiries 2026 — Remortgage Opportunity." [https://lurvodigital.com/resources/fixed-rate-mortgage-expiries-2026/](https://lurvodigital.com/resources/fixed-rate-mortgage-expiries-2026/) Accessed 23 December 2026.
+9.<a id="endnote-9"></a>Mortgage Explained, "Mortgage data and tools." [https://mortgageexplained.co.uk/data/](https://mortgageexplained.co.uk/data/) Accessed 23 December 2026.

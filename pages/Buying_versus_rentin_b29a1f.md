@@ -326,10 +326,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -455,8 +455,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-24 15:50:32'
-last_modified_at: '2026-12-24 15:50:32'
+date: '2026-12-24 20:16:03'
+last_modified_at: '2026-12-24 20:16:03'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f-overview-social-0654255c53.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f-overview.webp
@@ -467,6 +467,19 @@ image: /assets/images/Buying_versus_rentin_b29a1f-overview-social-0654255c53.jpg
 share_hook: Buying is not automatically the financially superior choice in 2026.
 social_card_layout: image
 social_image_alt: Preview card for "Is Buying Still Worth It in the UK in 2026?", with A couple stands on a UK pavement between a rented flat entrance and a terraced house with a sold board, comparing beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  key_facts:
+  - 'Reported data: the April 2026 repayment and rent snapshot, the London rent and price figures, and Zoopla’s new-let data.'
+  - 'Forecasts: Zoopla expects average new-let rents to rise by 3.5% in 2027 and pass £1,400 a month, with higher mortgage rates keeping would-be buyers in the rental market and supply shrinking.'
+  - 'Assumptions: the 20% deposit, 30-year term and 5.35% rate in the national example; a consumer comparison also illustrates its case with 3% house-price growth. None of these is a guarantee.'
+  - Mortgage interest and product fees. These are the core cost of borrowing, and they are not recovered when you sell.
+  - Maintenance and repairs. The 1–2% rule is a blunt planning assumption, not a prediction, but it is a useful reminder that boilers, roofs and decoration do not wait for a convenient year.
+  - Buildings insurance and service charges. These are separate from the mortgage and can be material, especially for flats.
+  summary: Buying is not automatically the financially superior choice in 2026. In the latest national snapshot, average rent was £1,547 a month against £1,670 for a new mortgage repayment on a typical asking-price home—a £123 monthly advantage to renting before ownership costs are added. But that snapshot assumes a 20% deposit, a 30-year term and a 5.35% two-year fix, and it hides large regional differences. For a household…
+  heading: Buying versus rentin
+source_count: 11
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -544,7 +557,7 @@ Price falls can matter more than early equity. London prices fell 1.7% in the ye
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="TsLjbkI3grE" data-embed-src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" data-embed-title="Renting vs Buying a Home in the UK (2026) — What No One Tells You"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in the UK (2026) — What No One Tells You</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 ## [Mortgage risk]({{ 'mortgage-risk/' | relative_url }}) in 2026: stress-test the payment, not the headline rate
 
@@ -603,7 +616,7 @@ As a quick screen:
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="NZCW9-opzZs" data-embed-src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" data-embed-title="Renting vs Buying a Home in 2026 | UK Accountant Explains"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Renting vs Buying a Home in 2026 | UK Accountant Explains</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Three illustrative households {#three-illustrative-households}
 
@@ -617,7 +630,7 @@ These are illustrations, not recommendations.
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="P4mPE6yGD7k" data-embed-src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" data-embed-title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
 
 ## Common mistakes and when to get advice {#common-mistakes-and-when-to-get-advice}
 
@@ -654,14 +667,14 @@ Four visuals would do most of the explanatory work on a page like this:
 
 ## Endnotes {#endnotes}
 
-1. InsighthQ, “Renting vs Buying in the UK 2026: The Numbers Explained,” [https://insighthq.uk/renting-vs-buying-uk-2026/](https://insighthq.uk/renting-vs-buying-uk-2026/). Accessed 12 December 2026.
-2. Mortgage Professional America, “UK rents to outstrip house prices with possible buyers stuck renting,” [https://www.mpamag.com/uk/news/general/uk-rents-to-outstrip-house-prices-with-possible-buyers-stuck-renting/600820](https://www.mpamag.com/uk/news/general/uk-rents-to-outstrip-house-prices-with-possible-buyers-stuck-renting/600820). Accessed 12 December 2026.
-3. Real Estate Agents London, “Renting vs Buying a Home UK \| Which Option is Better in 2026,” [https://realestateagentslondon.co.uk/renting-vs-buying-a-home/](https://realestateagentslondon.co.uk/renting-vs-buying-a-home/). Accessed 12 December 2026.
-4. HouseCheckup, “Renting vs Buying UK 2026: Honest Comparison,” [https://housecheckup.co.uk/compare/renting-vs-buying](https://housecheckup.co.uk/compare/renting-vs-buying). Accessed 12 December 2026.
-5. Pocketwise, “Renting vs Buying a Home UK 2026: Complete Comparison,” [https://pocketwise.co.uk/mortgages/buying-selling/renting-vs-buying-home-uk/](https://pocketwise.co.uk/mortgages/buying-selling/renting-vs-buying-home-uk/). Accessed 12 December 2026.
-6. European Real Estate Society, “The Financial Returns from Buying versus Renting: The experience of first time buyers in different regions of the UK, 1975-2011,” [https://eres.architexturez.net/doc/oai-eres-id-eres2017-217](https://eres.architexturez.net/doc/oai-eres-id-eres2017-217). Accessed 12 December 2026.
-7. Unbiased, “Renting vs buying in the UK: Should I get a mortgage or rent?,” [https://www.unbiased.co.uk/discover/mortgages-property/buying-a-home/renting-vs-buying-should-i-get-a-mortgage](https://www.unbiased.co.uk/discover/mortgages-property/buying-a-home/renting-vs-buying-should-i-get-a-mortgage). Accessed 12 December 2026.
-8. Zenodo, “Statutory Controls on Private Residential Tenancy Terms in the Four UK Nations: A Comparative Review (2026),” [https://zenodo.org/records/23688884](https://zenodo.org/records/23688884). Accessed 12 December 2026.
-9. SmartLandlord, “UK Rent Controls: What Landlords Need to Know in 2026,” [https://smartlandlord.com/uk-rent-controls-what-landlords-need-to-know-2026/](https://smartlandlord.com/uk-rent-controls-what-landlords-need-to-know-2026/). Accessed 12 December 2026.
-10. Resolution Foundation, “Calculating the Real Living Wage for London and the rest of the UK 2026,” [https://www.resolutionfoundation.org/publications/calculating-the-real-living-wage-for-london-and-the-rest-of-the-uk-2026/](https://www.resolutionfoundation.org/publications/calculating-the-real-living-wage-for-london-and-the-rest-of-the-uk-2026/). Accessed 12 December 2026.
-11. University of Birmingham, “CHASM Financial Inclusion Monitor: 2026 – Insights report: Who is most likely to experience financial exclusion in the UK?,” [https://epapers.bham.ac.uk/id/eprint/4466/1/CHASM%20%20Financial%20inclusion%20monitor\_2026.pdf](https://epapers.bham.ac.uk/id/eprint/4466/1/CHASM%20%20Financial%20inclusion%20monitor_2026.pdf). Accessed 12 December 2026.
+1.<a id="endnote-1"></a>InsighthQ, “Renting vs Buying in the UK 2026: The Numbers Explained,” [https://insighthq.uk/renting-vs-buying-uk-2026/](https://insighthq.uk/renting-vs-buying-uk-2026/). Accessed 12 December 2026.
+2.<a id="endnote-2"></a>Mortgage Professional America, “UK rents to outstrip house prices with possible buyers stuck renting,” [https://www.mpamag.com/uk/news/general/uk-rents-to-outstrip-house-prices-with-possible-buyers-stuck-renting/600820](https://www.mpamag.com/uk/news/general/uk-rents-to-outstrip-house-prices-with-possible-buyers-stuck-renting/600820). Accessed 12 December 2026.
+3.<a id="endnote-3"></a>Real Estate Agents London, “Renting vs Buying a Home UK \| Which Option is Better in 2026,” [https://realestateagentslondon.co.uk/renting-vs-buying-a-home/](https://realestateagentslondon.co.uk/renting-vs-buying-a-home/). Accessed 12 December 2026.
+4.<a id="endnote-4"></a>HouseCheckup, “Renting vs Buying UK 2026: Honest Comparison,” [https://housecheckup.co.uk/compare/renting-vs-buying](https://housecheckup.co.uk/compare/renting-vs-buying). Accessed 12 December 2026.
+5.<a id="endnote-5"></a>Pocketwise, “Renting vs Buying a Home UK 2026: Complete Comparison,” [https://pocketwise.co.uk/mortgages/buying-selling/renting-vs-buying-home-uk/](https://pocketwise.co.uk/mortgages/buying-selling/renting-vs-buying-home-uk/). Accessed 12 December 2026.
+6.<a id="endnote-6"></a>European Real Estate Society, “The Financial Returns from Buying versus Renting: The experience of first time buyers in different regions of the UK, 1975-2011,” [https://eres.architexturez.net/doc/oai-eres-id-eres2017-217](https://eres.architexturez.net/doc/oai-eres-id-eres2017-217). Accessed 12 December 2026.
+7.<a id="endnote-7"></a>Unbiased, “Renting vs buying in the UK: Should I get a mortgage or rent?,” [https://www.unbiased.co.uk/discover/mortgages-property/buying-a-home/renting-vs-buying-should-i-get-a-mortgage](https://www.unbiased.co.uk/discover/mortgages-property/buying-a-home/renting-vs-buying-should-i-get-a-mortgage). Accessed 12 December 2026.
+8.<a id="endnote-8"></a>Zenodo, “Statutory Controls on Private Residential Tenancy Terms in the Four UK Nations: A Comparative Review (2026),” [https://zenodo.org/records/23688884](https://zenodo.org/records/23688884). Accessed 12 December 2026.
+9.<a id="endnote-9"></a>SmartLandlord, “UK Rent Controls: What Landlords Need to Know in 2026,” [https://smartlandlord.com/uk-rent-controls-what-landlords-need-to-know-2026/](https://smartlandlord.com/uk-rent-controls-what-landlords-need-to-know-2026/). Accessed 12 December 2026.
+10.<a id="endnote-10"></a>Resolution Foundation, “Calculating the Real Living Wage for London and the rest of the UK 2026,” [https://www.resolutionfoundation.org/publications/calculating-the-real-living-wage-for-london-and-the-rest-of-the-uk-2026/](https://www.resolutionfoundation.org/publications/calculating-the-real-living-wage-for-london-and-the-rest-of-the-uk-2026/). Accessed 12 December 2026.
+11.<a id="endnote-11"></a>University of Birmingham, “CHASM Financial Inclusion Monitor: 2026 – Insights report: Who is most likely to experience financial exclusion in the UK?,” [https://epapers.bham.ac.uk/id/eprint/4466/1/CHASM%20%20Financial%20inclusion%20monitor\_2026.pdf](https://epapers.bham.ac.uk/id/eprint/4466/1/CHASM%20%20Financial%20inclusion%20monitor_2026.pdf). Accessed 12 December 2026.
