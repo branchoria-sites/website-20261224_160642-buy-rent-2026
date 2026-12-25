@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 119,
+  "links_scanned": 123,
   "unreadable_destination_total": 47,
   "links": [
     {
@@ -501,6 +501,27 @@
       "probable_mismatch": false
     },
     {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.nidirect.gov.uk/information-and-services/property-and-housing",
+      "target": "https://www.nidirect.gov.uk/information-and-services/property-and-housing",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.ros.gov.uk/data-and-statistics",
+      "target": "https://www.ros.gov.uk/data-and-statistics",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.jrf.org.uk/housing",
+      "target": "https://www.jrf.org.uk/housing",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
       "anchor": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
       "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
@@ -672,6 +693,13 @@
       "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
       "anchor": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
       "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://www.citizensadvice.org.uk/housing/",
+      "target": "https://www.citizensadvice.org.uk/housing/",
       "generic": false,
       "probable_mismatch": false
     },

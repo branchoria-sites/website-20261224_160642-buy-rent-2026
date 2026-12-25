@@ -34,7 +34,7 @@
    "id": "/regional-gaps/",
    "label": "Where Does Buying Still Beat Renting in 2026?",
    "kind": "page",
-   "words": 1263
+   "words": 1298
   },
   {
    "id": "/in-scotland-do-rent-increase-rules-make/",
@@ -46,7 +46,7 @@
    "id": "/renting-rights/",
    "label": "How Secure Is Renting Across the UK in 2026?",
    "kind": "page",
-   "words": 903
+   "words": 921
   },
   {
    "id": "/joint-tenancies/",
@@ -765,7 +765,7 @@
   },
   {
    "source": "/stamp-duty-cliff/",
-   "target": "/joint-tenancies/",
+   "target": "/regional-gaps/",
    "kind": "links_to"
   },
   {
@@ -1150,6 +1150,11 @@
   },
   {
    "source": "/can-your-payment-survive-the-2026/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
    "target": "/stamp-duty-cliff/",
    "kind": "links_to"
   },
@@ -1425,6 +1430,11 @@
   },
   {
    "source": "/regional-gaps/",
+   "target": "https://www.nidirect.gov.uk/information-and-services/property-and-housing",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
    "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
    "kind": "cites"
   },
@@ -1445,6 +1455,11 @@
   },
   {
    "source": "/regional-gaps/",
+   "target": "https://www.ros.gov.uk/data-and-statistics",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
    "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
    "kind": "cites"
   },
@@ -1461,6 +1476,11 @@
   {
    "source": "/regional-gaps/",
    "target": "https://landregistry.data.gov.uk/app/ukhpi",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.jrf.org.uk/housing",
    "kind": "cites"
   },
   {
@@ -1981,6 +2001,11 @@
   {
    "source": "/renting-rights/",
    "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.citizensadvice.org.uk/housing/",
    "kind": "cites"
   },
   {
@@ -2585,17 +2610,17 @@
   },
   {
    "source": "/if-you-invest-the-deposit-instead/",
+   "target": "/deposits-and-taxes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
    "target": "/in-scotland-do-rent-increase-rules-make/",
    "kind": "links_to"
   },
   {
    "source": "/if-you-invest-the-deposit-instead/",
    "target": "/mortgage-risk/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/if-you-invest-the-deposit-instead/",
-   "target": "/regional-gaps/",
    "kind": "links_to"
   },
   {

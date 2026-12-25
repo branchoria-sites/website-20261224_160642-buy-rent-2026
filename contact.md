@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of Rent or Buy 2026."
-last_modified_at: "2026-12-25 05:44:43"
+last_modified_at: "2026-12-25 06:25:14"
 structured_data_article: false
 ---
 Rent or Buy 2026 is an independent editorial project. The most reliable way to reach the people behind it is through the contact route below.

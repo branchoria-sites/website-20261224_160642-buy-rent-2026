@@ -1,7 +1,7 @@
 {
  "schema": "phoenix-knowledge/1",
  "page_count": 11,
- "source_count": 33,
+ "source_count": 37,
  "pages": [
   {
    "url": "/buying-versus-renting-a-home-in-the-uk/",
@@ -255,7 +255,7 @@
    "url": "/regional-gaps/",
    "title": "Where Does Buying Still Beat Renting in 2026?",
    "description": "The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland.",
-   "word_count": 1263,
+   "word_count": 1298,
    "section_count": 7,
    "sections": [
     {
@@ -287,10 +287,11 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 47,
-   "unique_sources": 14,
+   "citation_count": 50,
+   "unique_sources": 17,
    "modality_counts": {
-    "statement": 47
+    "statement": 48,
+    "reported_fact": 1
    }
   },
   {
@@ -336,7 +337,7 @@
    "url": "/renting-rights/",
    "title": "How Secure Is Renting Across the UK in 2026?",
    "description": "Renting in 2026 is shaped by different tenancy, rent-review and deposit rules in each UK nation.",
-   "word_count": 903,
+   "word_count": 921,
    "section_count": 7,
    "sections": [
     {
@@ -368,10 +369,10 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 48,
-   "unique_sources": 13,
+   "citation_count": 49,
+   "unique_sources": 14,
    "modality_counts": {
-    "statement": 35,
+    "statement": 36,
     "reported_fact": 2,
     "inference": 2
    }
@@ -704,6 +705,24 @@
    "cited_by": 2
   },
   {
+   "href": "https://www.nidirect.gov.uk/information-and-services/property-and-housing",
+   "label": "nidirect.gov.uk",
+   "domain": "nidirect.gov.uk",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.ros.gov.uk/data-and-statistics",
+   "label": "ros.gov.uk",
+   "domain": "ros.gov.uk",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.jrf.org.uk/housing",
+   "label": "jrf.org.uk",
+   "domain": "jrf.org.uk",
+   "cited_by": 1
+  },
+  {
    "href": "https://www.mygov.scot/create-rent-increase-referral",
    "label": "mygov.scot",
    "domain": "mygov.scot",
@@ -713,6 +732,12 @@
    "href": "https://www.gov.scot/publications/about-rent-service-scotland/",
    "label": "gov.scot",
    "domain": "gov.scot",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.citizensadvice.org.uk/housing/",
+   "label": "citizensadvice.org.uk",
+   "domain": "citizensadvice.org.uk",
    "cited_by": 1
   }
  ],
@@ -4073,7 +4098,8 @@
     8,
     9,
     10,
-    11
+    11,
+    15
    ],
    "refs": [
     {
@@ -4105,6 +4131,12 @@
      "href": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
      "domain": "gov.wales",
      "label": "gov.wales"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.nidirect.gov.uk/information-and-services/property-and-housing",
+     "domain": "nidirect.gov.uk",
+     "label": "nidirect.gov.uk"
     }
    ]
   },
@@ -4121,6 +4153,22 @@
      "href": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
      "domain": "revenue.scot",
      "label": "revenue.scot"
+    }
+   ]
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "Registers of Scotland publishes official land and property statistics for Scotland, including house price and registration data .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": [
+    {
+     "marker": 16,
+     "href": "https://www.ros.gov.uk/data-and-statistics",
+     "domain": "ros.gov.uk",
+     "label": "ros.gov.uk"
     }
    ]
   },
@@ -4176,6 +4224,22 @@
      "href": "https://landregistry.data.gov.uk/app/ukhpi",
      "domain": "landregistry.data.gov.uk",
      "label": "landregistry.data.gov.uk"
+    }
+   ]
+  },
+  {
+   "page": "/regional-gaps/",
+   "text": "Independent research from the Joseph Rowntree Foundation examines housing affordability and poverty across the UK .",
+   "modality": "reported_fact",
+   "markers": [
+    17
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://www.jrf.org.uk/housing",
+     "domain": "jrf.org.uk",
+     "label": "jrf.org.uk"
     }
    ]
   },
@@ -5338,6 +5402,22 @@
      "href": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
      "domain": "gov.uk",
      "label": "gov.uk"
+    }
+   ]
+  },
+  {
+   "page": "/renting-rights/",
+   "text": "Citizens Advice publishes independent guidance on renting, deposits and tenancy problems for tenants in England and Wales .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": [
+    {
+     "marker": 14,
+     "href": "https://www.citizensadvice.org.uk/housing/",
+     "domain": "citizensadvice.org.uk",
+     "label": "citizensadvice.org.uk"
     }
    ]
   },
