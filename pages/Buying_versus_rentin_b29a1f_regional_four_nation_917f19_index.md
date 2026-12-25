@@ -10,10 +10,10 @@ page_heading_title: 'Regional gaps: All Topics'
 nav_short_title: All Topics
 permalink: /regional-gaps/contents/
 description: Guide to sub-topic pages of Regional gaps, covering In Scotland, Do Rent
-  Increase Rules Make....
+  Increase Rules Make Buying Less Necessary?.
 breadcrumb_title: 'Regional gaps: All Topics'
-date: '2026-12-24 20:15:42'
-last_modified_at: '2026-12-24 20:15:42'
+date: '2026-12-25 03:20:53'
+last_modified_at: '2026-12-25 03:20:53'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -34,4 +34,4 @@ social_image_alt: Preview card for "Where Does Buying Still Beat Renting in 2026
 
 The following pages expand on the main [Regional gaps]({{ '/regional-gaps/' | relative_url }}) page and cover its key branches in.
 
-- [In Scotland, Do Rent Increase Rules Make...]({{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }})
+- [In Scotland, Do Rent Increase Rules Make Buying Less Necessary?]({{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }})

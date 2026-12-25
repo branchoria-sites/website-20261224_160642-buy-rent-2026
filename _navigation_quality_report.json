@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T20:18:25.310043Z",
+  "generated_at_utc": "2026-12-25T03:23:51.599091Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 17,
@@ -12,13 +12,13 @@
     "visible_pages_with_empty_branch_sections": 0,
     "visible_pages_with_missing_parent_target": 0,
     "branch_navigation_coverage_percent": 100.0,
-    "inline_internal_edge_count": 38,
+    "inline_internal_edge_count": 42,
     "inline_internal_target_page_count": 11,
     "visible_pages_gaining_inbound_from_inline_links": 0,
     "visible_pages_without_inline_inbound_links": 6,
     "visible_pages_with_inline_outbound_links": 17,
     "visible_pages_without_inline_outbound_links": 0,
-    "average_inline_inbound_links_per_visible_page": 2.24,
+    "average_inline_inbound_links_per_visible_page": 2.47,
     "unresolved_inline_internal_target_count": 0,
     "related_report_edge_count": 55,
     "related_report_cross_root_edge_count": 0,
@@ -28,7 +28,7 @@
     "related_report_panel_coverage_percent": 64.71,
     "average_related_report_links_per_visible_page": 3.24,
     "unresolved_related_report_target_count": 0,
-    "sample_edge_count": 171
+    "sample_edge_count": 175
   },
   "samples": {
     "visible_without_inbound_links": [],
@@ -106,18 +106,18 @@
         "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
         "title": "Mortgage risk",
         "permalink": "/mortgage-risk/",
-        "inline_inbound_count": 9
-      },
-      {
-        "basename": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c",
-        "title": "Deposits and taxes",
-        "permalink": "/deposits-and-taxes/",
-        "inline_inbound_count": 8
+        "inline_inbound_count": 10
       },
       {
         "basename": "Buying_versus_rentin_b29a1f",
         "title": "Is Buying Still Worth It in the UK in 2026?",
         "permalink": "/buying-versus-renting-a-home-in-the-uk/",
+        "inline_inbound_count": 8
+      },
+      {
+        "basename": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c",
+        "title": "Deposits and taxes",
+        "permalink": "/deposits-and-taxes/",
         "inline_inbound_count": 6
       },
       {
@@ -127,10 +127,16 @@
         "inline_inbound_count": 4
       },
       {
+        "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
+        "title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
+        "permalink": "/in-scotland-do-rent-increase-rules-make/",
+        "inline_inbound_count": 3
+      },
+      {
         "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
         "title": "Renting rights",
         "permalink": "/renting-rights/",
-        "inline_inbound_count": 2
+        "inline_inbound_count": 3
       },
       {
         "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
@@ -161,12 +167,6 @@
         "title": "2026 Remortgage Cliff",
         "permalink": "/can-your-payment-survive-the-2026/",
         "inline_inbound_count": 1
-      },
-      {
-        "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
-        "title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
-        "permalink": "/in-scotland-do-rent-increase-rules-make/",
-        "inline_inbound_count": 1
       }
     ],
     "top_related_report_targets": [
@@ -177,9 +177,9 @@
         "related_panel_inbound_count": 10
       },
       {
-        "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
-        "title": "Mortgage risk",
-        "permalink": "/mortgage-risk/",
+        "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
+        "title": "Regional gaps",
+        "permalink": "/regional-gaps/",
         "related_panel_inbound_count": 8
       },
       {
@@ -189,9 +189,9 @@
         "related_panel_inbound_count": 7
       },
       {
-        "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
-        "title": "Regional gaps",
-        "permalink": "/regional-gaps/",
+        "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
+        "title": "Mortgage risk",
+        "permalink": "/mortgage-risk/",
         "related_panel_inbound_count": 7
       },
       {
@@ -207,9 +207,9 @@
         "related_panel_inbound_count": 5
       },
       {
-        "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
-        "title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
-        "permalink": "/in-scotland-do-rent-increase-rules-make/",
+        "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2",
+        "title": "True costs",
+        "permalink": "/true-costs/",
         "related_panel_inbound_count": 2
       },
       {
@@ -243,9 +243,9 @@
         "related_panel_inbound_count": 1
       },
       {
-        "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_index",
-        "title": "All Topics",
-        "permalink": "/renting-rights/contents/",
+        "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
+        "title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
+        "permalink": "/in-scotland-do-rent-increase-rules-make/",
         "related_panel_inbound_count": 1
       },
       {
@@ -255,9 +255,9 @@
         "related_panel_inbound_count": 1
       },
       {
-        "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2",
-        "title": "True costs",
-        "permalink": "/true-costs/",
+        "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4",
+        "title": "Deposit opportunity cost",
+        "permalink": "/if-you-invest-the-deposit-instead/",
         "related_panel_inbound_count": 1
       },
       {
@@ -662,11 +662,6 @@
       },
       {
         "from": "Buying_versus_rentin_b29a1f",
-        "to": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c",
-        "type": "inline_internal"
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f",
         "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
         "type": "inline_internal"
       },
@@ -698,6 +693,16 @@
       {
         "from": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
         "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
+        "to": "Buying_versus_rentin_b29a1f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
+        "to": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
         "type": "inline_internal"
       },
       {
@@ -711,8 +716,13 @@
         "type": "inline_internal"
       },
       {
-        "from": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2",
-        "to": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c",
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
+        "to": "Buying_versus_rentin_b29a1f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
+        "to": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
         "type": "inline_internal"
       },
       {
@@ -721,6 +731,11 @@
         "type": "inline_internal"
       },
       {
+        "from": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2",
+        "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
+        "type": "inline_internal"
+      },
+      {
         "from": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467",
         "to": "Buying_versus_rentin_b29a1f",
         "type": "inline_internal"
@@ -768,6 +783,11 @@
       {
         "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
         "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
         "type": "inline_internal"
       },
       {
@@ -1102,38 +1122,33 @@
       },
       {
         "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
-        "to": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
-        "type": "related_report"
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
-        "to": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
-        "type": "related_report"
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
-        "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
-        "type": "related_report"
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
-        "to": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_index",
-        "type": "related_report"
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
         "to": "Buying_versus_rentin_b29a1f",
+        "type": "related_report"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4",
+        "type": "related_report"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
+        "type": "related_report"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2",
+        "type": "related_report"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
         "type": "related_report"
       }
     ],
     "inline_edge_samples": [
       {
         "from": "Buying_versus_rentin_b29a1f",
-        "to": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c",
-        "type": "inline_internal"
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f",
         "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
         "type": "inline_internal"
       },
@@ -1165,6 +1180,16 @@
       {
         "from": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
         "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
+        "to": "Buying_versus_rentin_b29a1f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
+        "to": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
         "type": "inline_internal"
       },
       {
@@ -1178,8 +1203,13 @@
         "type": "inline_internal"
       },
       {
-        "from": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2",
-        "to": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c",
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
+        "to": "Buying_versus_rentin_b29a1f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
+        "to": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
         "type": "inline_internal"
       },
       {
@@ -1188,6 +1218,11 @@
         "type": "inline_internal"
       },
       {
+        "from": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2",
+        "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
+        "type": "inline_internal"
+      },
+      {
         "from": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467",
         "to": "Buying_versus_rentin_b29a1f",
         "type": "inline_internal"
@@ -1235,6 +1270,11 @@
       {
         "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
         "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
         "type": "inline_internal"
       },
       {
@@ -1621,31 +1661,31 @@
       },
       {
         "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
-        "to": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
-        "to": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
-        "to": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
-        "to": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_index",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
         "to": "Buying_versus_rentin_b29a1f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad",
+        "to": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505",
         "type": "related_report",
         "cross_root": false
       }

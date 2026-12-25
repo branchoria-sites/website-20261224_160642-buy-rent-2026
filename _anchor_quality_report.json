@@ -1,110 +1,180 @@
 {
   "schema_version": 1,
-  "links_scanned": 99,
-  "unreadable_destination_total": 38,
+  "links_scanned": 119,
+  "unreadable_destination_total": 47,
   "links": [
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://insighthq.uk/renting-vs-buying-uk-2026/",
-      "target": "https://insighthq.uk/renting-vs-buying-uk-2026/",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://www.mpamag.com/uk/news/general/uk-rents-to-outstrip-house-prices-with-possible-buyers-stuck-renting/600820",
-      "target": "https://www.mpamag.com/uk/news/general/uk-rents-to-outstrip-house-prices-with-possible-buyers-stuck-renting/600820",
+      "anchor": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://realestateagentslondon.co.uk/renting-vs-buying-a-home/",
-      "target": "https://realestateagentslondon.co.uk/renting-vs-buying-a-home/",
+      "anchor": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://housecheckup.co.uk/compare/renting-vs-buying",
-      "target": "https://housecheckup.co.uk/compare/renting-vs-buying",
+      "anchor": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://pocketwise.co.uk/mortgages/buying-selling/renting-vs-buying-home-uk/",
-      "target": "https://pocketwise.co.uk/mortgages/buying-selling/renting-vs-buying-home-uk/",
+      "anchor": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+      "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://eres.architexturez.net/doc/oai-eres-id-eres2017-217",
-      "target": "https://eres.architexturez.net/doc/oai-eres-id-eres2017-217",
+      "anchor": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+      "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://www.unbiased.co.uk/discover/mortgages-property/buying-a-home/renting-vs-buying-should-i-get-a-mortgage",
-      "target": "https://www.unbiased.co.uk/discover/mortgages-property/buying-a-home/renting-vs-buying-should-i-get-a-mortgage",
+      "anchor": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings",
+      "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://zenodo.org/records/23688884",
-      "target": "https://zenodo.org/records/23688884",
+      "anchor": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+      "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://smartlandlord.com/uk-rent-controls-what-landlords-need-to-know-2026/",
-      "target": "https://smartlandlord.com/uk-rent-controls-what-landlords-need-to-know-2026/",
+      "anchor": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+      "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://www.resolutionfoundation.org/publications/calculating-the-real-living-wage-for-london-and-the-rest-of-the-uk-2026/",
-      "target": "https://www.resolutionfoundation.org/publications/calculating-the-real-living-wage-for-london-and-the-rest-of-the-uk-2026/",
+      "anchor": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+      "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f.md",
-      "anchor": "https://epapers.bham.ac.uk/id/eprint/4466/1/CHASM%20%20Financial%20inclusion%20monitor\\_2026.pdf",
-      "target": "https://epapers.bham.ac.uk/id/eprint/4466/1/CHASM%20%20Financial%20inclusion%20monitor_2026.pdf",
+      "anchor": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+      "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f.md",
+      "anchor": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+      "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f.md",
+      "anchor": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+      "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f.md",
+      "anchor": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+      "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f.md",
+      "anchor": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+      "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f.md",
+      "anchor": "https://england.shelter.org.uk/housing\\_advice/private\\_renting/renters\\_rights\\_act\\_changes\\_for\\_private\\_renters",
+      "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f.md",
+      "anchor": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://www.lbc.co.uk/article/2f46b8d5778d40ddb41a3548abd2400a-5HjdSFd\\_2/",
-      "target": "https://www.lbc.co.uk/article/2f46b8d5778d40ddb41a3548abd2400a-5HjdSFd_2/",
+      "anchor": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+      "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://calculatemystampduty.co.uk/rates/stamp-duty-rates-2026",
-      "target": "https://calculatemystampduty.co.uk/rates/stamp-duty-rates-2026",
+      "anchor": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+      "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://theconversation.com/rishi-sunaks-stamp-duty-cut-is-not-about-helping-first-time-buyers-but-shoring-up-the-whole-uk-economy-142443",
-      "target": "https://theconversation.com/rishi-sunaks-stamp-duty-cut-is-not-about-helping-first-time-buyers-but-shoring-up-the-whole-uk-economy-142443",
+      "anchor": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+      "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://www.moneysavingadvisors.co.uk/conveyancing/cost-of-buying-a-house",
-      "target": "https://www.moneysavingadvisors.co.uk/conveyancing/cost-of-buying-a-house",
+      "anchor": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+      "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
+      "anchor": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+      "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
+      "anchor": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+      "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
+      "anchor": "https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H",
+      "target": "https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
+      "anchor": "https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary",
+      "target": "https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary",
       "generic": false,
       "probable_mismatch": false
     },
@@ -117,113 +187,36 @@
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://gaffwise.co.uk/guides/first-time-buyer-costs",
-      "target": "https://gaffwise.co.uk/guides/first-time-buyer-costs",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://www.mirror.co.uk/money/stamp-duty-warning-first-time-37279982",
-      "target": "https://www.mirror.co.uk/money/stamp-duty-warning-first-time-37279982",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://theconversation.com/the-real-reason-abolishing-stamp-duty-wont-help-first-time-buyers-267584",
-      "target": "https://theconversation.com/the-real-reason-abolishing-stamp-duty-wont-help-first-time-buyers-267584",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://www.thecalzone.co.uk/blog/first-time-buyer-uk-2026-cost-breakdown",
-      "target": "https://www.thecalzone.co.uk/blog/first-time-buyer-uk-2026-cost-breakdown",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://www.propertywire.com/news/first-time-buyers-face-rising-stamp-duty-burden/",
-      "target": "https://www.propertywire.com/news/first-time-buyers-face-rising-stamp-duty-burden/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c.md",
-      "anchor": "https://www.ukcalc.uk/guides/first-time-buyer-guide/",
-      "target": "https://www.ukcalc.uk/guides/first-time-buyer-guide/",
+      "anchor": "https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS",
+      "target": "https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://www.propertywire.com/news/first-time-buyers-face-rising-stamp-duty-burden/",
-      "target": "https://www.propertywire.com/news/first-time-buyers-face-rising-stamp-duty-burden/",
+      "anchor": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+      "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://homecost.uk/blog/post/500k-stamp-duty-cliff-edge-uk-2026",
-      "target": "https://homecost.uk/blog/post/500k-stamp-duty-cliff-edge-uk-2026",
+      "anchor": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+      "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://www.propertywire.com/news/stamp-duty/zoopla-calls-for-stamp-duty-threshold-reform-to-500000/",
-      "target": "https://www.propertywire.com/news/stamp-duty/zoopla-calls-for-stamp-duty-threshold-reform-to-500000/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://insighthq.uk/stamp-duty-for-first-time-buyers-2026-the-500-000-cliff-edge-that-costs-you-10-000/",
-      "target": "https://insighthq.uk/stamp-duty-for-first-time-buyers-2026-the-500-000-cliff-edge-that-costs-you-10-000/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://www.theguardian.com/money/2025/aug/18/rachel-reeves-stamp-duty-property-tax-council-tax",
-      "target": "https://www.theguardian.com/money/2025/aug/18/rachel-reeves-stamp-duty-property-tax-council-tax",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://oaksteadfinance.uk/first-time-buyer-stamp-duty-the-essential-500000-rule/",
-      "target": "https://oaksteadfinance.uk/first-time-buyer-stamp-duty-the-essential-500000-rule/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://www.theguardian.com/money/2025/aug/19/explainer-potential-property-tax-stamp-duty",
-      "target": "https://www.theguardian.com/money/2025/aug/19/explainer-potential-property-tax-stamp-duty",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://stampdutycalc.uk/guides/first-time-buyer-500000-cliff-edge/",
-      "target": "https://stampdutycalc.uk/guides/first-time-buyer-500000-cliff-edge/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://www.ukcalc.uk/analysis/first-time-buyer-sdlt-cliff-2026-27/",
-      "target": "https://www.ukcalc.uk/analysis/first-time-buyer-sdlt-cliff-2026-27/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://www.gov.uk/hmrc-internal-manuals/stamp-duty-land-tax-manual/sdltm29805",
-      "target": "https://www.gov.uk/hmrc-internal-manuals/stamp-duty-land-tax-manual/sdltm29805",
+      "anchor": "https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS",
+      "target": "https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS",
       "generic": false,
       "probable_mismatch": false
     },
@@ -236,50 +229,64 @@
     },
     {
       "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
-      "anchor": "https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS",
-      "target": "https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
+      "anchor": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
+      "anchor": "https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary",
+      "target": "https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
+      "anchor": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de.md",
+      "anchor": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://uk.finance.yahoo.com/news/mortgage-costs-shock-borrowers-nearly-000100329.html",
-      "target": "https://uk.finance.yahoo.com/news/mortgage-costs-shock-borrowers-nearly-000100329.html",
+      "anchor": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+      "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://www.theguardian.com/money/2026/may/23/tracker-mortgages-interest-rate-deal-loan",
-      "target": "https://www.theguardian.com/money/2026/may/23/tracker-mortgages-interest-rate-deal-loan",
+      "anchor": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://www.thesun.co.uk/money/40602404/lower-mortgage-payments-fixed-rate-deals-wiped-out/",
-      "target": "https://www.thesun.co.uk/money/40602404/lower-mortgage-payments-fixed-rate-deals-wiped-out/",
+      "anchor": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://mortgageexplained.co.uk/how-mortgages-work/fixed-vs-tracker-mortgage/",
-      "target": "https://mortgageexplained.co.uk/how-mortgages-work/fixed-vs-tracker-mortgage/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://moneyguide.org.uk/mortgages/fixed-vs-tracker-mortgage/",
-      "target": "https://moneyguide.org.uk/mortgages/fixed-vs-tracker-mortgage/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://www.dentonsmortgages.co.uk/insights/fixed-vs-tracker-mortgages-which-is-better-in-today-s-market/",
-      "target": "https://www.dentonsmortgages.co.uk/insights/fixed-vs-tracker-mortgages-which-is-better-in-today-s-market/",
+      "anchor": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+      "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
       "generic": false,
       "probable_mismatch": false
     },
@@ -292,155 +299,288 @@
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://www.tembomoney.com/learn/tracker-vs-fixed-rate-mortgage",
-      "target": "https://www.tembomoney.com/learn/tracker-vs-fixed-rate-mortgage",
+      "anchor": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
+      "target": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://www.as-mortgages.co.uk/guides/fixed-vs-tracker-mortgage",
-      "target": "https://www.as-mortgages.co.uk/guides/fixed-vs-tracker-mortgage",
+      "anchor": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+      "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://www.financialresearch.gov/working-papers/2025/06/17/house-prices-debt-burdens-and-the-heterogeneous-effects-of-mortgage-rate-shocks/",
-      "target": "https://www.financialresearch.gov/working-papers/2025/06/17/house-prices-debt-burdens-and-the-heterogeneous-effects-of-mortgage-rate-shocks/",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://www.theguardian.com/find-the-best-first-time-buyer-mortgage-for-your-circumstances/2026/nov/03/fixed-vs-tracker-vs-variable-mortgage-which-is-best",
-      "target": "https://www.theguardian.com/find-the-best-first-time-buyer-mortgage-for-your-circumstances/2026/nov/03/fixed-vs-tracker-vs-variable-mortgage-which-is-best",
+      "anchor": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://www.mirror.co.uk/money/mortgage-experts-explain-you-should-32240986",
-      "target": "https://www.mirror.co.uk/money/mortgage-experts-explain-you-should-32240986",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b.md",
-      "anchor": "https://www.express.co.uk/finance/personalfinance/1847576/pros-cons-mortgage-deals-fixed-offset-tracker-uk",
-      "target": "https://www.express.co.uk/finance/personalfinance/1847576/pros-cons-mortgage-deals-fixed-offset-tracker-uk",
+      "anchor": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+      "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
-      "anchor": "https://moneywiseuk.co.uk/mortgage-payment-shock-2026-what-to-do-if-your-fixed-rate-ends-this-year/",
-      "target": "https://moneywiseuk.co.uk/mortgage-payment-shock-2026-what-to-do-if-your-fixed-rate-ends-this-year/",
+      "anchor": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
-      "anchor": "https://raterefix.co.uk/guides/mortgage-payment-shock-explained/",
-      "target": "https://raterefix.co.uk/guides/mortgage-payment-shock-explained/",
+      "anchor": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
-      "anchor": "https://housingnews.uk/26-11-lc-borrowers-coming-off-5-year-fixes-face-near-ps5000-annual-remortgage-payment-rise-4-november-2026",
-      "target": "https://housingnews.uk/26-11-lc-borrowers-coming-off-5-year-fixes-face-near-ps5000-annual-remortgage-payment-rise-4-november-2026",
+      "anchor": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+      "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
-      "anchor": "https://mortgageexplained.co.uk/data/fixed-rate-cliff-2026/",
-      "target": "https://mortgageexplained.co.uk/data/fixed-rate-cliff-2026/",
+      "anchor": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+      "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
-      "anchor": "https://themortgagegenie.co.uk/blog/remortgage-timeline-planning-checklist/",
-      "target": "https://themortgagegenie.co.uk/blog/remortgage-timeline-planning-checklist/",
+      "anchor": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+      "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
-      "anchor": "https://zirovalten.info/mortgage-cliff-edge-2021-fixed-rate-ends/",
-      "target": "https://zirovalten.info/mortgage-cliff-edge-2021-fixed-rate-ends/",
+      "anchor": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
+      "target": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
-      "anchor": "https://www.kumberi.co.uk/decisions/remortgage",
-      "target": "https://www.kumberi.co.uk/decisions/remortgage",
+      "anchor": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+      "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
-      "anchor": "https://lurvodigital.com/resources/fixed-rate-mortgage-expiries-2026/",
-      "target": "https://lurvodigital.com/resources/fixed-rate-mortgage-expiries-2026/",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
-      "anchor": "https://mortgageexplained.co.uk/data/",
-      "target": "https://mortgageexplained.co.uk/data/",
+      "anchor": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467.md",
+      "anchor": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+      "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
-      "anchor": "https://fiducianetwork.co.uk/modamortgages-regional-property-trends/",
-      "target": "https://fiducianetwork.co.uk/modamortgages-regional-property-trends/",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
-      "anchor": "https://www.propaideals.co.uk/news/regional-differences-drive-shifts-in-uk-landlord-investment-strategies",
-      "target": "https://www.propaideals.co.uk/news/regional-differences-drive-shifts-in-uk-landlord-investment-strategies",
+      "anchor": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
-      "anchor": "https://www.propertyreporter.co.uk/why-regional-nuances-will-define-buy-to-let-success-in-2026.html",
-      "target": "https://www.propertyreporter.co.uk/why-regional-nuances-will-define-buy-to-let-success-in-2026.html",
+      "anchor": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+      "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+      "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings",
+      "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+      "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+      "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+      "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+      "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+      "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://landregistry.data.gov.uk/app/ukhpi",
+      "target": "https://landregistry.data.gov.uk/app/ukhpi",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19.md",
+      "anchor": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
-      "anchor": "https://www.recordinglaw.com/united-kingdom/tenant-rights/scotland-rent-increase/",
-      "target": "https://www.recordinglaw.com/united-kingdom/tenant-rights/scotland-rent-increase/",
+      "anchor": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+      "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
-      "anchor": "https://landager.com/en/property-compliance/uk/scotland/rent-increases",
-      "target": "https://landager.com/en/property-compliance/uk/scotland/rent-increases",
+      "anchor": "https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy",
+      "target": "https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
-      "anchor": "https://landlordstartguide.com/blog/scotland-rent-increase-new-rules-2025-2026",
-      "target": "https://landlordstartguide.com/blog/scotland-rent-increase-new-rules-2025-2026",
+      "anchor": "https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/",
+      "target": "https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
-      "anchor": "https://www.bbc.co.uk/news/articles/cqx29lnzr48po",
-      "target": "https://www.bbc.co.uk/news/articles/cqx29lnzr48po",
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "anchor": "https://www.mygov.scot/create-rent-increase-referral",
+      "target": "https://www.mygov.scot/create-rent-increase-referral",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "anchor": "https://www.gov.scot/publications/about-rent-service-scotland/",
+      "target": "https://www.gov.scot/publications/about-rent-service-scotland/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "anchor": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "anchor": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+      "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "anchor": "https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief",
+      "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "anchor": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+      "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "anchor": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd.md",
+      "anchor": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -453,27 +593,6 @@
     },
     {
       "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
-      "anchor": "https://www.savills.co.uk/landing-pages/landscope/rentersrightsactnovember2025.pdf",
-      "target": "https://www.savills.co.uk/landing-pages/landscope/rentersrightsactnovember2025.pdf",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
-      "anchor": "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector",
-      "target": "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
-      "anchor": "https://www.huffingtonpost.co.uk/entry/renters-rights-act-rules-tenants-landlords\\_uk\\_69eb86ffe4b08330e41bf58f",
-      "target": "https://www.huffingtonpost.co.uk/entry/renters-rights-act-rules-tenants-landlords_uk_69eb86ffe4b08330e41bf58f",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
       "anchor": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
       "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
       "generic": false,
@@ -481,71 +600,92 @@
     },
     {
       "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
-      "anchor": "https://www.landlordzone.co.uk/news/joint-tenancies---what-changed-under-the-renters-rights-act",
-      "target": "https://www.landlordzone.co.uk/news/joint-tenancies---what-changed-under-the-renters-rights-act",
+      "anchor": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+      "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
-      "anchor": "https://www.legal500.com/intelligence/united-kingdom/real-estate-and-construction/tenancy-in-england-after-the-renters-rights-act-2025",
-      "target": "https://www.legal500.com/intelligence/united-kingdom/real-estate-and-construction/tenancy-in-england-after-the-renters-rights-act-2025",
+      "anchor": "https://england.shelter.org.uk/housing\\_advice/private\\_renting/renters\\_rights\\_act\\_changes\\_for\\_private\\_renters",
+      "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://england.shelter.org.uk/housing\\_advice/private\\_renting",
+      "target": "https://england.shelter.org.uk/housing_advice/private_renting",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+      "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+      "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+      "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+      "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+      "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505.md",
+      "anchor": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
-      "anchor": "https://www.landlordzone.co.uk/news/joint-tenancies---what-changed-under-the-renters-rights-act",
-      "target": "https://www.landlordzone.co.uk/news/joint-tenancies---what-changed-under-the-renters-rights-act",
+      "anchor": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+      "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
-      "anchor": "https://www.russell-cooke.co.uk/news-and-insights/news/renters-rights-act-2025-unforeseen-dangers-for-joint-tenants",
-      "target": "https://www.russell-cooke.co.uk/news-and-insights/news/renters-rights-act-2025-unforeseen-dangers-for-joint-tenants",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
-      "anchor": "https://www.landlordhq.uk/blog/joint-tenancies-when-one-tenant-leaves",
-      "target": "https://www.landlordhq.uk/blog/joint-tenancies-when-one-tenant-leaves",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
-      "anchor": "https://www.chroniclelive.co.uk/news/uk-news/most-tenants-england-not-aware-34951802",
-      "target": "https://www.chroniclelive.co.uk/news/uk-news/most-tenants-england-not-aware-34951802",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
-      "anchor": "https://www.propertywire.com/news/uk/tenants-stay-put-after-renters-rights-act-lomond-finds/",
-      "target": "https://www.propertywire.com/news/uk/tenants-stay-put-after-renters-rights-act-lomond-finds/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
-      "anchor": "https://propertyindustryeye.com/tenants-sit-tight-as-competition-for-rental-homes-intensifies/",
-      "target": "https://propertyindustryeye.com/tenants-sit-tight-as-competition-for-rental-homes-intensifies/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
-      "anchor": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/evictions-plummet-since-renters-rights-act-introduction/",
-      "target": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/evictions-plummet-since-renters-rights-act-introduction/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
-      "anchor": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/renters-rights-act-means-more-tenants-staying-put/",
-      "target": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/renters-rights-act-means-more-tenants-staying-put/",
+      "anchor": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
       "generic": false,
       "probable_mismatch": false
     },
@@ -557,142 +697,142 @@
       "probable_mismatch": false
     },
     {
-      "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://rentingvsbuycalculator.com/",
-      "target": "https://rentingvsbuycalculator.com/",
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
+      "anchor": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+      "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
+      "anchor": "https://england.shelter.org.uk/housing\\_advice/private\\_renting/renters\\_rights\\_act\\_changes\\_for\\_private\\_renters",
+      "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad.md",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://www.buyrentauction.com/guides/renting-vs-buying-2026",
-      "target": "https://www.buyrentauction.com/guides/renting-vs-buying-2026",
+      "anchor": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+      "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://www.calcwise.tools/calculators/rent-vs-buy",
-      "target": "https://www.calcwise.tools/calculators/rent-vs-buy",
+      "anchor": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+      "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://calcforu.com/en/rent-vs-buy-calculator",
-      "target": "https://calcforu.com/en/rent-vs-buy-calculator",
+      "anchor": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://freetoolhub.org/rent-vs-buy-calculator/",
-      "target": "https://freetoolhub.org/rent-vs-buy-calculator/",
+      "anchor": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://calculator.academy/rent-vs-buy-calculator/",
-      "target": "https://calculator.academy/rent-vs-buy-calculator/",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://poqet.io/renting-vs-owning-long-term-uk/",
-      "target": "https://poqet.io/renting-vs-owning-long-term-uk/",
+      "anchor": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+      "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://ukfinancecalculator.co.uk/rent-vs-buy-calculator.html",
-      "target": "https://ukfinancecalculator.co.uk/rent-vs-buy-calculator.html",
+      "anchor": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+      "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://calculatorhub.com/tools/rent-vs-buy-breakeven-calculator/",
-      "target": "https://calculatorhub.com/tools/rent-vs-buy-breakeven-calculator/",
+      "anchor": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+      "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://statlinks.oecdcode.org/102014111P1G026.XLS",
-      "target": "https://statlinks.oecdcode.org/102014111P1G026.XLS",
+      "anchor": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+      "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://www.propertypassport.uk/guides/buy-vs-rent-calculator-how-to-compare-true-cost",
-      "target": "https://www.propertypassport.uk/guides/buy-vs-rent-calculator-how-to-compare-true-cost",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://www.cost-saver.co.uk/blog/rent-vs-buy-reality-mistakes-hidden-costs",
-      "target": "https://www.cost-saver.co.uk/blog/rent-vs-buy-reality-mistakes-hidden-costs",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://truevaluecalc.com/rent-vs-buy-calculator/",
-      "target": "https://truevaluecalc.com/rent-vs-buy-calculator/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://ukcalculator.com/rent-vs-buy-calculator.html",
-      "target": "https://ukcalculator.com/rent-vs-buy-calculator.html",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2.md",
-      "anchor": "https://calchub.uk/compare/renting-vs-buying-2026/",
-      "target": "https://calchub.uk/compare/renting-vs-buying-2026/",
+      "anchor": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+      "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4.md",
-      "anchor": "https://www.propertypassport.uk/guides/opportunity-cost-of-house-deposit-explained",
-      "target": "https://www.propertypassport.uk/guides/opportunity-cost-of-house-deposit-explained",
+      "anchor": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+      "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4.md",
-      "anchor": "https://www.moneymeister.co.uk/tools/rent-vs-buy-calculator",
-      "target": "https://www.moneymeister.co.uk/tools/rent-vs-buy-calculator",
+      "anchor": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+      "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4.md",
-      "anchor": "https://mmdai.net/uk/rent-vs-buy-explained/",
-      "target": "https://mmdai.net/uk/rent-vs-buy-explained/",
+      "anchor": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4.md",
-      "anchor": "https://am.jpmorgan.com/gb/en/asset-management/adv/insights/market-insights/market-updates/the-uks-savings-opportunity/",
-      "target": "https://am.jpmorgan.com/gb/en/asset-management/adv/insights/market-insights/market-updates/the-uks-savings-opportunity/",
+      "anchor": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4.md",
-      "anchor": "https://home.barclays/insights/2026/02/Missed-Opportunity-Cost-Of-Cash/",
-      "target": "https://home.barclays/insights/2026/02/Missed-Opportunity-Cost-Of-Cash/",
+      "anchor": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4.md",
+      "anchor": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+      "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4.md",
+      "anchor": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+      "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
       "generic": false,
       "probable_mismatch": false
     }

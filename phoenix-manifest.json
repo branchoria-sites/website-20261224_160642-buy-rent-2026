@@ -12,9 +12,9 @@
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-43bf91014f0ae57786ae",
+  "release_id": "release-52d981cafb38177cab57",
   "previous_release_id": "",
-  "generated_at": "2026-12-24T20:17:14Z",
+  "generated_at": "2026-12-25T03:22:03Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -23,7 +23,7 @@
       "identity_source": "article_manifest",
       "canonical_url": "/buying-versus-renting-a-home-in-the-uk/",
       "title": "Is Buying Still Worth It in the UK in 2026?",
-      "summary": "Buying is not automatically the financially superior choice in 2026. In the latest national snapshot, average rent was £1,547 a month against £1,670 for a new mortgage repayment on a typical asking-price home—a £123 monthly advantage to renting before ownership costs are added.",
+      "summary": "Buying is not automatically the financially superior choice in 2026. The latest official snapshot shows the UK average private rent at £1,415 a month, up 3.6% over the 12 months to November 2026, while the average UK house price was £273,000, up 1.1% over the 12 months to October 2026.",
       "hierarchy": {
         "level": 1,
         "parent_id": null
@@ -37,9 +37,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:487da1e140e2e94e01b8c29f8dd1bb3dea70cb339c426f72e57b989d942a07bb",
+      "content_fingerprint": "sha256:33d3b112d5f64cafc391abc825a217ecf9651edd53229bd616177948488d07eb",
       "reconciliation_fingerprint": "sha256:da3adeb8d12fb90dde7ba5ee853cc2c50aa2b4ee3b5b799daff02cb80c071545",
-      "updated_at": "2026-12-24T20:16:03Z"
+      "updated_at": "2026-12-25T03:21:11Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:8cb77eb8562c96f03d6673d4",
@@ -64,7 +64,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:7e77281c7d18a8f5faf4baac9b523e89a2a8657781acbd024291338474ae321f",
       "reconciliation_fingerprint": "sha256:dcea26cef94ec8c3730a8b1560707138aee01fdb3749ee8038b5d72897b22ae6",
-      "updated_at": "2026-12-24T20:16:18Z"
+      "updated_at": "2026-12-25T03:21:21Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:f69ce50bea5a220128b5455c",
@@ -86,7 +86,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:8df70f023df11255cd9398fa1bfb9c1cb0df821c7c9c58123eb4140b4040138a",
       "reconciliation_fingerprint": "sha256:5c64647dc93c8c69f28dbec5e56fc65996a356c99a1f73f22db6ef2ca5e85968",
-      "updated_at": "2026-12-24T20:15:42Z"
+      "updated_at": "2026-12-25T03:20:53Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:5251705d0b0b63f88342f3b2",
@@ -112,7 +112,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:7412395fafeb255491ef1130effc11ee4b0328a251736f695eb87a74d61d1538",
       "reconciliation_fingerprint": "sha256:1febc1839f23a3a043c0bb573c31244151b3abdcdfb0ab23051ca06b200bff90",
-      "updated_at": "2026-12-24T20:17:01Z"
+      "updated_at": "2026-12-25T03:21:56Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:155cd9174cbeeb17e444a28e",
@@ -134,7 +134,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:ed8bc10315588d2cf9002dc1da9bd8c236541b5bb2907542cb58d0d493b811ca",
       "reconciliation_fingerprint": "sha256:a65425186aa98ad290d13098fd1934afc657d3b88700774713e0dedc040c4cf0",
-      "updated_at": "2026-12-24T20:15:42Z"
+      "updated_at": "2026-12-25T03:20:53Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:fdf92c139694b4b2260e3928",
@@ -159,7 +159,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:fd3adbedf1339dc890d02c644824a912685beb9ef124197870aaa47f8c74615d",
       "reconciliation_fingerprint": "sha256:5c8c0e93524e157e2b9e88334d6d6191734462beddc137188df098c8a2868a23",
-      "updated_at": "2026-12-24T20:16:11Z"
+      "updated_at": "2026-12-25T03:21:16Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:8c903a835682aecf92ad00ad",
@@ -181,7 +181,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:348a552af857d13465f17d64f5ca2645c9a763282c8e518fa58c435e15dc1311",
       "reconciliation_fingerprint": "sha256:1e249e503d5f428e0164f287d166a8e6b8ecd395c53b982f9091a701e800b3f4",
-      "updated_at": "2026-12-24T20:15:42Z"
+      "updated_at": "2026-12-25T03:20:53Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:8ec86d3fae382ce1c6fad8c5",
@@ -207,7 +207,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:0afef2975e4aaed78743c30a3be5ea01bdf149aaa8295b38be3f67bfe8ad5102",
       "reconciliation_fingerprint": "sha256:a9bb6b9bc32c9e194b6b871209b64c062cdaa25983ab1ab80c0fdee05bdba4c2",
-      "updated_at": "2026-12-24T20:16:44Z"
+      "updated_at": "2026-12-25T03:21:41Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:c0b9fd11a84e0f04d24ba0bf",
@@ -232,7 +232,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:8a88782f1b7f6e8d52d3f65e7c3fe3a792fbf036ec3d1d86943826207f0a723b",
       "reconciliation_fingerprint": "sha256:ec2986a028e1802d54ec254818a79d82e9dd2a48348a239c5c42c18d1834f8f6",
-      "updated_at": "2026-12-24T20:16:20Z"
+      "updated_at": "2026-12-25T03:21:22Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:a3c2dc3d1a08e69a2698cd8e",
@@ -240,7 +240,7 @@
       "identity_source": "generated_parent_logical_id",
       "canonical_url": "/regional-gaps/contents/",
       "title": "All Topics",
-      "summary": "Guide to sub-topic pages of Regional gaps, covering In Scotland, Do Rent Increase Rules Make....",
+      "summary": "Guide to sub-topic pages of Regional gaps, covering In Scotland, Do Rent Increase Rules Make Buying Less Necessary?.",
       "hierarchy": {
         "level": 3,
         "parent_id": "captain-20261224-buy-or-rent-2026:page:c0b9fd11a84e0f04d24ba0bf"
@@ -252,9 +252,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:4e1dc76847d53eac8e8dbaf43215577c3f58f2fa802b0e4925fbb6f72ba96448",
+      "content_fingerprint": "sha256:0fc6853077d7de75ee8a15123d68c5594ebadd9fc06b021a396423cabf334898",
       "reconciliation_fingerprint": "sha256:53a1c610c6ba90d0cb5ae08c76c923d459fd40888b4bf6fa3797de53f3f1c63e",
-      "updated_at": "2026-12-24T20:15:42Z"
+      "updated_at": "2026-12-25T03:20:53Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:17f3171cfc3c9d35101bf694",
@@ -280,7 +280,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:cfad145a0cf195473ea1e3818a34a2af7a24ca87e671d0b363669f9a76ffd210",
       "reconciliation_fingerprint": "sha256:6cd70f801b70414fc0113569e0cc772e5bcefe336c62f6c8a5f6291667c398d8",
-      "updated_at": "2026-12-24T20:16:45Z"
+      "updated_at": "2026-12-25T03:21:46Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:fb450efd246e335cf7270217",
@@ -305,7 +305,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:4c6d89d5554e22c2f767fa89d3ca697fc9703e7fbb0fcd0b22c9f6ca870f073e",
       "reconciliation_fingerprint": "sha256:a829b402af7bccaa6b183280e08e23170892894cfad8d0a3de77a427c3941ea1",
-      "updated_at": "2026-12-24T20:16:31Z"
+      "updated_at": "2026-12-25T03:21:33Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:e6a925c7bbb5d4ec8034ae3e",
@@ -327,7 +327,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:8c6e8d4bc5f8ae089571d0323d566f2ef093c2cd73bc50e8584daa32aebdc1e7",
       "reconciliation_fingerprint": "sha256:fdda2ea61d51792fdc674ab5d1b068fe00cf7b103341a1e6eaa17fb9a0563855",
-      "updated_at": "2026-12-24T20:15:42Z"
+      "updated_at": "2026-12-25T03:20:53Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:9ad951ab2a938eb8aadf1e79",
@@ -353,7 +353,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:3f440deec7fd305b78625d7665fa6edacbba7ad79dcca28af32bc3d8f1a4abc7",
       "reconciliation_fingerprint": "sha256:c4254efa1898f6af148b8736e63f19a24c6e59757864ff8cbd95fa8ca88b6fd4",
-      "updated_at": "2026-12-24T20:17:02Z"
+      "updated_at": "2026-12-25T03:22:00Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:3ba3fac7b45e04e9408edfad",
@@ -378,7 +378,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:99cf851704857e53ed8d84f4f95aae480596388d7f0ac07e11cddcef69a924b2",
       "reconciliation_fingerprint": "sha256:af8f8a58ca469e5957f894918dd8e00d981b63f916d3b00deffe7949c2167f6f",
-      "updated_at": "2026-12-24T20:16:35Z"
+      "updated_at": "2026-12-25T03:21:34Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:a4cff486571fdd9381936a9f",
@@ -404,7 +404,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:f943d81ceb17cb72d32738ef4b785dfff0f9ed4d435de9137e1c04e44fd2d575",
       "reconciliation_fingerprint": "sha256:4086ea08d021cb35701eb0099680f049f0c72548700bf69e8e5291deab8ec1b4",
-      "updated_at": "2026-12-24T20:16:50Z"
+      "updated_at": "2026-12-25T03:21:47Z"
     },
     {
       "id": "captain-20261224-buy-or-rent-2026:page:4c91fce7ca3fee78823cc7e5",
@@ -426,7 +426,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:1c3975360516cd39a16541aba50a9555cd12f9639e19221f3789c4c662e6d44e",
       "reconciliation_fingerprint": "sha256:c3e7975d3864e067f0721e0229453973ead00f880da27e114082675961df0c67",
-      "updated_at": "2026-12-24T20:15:42Z"
+      "updated_at": "2026-12-25T03:20:53Z"
     }
   ]
 }

@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-24 20:17:16"
+last_modified_at: "2026-12-25 03:22:05"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -33,7 +33,7 @@ The site is served as static files by GitHub Pages. GitHub's own privacy policy 
 
 ## Analytics {#analytics}
 
-This site uses Google Analytics 4 to understand aggregate usage, such as which pages are visited and for how long. Google Analytics sets cookies (for example the `_ga` cookie) in your browser for this purpose. You can block or delete these cookies in your browser settings, or use Google's opt-out mechanisms for Google Analytics.
+This site does not currently use analytics tracking services.
 
 ## Embedded content and third-party requests {#embedded-content-and-third-party-requests}
 
@@ -49,4 +49,4 @@ We do not sell personal information, we do not run user profiles or newsletters,
 
 ## Changes {#changes}
 
-This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-24.
+This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-25.

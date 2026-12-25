@@ -1153,6 +1153,20 @@ body.page-home .home-mode-panel[data-home-mode-panel="vertical"],
   stroke-width: 1.75;
 }
 
+.appearance-toggle {
+  width: auto;
+  min-width: 0;
+  padding: 0 0.72rem;
+  gap: 0.42rem;
+}
+
+.appearance-toggle-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
 .appearance-panel {
   position: static;
   width: 100%;
@@ -1734,6 +1748,16 @@ body.left-sidebar-collapsed.right-sidebar-collapsed {
 
 .sidebar-hide-btn {
   text-transform: lowercase;
+}
+
+/* Desktop: the mobile drawer header and its close buttons belong to the
+   collapsible mobile sidebar only. On desktop the section header alone
+   labels the rail, and the header dock controls restore a collapsed rail. */
+@media (min-width: 981px) {
+  .mobile-sidebar-header,
+  .sidebar-hide-btn {
+    display: none;
+  }
 }
 
 .sidebar-filter {
@@ -2879,12 +2903,20 @@ body.page-article .appearance-control {
   margin-bottom: 0.58rem;
 }
 
-body.page-article .appearance-toggle,
 body.page-article .sidebar-dock-toggle {
   width: 2.2rem;
   min-width: 2.2rem;
   height: 2.2rem;
   min-height: 2.2rem;
+}
+
+body.page-article .appearance-toggle {
+  width: auto;
+  min-width: 0;
+  height: 2.2rem;
+  min-height: 2.2rem;
+  padding: 0 0.62rem;
+  gap: 0.36rem;
 }
 
 body.page-article .appearance-panel,
@@ -9067,7 +9099,12 @@ body {
   overflow: hidden;
   flex-shrink: 0;
   border: 1px solid rgba(23, 32, 56, 0.1);
-  background: linear-gradient(180deg, rgba(244, 248, 252, 0.96) 0%, rgba(233, 240, 248, 0.9) 100%);
+  background: #f8fafc;
+}
+
+:root[data-theme="dark"] .ct-node-thumb {
+  background: #0f172a;
+  border-color: rgba(126, 210, 223, 0.2);
 }
 .ct-node-root .ct-node-thumb {
   width: 5.15rem;
@@ -9101,7 +9138,7 @@ body {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   padding: 0.04rem;
 }
@@ -14862,21 +14899,27 @@ body.page-home .home-adaptive-home--focused-tree .home-vertical-node[data-semant
 
   .home-structure-stat {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
-    gap: 0.22rem;
-    padding: 0.26rem 0.34rem;
+    gap: 0.08rem 0.3rem;
+    padding: 0.26rem 0.4rem;
+    min-width: 0;
   }
 
   .home-structure-stat dt {
     font-size: max(0.75rem, calc(0.73 * var(--reading-font-size)));
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    min-width: 0;
   }
 
   .home-structure-stat dd {
     font-size: 0.75rem;
     line-height: 1.08;
     text-align: right;
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   .ct-node-root {
@@ -17315,10 +17358,10 @@ body.page-article .article-hero {
 }
 
 body.page-article .article-hero h1 {
-  max-width: 32ch;
-  font-size: clamp(1.9rem, 3.2vw, 3rem);
-  line-height: 1.02;
-  letter-spacing: -0.035em;
+  max-width: 36ch;
+  font-size: clamp(1.8rem, 2.5vw, 2.45rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
 }
 
 body.page-article .article-hero-summary {
@@ -18100,7 +18143,7 @@ body.page-article #page-sidebar .sidebar-link.is-current,
 .home-vertical-bubble.ct-node .ct-node-thumb > img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 

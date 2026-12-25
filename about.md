@@ -3,7 +3,7 @@ layout: default
 title: "About Rent or Buy 2026"
 permalink: /about/
 description: "What Rent or Buy 2026 covers and how its content is produced."
-last_modified_at: "2026-12-24 20:17:16"
+last_modified_at: "2026-12-25 03:22:05"
 structured_data_article: false
 toc_items:
   - level: 2

@@ -92,12 +92,14 @@
             <div class="appearance-control" data-appearance-control>
               <button class="appearance-toggle" type="button" data-appearance-button aria-expanded="false" aria-controls="appearance-panel" aria-label="{{ ui.show_appearance_settings | default: 'Show appearance settings' | escape }}" title="{{ ui.show_appearance_settings | default: 'Show appearance settings' | escape }}">
                 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <circle cx="8" cy="12" r="3"></circle>
-                  <circle cx="16" cy="12" r="3"></circle>
-                  <path d="M11 12h2"></path>
-                  <path d="M2.5 11.8H5"></path>
-                  <path d="M19 11.8h2.5"></path>
+                  <path d="M4 7h8"></path>
+                  <path d="M16 7h4"></path>
+                  <circle cx="14" cy="7" r="2"></circle>
+                  <path d="M4 17h4"></path>
+                  <path d="M12 17h8"></path>
+                  <circle cx="10" cy="17" r="2"></circle>
                 </svg>
+                <span class="appearance-toggle-label">{{ ui.appearance | default: 'Appearance' }}</span>
               </button>
               <div class="appearance-toast" data-appearance-toast hidden>{{ ui.appearance_menu_moved_here | default: 'The appearance menu has moved here.' }}</div>
               <section class="appearance-panel" id="appearance-panel" data-appearance-panel hidden>
@@ -491,6 +493,7 @@
               {%- endcomment -%}
               {%- assign __affiliate_rel_content = content | replace: '<a href="https://www.amazon.com', '<a rel="sponsored nofollow noopener" href="https://www.amazon.com' | replace: '<a href="https://www.amazon.co.uk', '<a rel="sponsored nofollow noopener" href="https://www.amazon.co.uk' | replace: '<a href="https://www.ebay.com', '<a rel="sponsored nofollow noopener" href="https://www.ebay.com' | replace: '<a href="https://www.ebay.co.uk', '<a rel="sponsored nofollow noopener" href="https://www.ebay.co.uk'-%}
               {% include archetype-components.html %}
+              {% include decision-components.html %}
               {{ __affiliate_rel_content }}
               {%- include video-media.html %}
               {% if is_home %}
