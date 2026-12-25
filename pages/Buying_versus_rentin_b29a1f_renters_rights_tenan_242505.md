@@ -490,8 +490,8 @@ next_link:
   permalink: /true-costs/
   short_title: True costs
   heading_title: What Does Buying Really Cost Beyond the Mortgage?
-date: '2026-12-25 03:21:33'
-last_modified_at: '2026-12-25 03:21:33'
+date: '2026-12-25 05:44:06'
+last_modified_at: '2026-12-25 05:44:06'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-overview-social-762d905afd.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-overview.webp
@@ -512,7 +512,7 @@ role_data:
   - How long will you stay? If a move is likely within two to three years, purchase and sale costs are hard to recover.
   - Can you absorb a rate rise? Bank Rate is 4%, and the OBR expects the effective mortgage rate to rise towards 5% by 2031.
   summary: 'Since 1 May 2026, private renters in England have had a substantially different legal position from tenants elsewhere in the UK. The Renters’ Rights Act 2025 abolished section 21 “no-fault” evictions and converted assured shorthold tenancies into periodic tenancies. Scotland, Wales and Northern Ireland remain separate regimes: the Act is largely England-only, although specific provisions extend to Scotland and…'
-  heading: Buying versus rentin renters rights tenan
+  heading: How Secure Is Renting Across the UK in 2026?
 source_count: 13
 decision_summary:
   verdict: The Renters’ Rights Act 2025 gives English private tenants more security, but renting still carries rent and supply risk; the buy-or-rent decision depends on the local arithmetic and your horizon.
@@ -532,7 +532,6 @@ For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/zAvnHgYaNn4" title="The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer">The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News</a></p><p class="youtube-embed-meta">Channel: BBC News</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=zAvnHgYaNn4">Open on YouTube</a></p></div></div></div>
 
 ## Introduction {#introduction}
 
@@ -582,7 +581,6 @@ Joint tenancies are a specific area where the rules interact with the new period
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" title="Renting vs Buying a Home in 2026 | UK Accountant Explains" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Rent increases, deposits and landlord duties: what is settled {#rent-increases-deposits-and-landlord-duties-what-is-settled}
 
@@ -688,7 +686,6 @@ The main caveat is that the Act’s effects are still working through the market
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" title="Renting vs Buying a Home in the UK (2026) — What No One Tells You" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

@@ -12,8 +12,8 @@ permalink: /true-costs/contents/
 description: Guide to sub-topic pages of True costs, covering Deposit opportunity
   cost.
 breadcrumb_title: 'True costs: All Topics'
-date: '2026-12-25 03:20:53'
-last_modified_at: '2026-12-25 03:20:53'
+date: '2026-12-25 05:43:25'
+last_modified_at: '2026-12-25 05:43:25'
 media_optional: true
 layout: default
 is_topic_index: true

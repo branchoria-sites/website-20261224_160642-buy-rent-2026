@@ -460,8 +460,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 03:21:41'
-last_modified_at: '2026-12-25 03:21:41'
+date: '2026-12-25 05:44:14'
+last_modified_at: '2026-12-25 05:44:14'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467-overview-social-53f08871cd.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467-overview.webp
@@ -481,7 +481,7 @@ role_data:
   - Tracker. Follows the Bank of England Bank Rate plus a margin. It can fall as well as rise, but the payment can move quickly.
   - Standard variable rate. The lender’s default rate. It is usually higher and more volatile than a fixed or tracker deal, and it is a failure state rather than a plan.
   summary: Start six months before the fix ends, and treat the lender’s standard variable rate as a failure state rather than a default. The Office for Budget Responsibility expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031 as fixed deals expire and borrowers remortgage. The Bank of England Bank Rate was raised in November 2026 and held at 4% on 17 December…
-  heading: Buying versus rentin mortgage rate shock remortgage cliff 202
+  heading: Can Your Payment Survive the 2026 Remortgage Cliff?
 source_count: 10
 decision_summary:
   verdict: If your fixed deal ends in 2026 or 2027, start reviewing options six months out and do not drift onto the standard variable rate.
@@ -561,7 +561,6 @@ The timing differs by borrower. Some fixes end in 2026, some in 2027 and some la
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" title="Renting vs Buying a Home in 2026 | UK Accountant Explains" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Fix or track at the cliff edge {#fix-or-track-at-the-cliff-edge}
 
@@ -655,7 +654,6 @@ The practical protection is a cash buffer and a realistic horizon. If a rate ris
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" title="Renting vs Buying a Home in the UK (2026) — What No One Tells You" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">

@@ -457,8 +457,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 03:21:46'
-last_modified_at: '2026-12-25 03:21:46'
+date: '2026-12-25 05:44:23'
+last_modified_at: '2026-12-25 05:44:23'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd-overview-social-7169b16ade.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd-overview.webp
@@ -480,7 +480,7 @@ role_data:
   - Test a price fall. Scottish prices rose 3.1% over the year to October 2026, but a fall would still affect a buyer with a small deposit.
   - Rent increases if you have a private residential tenancy — mygov.scot. https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy. Accessed 24 December 2026.
   summary: In Scotland in 2026, the rent-increase rules do not make buying unnecessary. What they do is make the renting side of the break-even slightly more predictable in timing, not cheaper in amount. A landlord cannot raise rent more than once every 12 months, must give at least three months’ written notice using the official notice, and the tenant can challenge the increase through Rent Service Scotland. There is…
-  heading: Buying versus rentin regional four nation scotland rent rules
+  heading: In Scotland, Do Rent Increase Rules Make Buying Less Necessary?
 source_count: 12
 decision_summary:
   verdict: Scottish rent rules make rent increases predictable in timing and challengeable in amount, but they do not cap rents; buying still depends on local prices, LBTT and how long you stay.
@@ -522,7 +522,6 @@ There is currently no statutory cap on the size of a rent increase unless a Rent
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" title="Renting vs Buying a Home in 2026 | UK Accountant Explains" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 
 
@@ -631,11 +630,9 @@ The main caveat is that the Scottish rules are evolving. The Housing (Scotland) 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/zAvnHgYaNn4" title="The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer">The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News</a></p><p class="youtube-embed-meta">Channel: BBC News</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=zAvnHgYaNn4">Open on YouTube</a></p></div></div></div>
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" title="Renting vs Buying a Home in the UK (2026) — What No One Tells You" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">

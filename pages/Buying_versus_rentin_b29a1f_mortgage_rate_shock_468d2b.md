@@ -496,8 +496,8 @@ next_link:
   permalink: /regional-gaps/
   short_title: Regional gaps
   heading_title: Where Does Buying Still Beat Renting in 2026?
-date: '2026-12-25 03:21:16'
-last_modified_at: '2026-12-25 03:21:16'
+date: '2026-12-25 05:43:49'
+last_modified_at: '2026-12-25 05:43:49'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b-overview-social-01d3b6edfd.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b-overview.webp
@@ -519,7 +519,7 @@ role_data:
   - Overpayments. Many mortgages allow limited overpayments, which can shorten the term and cut interest. Check the allowance and any charge before relying on it.
   - Remortgaging. Budget for the arrangement and valuation costs, and check whether the new deal’s fees outweigh the rate saving. Do not assume the first deal is the best one.
   summary: 'Can your household survive a two-point rate rise? On a £245,700 repayment mortgage over 25 years — the loan on the UK average £273,000 home with a 10% deposit — a move from 4.5% to 6.5% lifts the monthly payment from roughly £1,366 to £1,659, about £293 more before insurance, maintenance or council tax. That is the minimum stress test for a fixed-versus-tracker decision. The risk is concrete in 2026: the Bank of…'
-  heading: Buying versus rentin mortgage rate shock
+  heading: Can Your Household Survive a Two Point Rate Rise?
 source_count: 10
 decision_summary:
   verdict: Stress-test every mortgage at least two percentage points above the initial rate; a fix buys certainty for its term, while a tracker trades certainty for potential savings.
@@ -606,7 +606,6 @@ The main product choices trade certainty against flexibility:
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" title="Renting vs Buying a Home in 2026 | UK Accountant Explains" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Stress-testing repayments and remortgage dates {#stress-testing-repayments-and-remortgage-dates}
 
@@ -708,7 +707,6 @@ The main caveat is that forecasts are not guarantees. The OBR’s expected effec
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" title="Renting vs Buying a Home in the UK (2026) — What No One Tells You" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">

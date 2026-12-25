@@ -457,8 +457,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 03:21:11'
-last_modified_at: '2026-12-25 03:21:11'
+date: '2026-12-25 05:43:44'
+last_modified_at: '2026-12-25 05:43:44'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f-overview-social-0654255c53.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f-overview.webp
@@ -480,7 +480,7 @@ role_data:
   - The risk of forced sale. A buyer who has to sell during a downturn can turn a temporary price fall into a permanent loss.
   - Fixed rate. Gives a known payment for the fix period, but may carry a product fee and an early repayment charge. The risk comes at the end of the fix, when you remortgage or move to a lender’s standard variable rate.
   summary: Buying is not automatically the financially superior choice in 2026. The latest official snapshot shows the UK average private rent at £1,415 a month, up 3.6% over the 12 months to November 2026, while the average UK house price was £273,000, up 1.1% over the 12 months to October 2026. Rents are rising faster than house prices nationally, and in London house prices fell 3.8% over the year. At the same time, the Bank…
-  heading: Buying versus rentin
+  heading: Is Buying Still Worth It in the UK in 2026?
 source_count: 17
 decision_summary:
   verdict: 'There is no universal buy-or-rent winner in 2026: the answer depends on local price-to-rent, how long you stay, and how much rate and price risk you can absorb.'

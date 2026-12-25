@@ -403,15 +403,15 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: How Secure Is Renting Across the UK in 2026? | Buying versus renting a home in the UK in 2026
+parent_title: How Secure Is Renting Across the UK in 2026? | Rent or Buy 2026
 parent_permalink: /renting-rights/
 parent_nav_short_title: Renting rights
 parent_heading_title: How Secure Is Renting Across the UK in 2026?
 ancestor_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Is Buying Still Worth It in the UK in 2026?
+  title: Buying versus renting a home in the UK in 2026
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Is Buying Still Worth It in the UK in 2026?
+  short_title: Buying versus renting a home in the UK in 2026
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_renters_rights_tenan_242505
   title: Renting rights | Is Buying Still Worth It in the UK in 2026?
@@ -420,9 +420,9 @@ ancestor_links:
   heading_title: How Secure Is Renting Across the UK in 2026?
 breadcrumb_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Is Buying Still Worth It in the UK in 2026?
+  title: Buying versus renting a home in the UK in 2026
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Is Buying Still Worth It in the UK in 2026?
+  short_title: Buying versus renting a home in the UK in 2026
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_renters_rights_tenan_242505
   title: Renting rights | Is Buying Still Worth It in the UK in 2026?
@@ -457,8 +457,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 03:22:00'
-last_modified_at: '2026-12-25 03:22:00'
+date: '2026-12-25 05:44:36'
+last_modified_at: '2026-12-25 05:44:36'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-overview-social-c566411b5b.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-overview.webp
@@ -480,7 +480,7 @@ role_data:
   - Keep evidence. Keep copies of the tenancy agreement, notices and deposit information.
   - Guide to the Renters’ Rights Act — GOV.UK. https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act. Accessed 24 December 2026.
   summary: 'The legal position is clear: in England, one joint tenant’s notice can end a periodic tenancy for everyone, and that was true before the Renters’ Rights Act as well. What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can now operate from the start of the tenancy rather than being held off by a fixed term. The practical risk is real but unevenly evidenced: a survey…'
-  heading: Buying versus rentin renters rights tenan 242505 joint tenancy one
+  heading: 'One Tenant Leaves: Can One Notice End Your English Tenancy?'
 source_count: 6
 decision_summary:
   verdict: In England, one joint tenant’s notice can end a periodic tenancy for everyone; sharers should understand the rule and agree a plan before signing.
@@ -525,11 +525,11 @@ The rule itself is not new. In England, where a periodic tenancy is held jointly
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
-<li><a href="{{ '/if-you-invest-the-deposit-instead/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposit opportunity cost</span><span class="article-branch-link-heading">If You Invest the Deposit Instead, Does Renting Win?</span></a></li>
-<li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
-<li><a href="{{ '/true-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">True costs</span><span class="article-branch-link-heading">What Does Buying Really Cost Beyond the Mortgage?</span></a></li>
 <li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
+<li><a href="{{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">In Scotland, Do Rent Increase Rules Make Buying Less Necessary?</span></a></li>
+<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
+<li><a href="{{ '/renting-rights/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Renting rights: All Topics</span></a></li>
+<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 </ul>
 </section>
 </div>
@@ -540,7 +540,6 @@ The rule applies to periodic tenancies in England. Scotland, Wales and Northern 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" title="Renting vs Buying a Home in 2026 | UK Accountant Explains" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Joint and several liability makes the exposure uneven {#joint-and-several-liability-makes-the-exposure-uneven}
 
@@ -617,11 +616,9 @@ The main caveat is that the law is still settling after the 1 May 2026 changes. 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/zAvnHgYaNn4" title="The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer">The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News</a></p><p class="youtube-embed-meta">Channel: BBC News</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=zAvnHgYaNn4">Open on YouTube</a></p></div></div></div>
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" title="Renting vs Buying a Home in the UK (2026) — What No One Tells You" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

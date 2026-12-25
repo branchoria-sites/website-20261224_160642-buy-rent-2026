@@ -12,8 +12,8 @@ permalink: /regional-gaps/contents/
 description: Guide to sub-topic pages of Regional gaps, covering In Scotland, Do Rent
   Increase Rules Make Buying Less Necessary?.
 breadcrumb_title: 'Regional gaps: All Topics'
-date: '2026-12-25 03:20:53'
-last_modified_at: '2026-12-25 03:20:53'
+date: '2026-12-25 05:43:25'
+last_modified_at: '2026-12-25 05:43:25'
 media_optional: true
 layout: default
 is_topic_index: true

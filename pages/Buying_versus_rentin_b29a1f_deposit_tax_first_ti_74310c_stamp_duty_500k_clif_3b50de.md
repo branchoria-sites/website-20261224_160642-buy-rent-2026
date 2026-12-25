@@ -460,8 +460,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 03:21:56'
-last_modified_at: '2026-12-25 03:21:56'
+date: '2026-12-25 05:44:32'
+last_modified_at: '2026-12-25 05:44:32'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de-overview-social-5ac113df2a.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de-overview.webp
@@ -480,7 +480,7 @@ role_data:
   - 'At £500,001, relief is withdrawn and standard rates apply: 2% on £125,000 (£2,500) plus 5% on £250,001 (£12,500.05), giving £15,000.05.'
   - The difference is £5,000.05 for £1 of extra price — a marginal tax rate of over 500,000% at that point.
   summary: The £500,000 stamp duty cliff is real, sharp and highly relevant to first-time buyers in England and Northern Ireland. At £500,000 a qualifying first-time buyer pays £10,000 in Stamp Duty Land Tax (SDLT); at £500,001, first-time buyer relief is withdrawn completely and the bill rises to £15,000.05. That is about £5,000 more for £1 of extra price, and it must be found alongside the deposit and other completion costs.…
-  heading: Buying versus rentin deposit tax first ti stamp duty 500 k clif
+  heading: Why the £500,000 stamp duty cliff hits first time buyers
 source_count: 9
 decision_summary:
   verdict: At £500,001 a first-time buyer in England or Northern Ireland loses relief entirely and the SDLT bill jumps by about £5,000.

@@ -497,8 +497,8 @@ next_link:
   permalink: /mortgage-risk/
   short_title: Mortgage risk
   heading_title: Can Your Household Survive a Two Point Rate Rise?
-date: '2026-12-25 03:21:21'
-last_modified_at: '2026-12-25 03:21:21'
+date: '2026-12-25 05:43:54'
+last_modified_at: '2026-12-25 05:43:54'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-overview-social-e584937817.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-overview.webp
@@ -513,7 +513,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   summary: For a first-time buyer in 2026, the deposit is only one of three cash hurdles. The others are purchase tax and the professional and moving costs that fall due before or at completion. In England and Northern Ireland, first-time buyer relief means no Stamp Duty Land Tax (SDLT) on the first £300,000 of a home, 5% on the portion from £300,000 to £500,000, and no relief above £500,000. Scotland’s first-time buyer relief…
-  heading: Buying versus rentin deposit tax first
+  heading: Can First Time Buyers Still Afford the Deposit in 2026?
 source_count: 11
 decision_summary:
   verdict: 'The deposit is only part of the cash you need: purchase tax and completion costs can add thousands, and the tax rules differ across the four nations.'

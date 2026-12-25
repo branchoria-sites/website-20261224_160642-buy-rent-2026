@@ -490,8 +490,8 @@ prev_link:
   permalink: /renting-rights/
   short_title: Renting rights
   heading_title: How Secure Is Renting Across the UK in 2026?
-date: '2026-12-25 03:21:34'
-last_modified_at: '2026-12-25 03:21:34'
+date: '2026-12-25 05:44:13'
+last_modified_at: '2026-12-25 05:44:13'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-overview-social-0df49424c9.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-overview.webp
@@ -513,7 +513,7 @@ role_data:
   - The opportunity cost of the deposit. Money used for a deposit cannot stay in savings or investments.
   - The risk of forced sale. A buyer who has to sell during a downturn can turn a temporary price fall into a permanent loss.
   summary: The true cost of buying a home in 2026 is not the monthly mortgage repayment. It is the interest that disappears, plus maintenance, buildings insurance, service charges, purchase and sale costs, and the return the deposit could have earned elsewhere. Break-even is the number of years you must stay for the cumulative unrecoverable cost of owning — after crediting equity and any price growth — to fall below the cost…
-  heading: Buying versus rentin true cost break even
+  heading: What Does Buying Really Cost Beyond the Mortgage?
 source_count: 10
 decision_summary:
   verdict: Break-even is driven by interest, maintenance, transaction costs and the opportunity cost of the deposit — not by the mortgage payment alone.
@@ -582,7 +582,6 @@ For a first-time buyer in England at £273,000, SDLT is £0 because the price is
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/zAvnHgYaNn4" title="The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer">The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News</a></p><p class="youtube-embed-meta">Channel: BBC News</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=zAvnHgYaNn4">Open on YouTube</a></p></div></div></div>
 
 ## Break-even timeline and [deposit opportunity cost]({{ 'if-you-invest-the-deposit-instead/' | relative_url }})
 
@@ -613,7 +612,6 @@ The lesson is not that one calculator is right and another wrong. It is that a b
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" title="Renting vs Buying a Home in 2026 | UK Accountant Explains" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Putting the break-even test to work {#putting-the-break-even-test-to-work}
 
@@ -626,7 +624,6 @@ The lesson is not that one calculator is right and another wrong. It is that a b
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" title="Renting vs Buying a Home in the UK (2026) — What No One Tells You" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 ## Common errors that move the answer {#common-errors-that-move-the-answer}
 

@@ -4,67 +4,67 @@
    "id": "/buying-versus-renting-a-home-in-the-uk/",
    "label": "Is Buying Still Worth It in the UK in 2026?",
    "kind": "page",
-   "words": 3430
+   "words": 2883
   },
   {
    "id": "/deposits-and-taxes/",
    "label": "Can First Time Buyers Still Afford the Deposit in 2026?",
    "kind": "page",
-   "words": 2089
+   "words": 1583
   },
   {
    "id": "/stamp-duty-cliff/",
    "label": "Why the £500,000 stamp duty cliff hits first time buyers",
    "kind": "page",
-   "words": 1201
+   "words": 795
   },
   {
    "id": "/mortgage-risk/",
    "label": "Can Your Household Survive a Two Point Rate Rise?",
    "kind": "page",
-   "words": 1542
+   "words": 1090
   },
   {
    "id": "/can-your-payment-survive-the-2026/",
    "label": "Can Your Payment Survive the 2026 Remortgage Cliff?",
    "kind": "page",
-   "words": 1279
+   "words": 791
   },
   {
    "id": "/regional-gaps/",
    "label": "Where Does Buying Still Beat Renting in 2026?",
    "kind": "page",
-   "words": 1592
+   "words": 1263
   },
   {
    "id": "/in-scotland-do-rent-increase-rules-make/",
    "label": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
    "kind": "page",
-   "words": 1380
+   "words": 955
   },
   {
    "id": "/renting-rights/",
    "label": "How Secure Is Renting Across the UK in 2026?",
    "kind": "page",
-   "words": 1279
+   "words": 903
   },
   {
    "id": "/joint-tenancies/",
    "label": "One Tenant Leaves: Can One Notice End Your English Tenancy?",
    "kind": "page",
-   "words": 1069
+   "words": 670
   },
   {
    "id": "/true-costs/",
    "label": "What Does Buying Really Cost Beyond the Mortgage?",
    "kind": "page",
-   "words": 1449
+   "words": 1151
   },
   {
    "id": "/if-you-invest-the-deposit-instead/",
    "label": "If You Invest the Deposit Instead, Does Renting Win?",
    "kind": "page",
-   "words": 1319
+   "words": 943
   }
  ],
  "edges": [
@@ -89,6 +89,346 @@
    "kind": "links_to"
   },
   {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
+   "source": "/buying-versus-renting-a-home-in-the-uk/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
    "source": "/deposits-and-taxes/",
    "target": "/buying-versus-renting-a-home-in-the-uk/",
    "kind": "links_to"
@@ -107,6 +447,306 @@
    "source": "/deposits-and-taxes/",
    "target": "/renting-rights/",
    "kind": "links_to"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/deposits-and-taxes/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
   },
   {
    "source": "/stamp-duty-cliff/",
@@ -129,6 +769,181 @@
    "kind": "links_to"
   },
   {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/stamp-duty-cliff/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
    "source": "/mortgage-risk/",
    "target": "/buying-versus-renting-a-home-in-the-uk/",
    "kind": "links_to"
@@ -149,6 +964,176 @@
    "kind": "links_to"
   },
   {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mortgage-risk/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
    "source": "/can-your-payment-survive-the-2026/",
    "target": "/buying-versus-renting-a-home-in-the-uk/",
    "kind": "links_to"
@@ -167,6 +1152,131 @@
    "source": "/can-your-payment-survive-the-2026/",
    "target": "/stamp-duty-cliff/",
    "kind": "links_to"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
   },
   {
    "source": "/regional-gaps/",
@@ -194,6 +1304,241 @@
    "kind": "links_to"
   },
   {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://landregistry.data.gov.uk/app/ukhpi",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://landregistry.data.gov.uk/app/ukhpi",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://landregistry.data.gov.uk/app/ukhpi",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/regional-gaps/",
+   "target": "https://landregistry.data.gov.uk/app/ukhpi",
+   "kind": "cites"
+  },
+  {
    "source": "/in-scotland-do-rent-increase-rules-make/",
    "target": "/buying-versus-renting-a-home-in-the-uk/",
    "kind": "links_to"
@@ -212,6 +1557,266 @@
    "source": "/in-scotland-do-rent-increase-rules-make/",
    "target": "/renting-rights/",
    "kind": "links_to"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/create-rent-increase-referral",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.gov.scot/publications/about-rent-service-scotland/",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy",
+   "kind": "cites"
   },
   {
    "source": "/renting-rights/",
@@ -244,13 +1849,253 @@
    "kind": "links_to"
   },
   {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.rightmove.co.uk/news/rental-price-tracker/",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting",
+   "kind": "cites"
+  },
+  {
+   "source": "/renting-rights/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
    "source": "/joint-tenancies/",
    "target": "/buying-versus-renting-a-home-in-the-uk/",
    "kind": "links_to"
   },
   {
    "source": "/joint-tenancies/",
-   "target": "/if-you-invest-the-deposit-instead/",
+   "target": "/in-scotland-do-rent-increase-rules-make/",
    "kind": "links_to"
   },
   {
@@ -260,18 +2105,163 @@
   },
   {
    "source": "/joint-tenancies/",
-   "target": "/regional-gaps/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/joint-tenancies/",
    "target": "/renting-rights/",
    "kind": "links_to"
   },
   {
    "source": "/joint-tenancies/",
-   "target": "/true-costs/",
-   "kind": "links_to"
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.zoopla.co.uk/discover/property-news/rental-market-report/",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.legislation.gov.uk/ukpga/2025/26/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/joint-tenancies/",
+   "target": "https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters",
+   "kind": "cites"
   },
   {
    "source": "/true-costs/",
@@ -304,6 +2294,291 @@
    "kind": "links_to"
   },
   {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.moneysavingexpert.com/mortgages/types-of-mortgage/",
+   "kind": "cites"
+  },
+  {
+   "source": "/true-costs/",
+   "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+   "kind": "cites"
+  },
+  {
    "source": "/if-you-invest-the-deposit-instead/",
    "target": "/buying-versus-renting-a-home-in-the-uk/",
    "kind": "links_to"
@@ -327,6 +2602,201 @@
    "source": "/if-you-invest-the-deposit-instead/",
    "target": "/true-costs/",
    "kind": "links_to"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.moneyhelper.org.uk/en/homes/buying-a-home",
+   "kind": "cites"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people",
+   "kind": "cites"
   }
  ]
 }
