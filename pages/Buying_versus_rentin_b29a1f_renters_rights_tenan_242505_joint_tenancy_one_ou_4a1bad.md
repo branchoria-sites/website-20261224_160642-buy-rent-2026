@@ -61,7 +61,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -334,12 +334,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -409,9 +409,9 @@ parent_nav_short_title: Renting rights
 parent_heading_title: How Secure Is Renting Across the UK in 2026?
 ancestor_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Is Buying Still Worth It in the UK in 2026?
+  title: Buying versus renting a home in the UK in 2026
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Is Buying Still Worth It in the UK in 2026?
+  short_title: Buying versus renting a home in the UK in 2026
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_renters_rights_tenan_242505
   title: Renting rights | Is Buying Still Worth It in the UK in 2026?
@@ -420,9 +420,9 @@ ancestor_links:
   heading_title: How Secure Is Renting Across the UK in 2026?
 breadcrumb_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Is Buying Still Worth It in the UK in 2026?
+  title: Buying versus renting a home in the UK in 2026
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Is Buying Still Worth It in the UK in 2026?
+  short_title: Buying versus renting a home in the UK in 2026
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_renters_rights_tenan_242505
   title: Renting rights | Is Buying Still Worth It in the UK in 2026?
@@ -457,8 +457,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 12:42:29'
-last_modified_at: '2026-12-25 12:42:29'
+date: '2026-12-25 22:09:32'
+last_modified_at: '2026-12-25 22:09:32'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-overview-social-c566411b5b.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-overview.webp
@@ -478,9 +478,8 @@ role_data:
   - Check the deposit protection. Confirm the scheme and how deductions will be shared.
   - Consider a separate-room tenancy. Ask whether individual room tenancies are available.
   - Keep evidence. Keep copies of the tenancy agreement, notices and deposit information.
-  - Guide to the Renters’ Rights Act — GOV.UK (2025). https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act. Accessed 24 December 2026.
-  summary: 'The legal position is clear: in England, one joint tenant’s notice can end a periodic tenancy for everyone, and that was true before the Renters’ Rights Act as well. What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can now operate from the start of the tenancy rather than being held off by a fixed term. The practical risk is real but unevenly evidenced: a survey…'
-  intro: 'The legal position is clear: in England, one joint tenant’s notice can end a periodic tenancy for everyone, and that was true before the Renters’ Rights Act as well. What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can now operate from the start of the tenancy rather than being held off by a fixed term. The practical risk is real but unevenly evidenced: a survey…'
+  summary: 'The legal position is clear: in England, one joint tenant’s notice can end a periodic tenancy for everyone, and that was true before the Renters’ Rights Act as well. What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can now operate from the start of the tenancy rather than being held off by a fixed term.'
+  intro: 'The legal position is clear: in England, one joint tenant’s notice can end a periodic tenancy for everyone, and that was true before the Renters’ Rights Act as well. What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can now operate from the start of the tenancy rather than being held off by a fixed term.'
   heading: 'One Tenant Leaves: Can One Notice End Your English Tenancy?'
 source_count: 6
 decision_summary:
@@ -495,7 +494,7 @@ decision_summary:
   - Joint and several liability means each tenant can be liable for the whole rent.
   - Agree a written plan for notice, replacements and deposit return before signing.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 For the wider context, see [Is Buying Still Worth It in the UK in 2026]({{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}), and [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}) for a related branch.
 
@@ -510,7 +509,7 @@ The legal position is clear: in England, one joint tenant’s notice can end a p
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-overview.webp" | relative_url }}" alt="Overview image for Joint tenancies" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-overview.webp" | relative_url }}" alt="One joint tenant&#x27;s notice can end the tenancy for everyone, so sharers need to know how the rule works before signing." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">One joint tenant&#x27;s notice can end the tenancy for everyone, so sharers need to know how the rule works before signing.</span></figcaption></figure>
 
 ## What the rule changed, and what it did not {#what-the-rule-changed-and-what-it-did-not}
 
@@ -526,18 +525,18 @@ The rule itself is not new. In England, where a periodic tenancy is held jointly
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">In Scotland, Do Rent Increase Rules Make Buying Less Necessary?</span></a></li>
+<li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
+<li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
+<li><a href="{{ '/true-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">True costs</span><span class="article-branch-link-heading">What Does Buying Really Cost Beyond the Mortgage?</span></a></li>
 <li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
-<li><a href="{{ '/renting-rights/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Renting rights: All Topics</span></a></li>
-<li><a href="{{ '/stamp-duty-cliff/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Stamp duty cliff</span><span class="article-branch-link-heading">Why the £500,000 stamp duty cliff hits first time buyers</span></a></li>
 </ul>
 </section>
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
 
-The rule applies to periodic tenancies in England. Scotland, Wales and Northern Ireland have separate tenancy regimes, and the Renters’ Rights Act is largely England-only<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: gov.uk">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Guide to the Renters’ Rights Act — GOV.UK (2025</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England</span></span></span>. Sharers in those nations should check the rules that apply to their tenancy type<span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England</span></span></span>.
+The rule applies to periodic tenancies in England. Scotland, Wales and Northern Ireland have separate tenancy regimes, and the Renters’ Rights Act is largely England-only<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: gov.uk">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Guide to the Renters’ Rights Act — GOV.UK (2025</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England (2026</span></span></span>. Sharers in those nations should check the rules that apply to their tenancy type<span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England (2026</span></span></span>.
 
 
 
@@ -570,13 +569,13 @@ For a household weighing renting against buying, the practical point is that sha
 
 1. **Read the tenancy agreement and the GOV.UK guide.** Understand the one-out-all-out rule and the joint and several liability clause<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: gov.uk">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Guide to the Renters’ Rights Act — GOV.UK (2025</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.legislation.gov.uk/ukpga/2025/26/contents" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: legislation.gov.uk">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">legislation.gov.uk</span><span class="citation-popover-title">Renters’ Rights Act 2025 — legislation.gov.uk (2025</span></span></span>.
 2. **Agree a written plan for notice and replacements.** Decide how much notice will be given and who covers the rent if someone leaves<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.legislation.gov.uk/ukpga/2025/26/contents" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: legislation.gov.uk">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">legislation.gov.uk</span><span class="citation-popover-title">Renters’ Rights Act 2025 — legislation.gov.uk (2025</span></span></span>.
-3. **Check the deposit protection.** Confirm the scheme and how deductions will be shared<span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England</span></span></span>.
+3. **Check the deposit protection.** Confirm the scheme and how deductions will be shared<span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England (2026</span></span></span>.
 4. **Consider a separate-room tenancy.** Ask whether individual room tenancies are available<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.legislation.gov.uk/ukpga/2025/26/contents" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: legislation.gov.uk">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">legislation.gov.uk</span><span class="citation-popover-title">Renters’ Rights Act 2025 — legislation.gov.uk (2025</span></span></span>.
-5. **Keep evidence.** Keep copies of the tenancy agreement, notices and deposit information<span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England</span></span></span>.
+5. **Keep evidence.** Keep copies of the tenancy agreement, notices and deposit information<span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England (2026</span></span></span>.
 
 </div>
 
-The main caveat is that the law is still settling after the 1 May 2026 changes. The government publishes guidance and an information sheet<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: gov.uk">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Guide to the Renters’ Rights Act — GOV.UK (2025</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: ons.gov.uk">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ons.gov.uk</span><span class="citation-popover-title">Private rent and house prices, UK: December 2026 — Office for National Statistics (2026</span></span></span>, and Shelter provides advice for tenants<span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England</span></span></span>. For the wider regime, see our guide to [the Renters’ Rights Act and tenancy security]({{ 'renting-rights/' | relative_url }}); for the overall decision, return to the [main guide]({{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}).
+The main caveat is that the law is still settling after the 1 May 2026 changes. The government publishes guidance and an information sheet<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: gov.uk">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Guide to the Renters’ Rights Act — GOV.UK (2025</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: ons.gov.uk">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ons.gov.uk</span><span class="citation-popover-title">Private rent and house prices, UK: December 2026 — Office for National Statistics (2026</span></span></span>, and Shelter provides advice for tenants<span class="citation-chip-wrap"><a class="citation-chip" href="https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: england.shelter.org.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">england.shelter.org.uk</span><span class="citation-popover-title">Renters’ Rights Act changes for private renters — Shelter England (2026</span></span></span>. For the wider regime, see our guide to [the Renters’ Rights Act and tenancy security]({{ 'renting-rights/' | relative_url }}); for the overall decision, return to the [main guide]({{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}).
 
 <section class="decision-component decision-pros-cons" data-decision-component="pros_cons" aria-labelledby="decision-pros-cons-0-heading">
 <h2 id="decision-pros-cons-0-heading" class="decision-component-title">Joint tenancy vs separate-room tenancy for sharers</h2>
@@ -607,7 +606,7 @@ The main caveat is that the law is still settling after the 1 May 2026 changes. 
 <ul class="decision-checklist-list">
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Understand the one-out-all-out rule<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">One joint tenant’s notice can end a periodic tenancy for everyone in England.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Read the tenancy agreement and the GOV.UK guide to the Renters’ Rights Act.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check the joint and several liability clause<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Each tenant may be liable for the whole rent, not just their share.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask the landlord or agent to explain the clause and what happens if one tenant leaves.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Agree a written plan for notice and replacements<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">A clear plan reduces the risk of a surprise when one tenant wants to leave.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Write down how much notice will be given, how replacements are found and who covers the rent in the meantime.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Agree a written plan for notice and replacements<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">A clear plan reduces the risk of a surprise when one tenant wants to leave.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Write down the notice period, how replacements are found and who pays the rent meanwhile.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check the deposit protection and how it is returned<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Deposits must be protected in a government-approved scheme, and deductions can affect all tenants.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm the scheme and the prescribed information, and agree how deductions will be shared.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Consider a separate-room tenancy if available</p><p class="decision-checklist-why">A separate tenancy for each room can reduce exposure to another tenant’s notice.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask the landlord whether individual room tenancies are offered.</p></div></li>
 </ul>
@@ -627,5 +626,5 @@ The main caveat is that the law is still settling after the 1 May 2026 changes. 
 2. <a id="endnote-2"></a> **Renters’ Rights Act 2025 — legislation.gov.uk (2025).** [https://www.legislation.gov.uk/ukpga/2025/26/contents](https://www.legislation.gov.uk/ukpga/2025/26/contents). Accessed 24 December 2026.
 3. <a id="endnote-3"></a> **The Renters’ Rights Act information sheet 2026 — GOV.UK (2026).** [https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026](https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026). Accessed 24 December 2026.
 4. <a id="endnote-4"></a> **Rental market report — Zoopla (2026).** [https://www.zoopla.co.uk/discover/property-news/rental-market-report/](https://www.zoopla.co.uk/discover/property-news/rental-market-report/). Accessed 24 December 2026.
-5. <a id="endnote-5"></a> **Renters’ Rights Act changes for private renters — Shelter England.** [https://england.shelter.org.uk/housing\_advice/private\_renting/renters\_rights\_act\_changes\_for\_private\_renters](https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Renters’ Rights Act changes for private renters — Shelter England (2026).** [https://england.shelter.org.uk/housing\_advice/private\_renting/renters\_rights\_act\_changes\_for\_private\_renters](https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters). Accessed 24 December 2026.
 6. <a id="endnote-6"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.

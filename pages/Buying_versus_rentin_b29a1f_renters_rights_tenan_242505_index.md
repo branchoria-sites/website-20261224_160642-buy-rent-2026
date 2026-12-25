@@ -11,8 +11,8 @@ nav_short_title: All Topics
 permalink: /renting-rights/contents/
 description: Guide to sub-topic pages of Renting rights, covering Joint tenancies.
 breadcrumb_title: 'Renting rights: All Topics'
-date: '2026-12-25 12:41:08'
-last_modified_at: '2026-12-25 12:41:08'
+date: '2026-12-25 22:04:12'
+last_modified_at: '2026-12-25 22:04:12'
 media_optional: true
 layout: default
 is_topic_index: true

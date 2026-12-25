@@ -12,6 +12,16 @@
  {
   "year": 2009,
   "date": "2009",
+  "text": "It also expects mortgage payments as a share of disposable income to reach 4\u00bc% by 2031, the highest since 2009 .",
+  "markers": [
+   3
+  ],
+  "page": "/buying-versus-renting-a-home-in-the-uk/",
+  "page_title": "Is Buying Still Worth It in the UK in 2026?"
+ },
+ {
+  "year": 2009,
+  "date": "2009",
   "text": "Mortgage payments as a share of disposable income are expected to reach 4\u00bc% by 2031, the highest since 2009 .",
   "markers": [
    3
@@ -87,7 +97,7 @@
  {
   "year": 2025,
   "date": "2025",
-  "text": "| Nation | Purchase tax | First-time buyer position | Tenancy regime | | | --- | --- | --- | --- | | | England | SDLT | No SDLT up to \u00a3300,000; 5% to \u00a3500,000; no relief above \u00a3500,000 | Renters\u2019 Rights Act 2025 applies in England | | | Northern Ireland | SDLT | Same first-time buyer relief as England | Separate Northern Ireland regime | | | Scotland | LBTT | Nil band raised to \u00a3175,000 for first-",
+  "text": "| Nation | Purchase tax | First-time buyer position | Tenancy regime | |---|---|---|---| | England | SDLT | No SDLT up to \u00a3300,000; 5% to \u00a3500,000; no relief above \u00a3500,000 | Renters\u2019 Rights Act 2025 applies in England | | Northern Ireland | SDLT | Same first-time buyer relief as England | Separate Northern Ireland regime | | Scotland | LBTT | Nil band raised to \u00a3175,000 for first-time buyers, wor",
   "markers": [
    7,
    8,
@@ -274,10 +284,8 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "The OBR\u2019s October 2026 Economic and Fiscal Outlook expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031, and mortgage payments as a share of disposable income to reach 4\u00bc% by 2031, the highest since 2009 .",
-  "markers": [
-   3
-  ],
+  "text": "The OBR\u2019s October 2026 Economic and Fiscal Outlook expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031.",
+  "markers": [],
   "page": "/buying-versus-renting-a-home-in-the-uk/",
   "page_title": "Is Buying Still Worth It in the UK in 2026?"
  },
@@ -547,10 +555,8 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Zoopla\u2019s house price index for November 2026 tells a similar story with slightly different numbers: UK average \u00a3273,000, up 0.7% over the year, with Northern Ireland up 5.0%, the North West up 3.0%, the North East up 2.5%, Scotland up 2.3%, Wales up 2.2%, Yorkshire and the Humber up 1.3%, the West Midlands up 1.0%, the East Midlands up 0.9%, the South West down 0.3%, the East of England down 0.5%,",
-  "markers": [
-   2
-  ],
+  "text": "Zoopla\u2019s house price index for November 2026 tells a similar story with slightly different numbers: UK average \u00a3273,000, up 0.7% over the year.",
+  "markers": [],
   "page": "/regional-gaps/",
   "page_title": "Where Does Buying Still Beat Renting in 2026?"
  },
@@ -643,7 +649,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "In England, one joint tenant\u2019s notice can end a periodic tenancy for everyone, and that was true before the Act as well; what changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can operate from the start of the tenancy rather than being held off by a fixed term .",
+  "text": "What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can operate from the start of the tenancy rather than being held off by a fixed term .",
   "markers": [
    1,
    3

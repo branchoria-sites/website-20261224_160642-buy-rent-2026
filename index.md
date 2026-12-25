@@ -5,7 +5,7 @@ page_heading_title: "Is Buying Still Worth It in the UK in 2026?"
 heading_title: "Is Buying Still Worth It in the UK in 2026?"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 12:42:34"
+last_modified_at: "2026-12-25 22:09:45"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -26,7 +26,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -299,12 +299,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -379,7 +379,7 @@ social_card_layout: image
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--focused-tree" data-home-public-intro>
 <div class="home-structure-intro-copy">
-<p class="home-structure-intro-kicker">Topic guide</p>
+<p class="home-structure-intro-kicker">Consumer guide</p>
 <h1 class="home-structure-intro-title">Is Buying Still Worth It in the UK in 2026?</h1>
 <p class="home-structure-intro-summary">Compare the real costs, risks and local trade-offs before deciding.</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
@@ -396,15 +396,11 @@ social_card_layout: image
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
-<dt>Topics</dt>
-<dd>1 topic</dd>
-</div>
-<div class="home-structure-stat">
-<dt>Pages</dt>
+<dt>Length</dt>
 <dd>11 pages</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Guides</dt>
+<dt>Reading guides</dt>
 <dd>5 guides</dd>
 </div>
 <div class="home-structure-stat">
@@ -414,11 +410,80 @@ social_card_layout: image
 </dl>
 </section>
 
+<section class="ed-home ed-home--consumer_research" data-editorial-home data-editorial-archetype="consumer_research" aria-labelledby="ed-home-title">
+<header class="ed-home-head">
+<h2 class="ed-home-title" id="ed-home-title">Start with the decision you are making</h2>
+<p class="ed-home-lede">These pages follow the order a buying decision is usually made in: see the options side by side, weigh the trade-offs, check what to look for, then confirm the details that apply to you.</p>
+</header>
+<ol class="ed-home-route">
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd-Illustration-1-dark.svg' | relative_url }}" alt="Scotland&#x27;s rent-increase rules change how fast the renting side of the break-even grows, and whether buying&#x27;s edge depends…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }}">In Scotland, Do Rent Increase Rules Make Buying Less Necessary?</a></h3>
+<p class="ed-home-card-summary">Scotland&#x27;s rent-increase rules change how fast the renting side of the break-even grows, and whether buying&#x27;s edge depends on staying put.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Buying_versus_rentin_b29a1f-Illustration-1-dark.svg' | relative_url }}" alt="Buying is not automatically the financially superior choice in 2026." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}">Buying versus renting a home in the UK in 2026</a></h3>
+<p class="ed-home-card-summary">Buying is not automatically the financially superior choice in 2026.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b-Illustration-1-dark.svg' | relative_url }}" alt="A mortgage that works at today&#x27;s rate can become unaffordable after a remortgage or a base-rate rise." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/mortgage-risk/' | relative_url }}">Mortgage risk</a></h3>
+<p class="ed-home-card-summary">A mortgage that works at today&#x27;s rate can become unaffordable after a remortgage or a base-rate rise.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-Illustration-1-dark.svg' | relative_url }}" alt="The cash needed at completion can matter more than the monthly mortgage payment, especially for first-time buyers." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/deposits-and-taxes/' | relative_url }}">Deposits and taxes</a></h3>
+<p class="ed-home-card-summary">The cash needed at completion can matter more than the monthly mortgage payment, especially for first-time buyers.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19-Illustration-1-dark.svg' | relative_url }}" alt="The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/regional-gaps/' | relative_url }}">Regional gaps</a></h3>
+<p class="ed-home-card-summary">The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland.</p>
+</div>
+</article>
+</li>
+</ol>
+</section>
+
 <section class="home-adaptive-home home-adaptive-home--focused-tree" data-home-archetype="focused-tree" data-home-level-1-count="1" data-home-level-1-tier="solo" data-home-top-child-tier="balanced" data-home-max-breadth="5" data-home-max-depth="2">
 <section id="home-full-index" class="home-mode-panel is-active home-adaptive-secondary" data-home-mode-panel="vertical" data-home-mode-label="Vertical">
 <section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="5" data-home-vertical-top-count="1">
 <div class="home-hierarchy-band-head">
-<h2 class="home-band-heading" id="home-vertical-heading">Topic Tree</h2>
+<h2 class="home-band-heading" id="home-vertical-heading">Explore the guide</h2>
 </div>
 <div class="home-vertical-actions" role="group" aria-label="Vertical">
 <button class="sidebar-tree-btn" type="button" data-home-vertical-expand-all>Expand all</button>
@@ -441,7 +506,7 @@ social_card_layout: image
 </a>
 <span class="ct-node-badge" title="11 pages" aria-label="11 pages">11 pages</span>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}" title="Rent or Buy 2026" aria-label="Browse the topic hub for Rent or Buy 2026">Browse the topic hub for Rent or Buy 2026</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}" title="Rent or Buy 2026" aria-label="See everything in Rent or Buy 2026">See everything in Rent or Buy 2026</a>
 </div>
 </div>
 </div>
@@ -463,7 +528,7 @@ social_card_layout: image
 <button class="ct-node-badge ct-node-badge-toggle" type="button" data-home-vertical-badge-toggle title="2 pages" aria-label="2 pages" aria-expanded="false">2 pages</button>
 <div class="home-vertical-card-actions">
 <button class="home-vertical-toggle" type="button" data-home-vertical-toggle aria-label="Expand section: Can First Time Buyers Still Afford the Deposit in 2026? | Rent or Buy 2026" aria-expanded="false" aria-controls="home-vertical-children-node-buying-versus-rentin-b29a1f-deposit-tax-first-ti-74310c"><span class="home-vertical-toggle-icon">+</span><span class="home-vertical-toggle-text">Expand section</span></button>
-<a class="topic-card-link home-vertical-read-more" href="{{ 'deposits-and-taxes/' | relative_url }}" title="Can First Time Buyers Still Afford the Deposit in 2026? | Rent or Buy 2026" aria-label="Browse the topic hub for Deposits and taxes">Browse the topic hub for Deposits and taxes</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'deposits-and-taxes/' | relative_url }}" title="Can First Time Buyers Still Afford the Deposit in 2026? | Rent or Buy 2026" aria-label="See everything in Deposits and taxes">See everything in Deposits and taxes</a>
 </div>
 </div>
 </div>
@@ -507,7 +572,7 @@ social_card_layout: image
 <button class="ct-node-badge ct-node-badge-toggle" type="button" data-home-vertical-badge-toggle title="2 pages" aria-label="2 pages" aria-expanded="false">2 pages</button>
 <div class="home-vertical-card-actions">
 <button class="home-vertical-toggle" type="button" data-home-vertical-toggle aria-label="Expand section: Can Your Household Survive a Two Point Rate Rise? | Rent or Buy 2026" aria-expanded="false" aria-controls="home-vertical-children-node-buying-versus-rentin-b29a1f-mortgage-rate-shock-468d2b"><span class="home-vertical-toggle-icon">+</span><span class="home-vertical-toggle-text">Expand section</span></button>
-<a class="topic-card-link home-vertical-read-more" href="{{ 'mortgage-risk/' | relative_url }}" title="Can Your Household Survive a Two Point Rate Rise? | Rent or Buy 2026" aria-label="Browse the topic hub for Mortgage risk">Browse the topic hub for Mortgage risk</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'mortgage-risk/' | relative_url }}" title="Can Your Household Survive a Two Point Rate Rise? | Rent or Buy 2026" aria-label="See everything in Mortgage risk">See everything in Mortgage risk</a>
 </div>
 </div>
 </div>
@@ -551,7 +616,7 @@ social_card_layout: image
 <button class="ct-node-badge ct-node-badge-toggle" type="button" data-home-vertical-badge-toggle title="2 pages" aria-label="2 pages" aria-expanded="false">2 pages</button>
 <div class="home-vertical-card-actions">
 <button class="home-vertical-toggle" type="button" data-home-vertical-toggle aria-label="Expand section: Where Does Buying Still Beat Renting in 2026? | Rent or Buy 2026" aria-expanded="false" aria-controls="home-vertical-children-node-buying-versus-rentin-b29a1f-regional-four-nation-917f19"><span class="home-vertical-toggle-icon">+</span><span class="home-vertical-toggle-text">Expand section</span></button>
-<a class="topic-card-link home-vertical-read-more" href="{{ 'regional-gaps/' | relative_url }}" title="Where Does Buying Still Beat Renting in 2026? | Rent or Buy 2026" aria-label="Browse the topic hub for Regional gaps">Browse the topic hub for Regional gaps</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'regional-gaps/' | relative_url }}" title="Where Does Buying Still Beat Renting in 2026? | Rent or Buy 2026" aria-label="See everything in Regional gaps">See everything in Regional gaps</a>
 </div>
 </div>
 </div>
@@ -595,7 +660,7 @@ social_card_layout: image
 <button class="ct-node-badge ct-node-badge-toggle" type="button" data-home-vertical-badge-toggle title="2 pages" aria-label="2 pages" aria-expanded="false">2 pages</button>
 <div class="home-vertical-card-actions">
 <button class="home-vertical-toggle" type="button" data-home-vertical-toggle aria-label="Expand section: How Secure Is Renting Across the UK in 2026? | Rent or Buy 2026" aria-expanded="false" aria-controls="home-vertical-children-node-buying-versus-rentin-b29a1f-renters-rights-tenan-242505"><span class="home-vertical-toggle-icon">+</span><span class="home-vertical-toggle-text">Expand section</span></button>
-<a class="topic-card-link home-vertical-read-more" href="{{ 'renting-rights/' | relative_url }}" title="How Secure Is Renting Across the UK in 2026? | Rent or Buy 2026" aria-label="Browse the topic hub for Renting rights">Browse the topic hub for Renting rights</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'renting-rights/' | relative_url }}" title="How Secure Is Renting Across the UK in 2026? | Rent or Buy 2026" aria-label="See everything in Renting rights">See everything in Renting rights</a>
 </div>
 </div>
 </div>
@@ -639,7 +704,7 @@ social_card_layout: image
 <button class="ct-node-badge ct-node-badge-toggle" type="button" data-home-vertical-badge-toggle title="2 pages" aria-label="2 pages" aria-expanded="false">2 pages</button>
 <div class="home-vertical-card-actions">
 <button class="home-vertical-toggle" type="button" data-home-vertical-toggle aria-label="Expand section: What Does Buying Really Cost Beyond the Mortgage? | Rent or Buy 2026" aria-expanded="false" aria-controls="home-vertical-children-node-buying-versus-rentin-b29a1f-true-cost-break-even-cd96c2"><span class="home-vertical-toggle-icon">+</span><span class="home-vertical-toggle-text">Expand section</span></button>
-<a class="topic-card-link home-vertical-read-more" href="{{ 'true-costs/' | relative_url }}" title="What Does Buying Really Cost Beyond the Mortgage? | Rent or Buy 2026" aria-label="Browse the topic hub for True costs">Browse the topic hub for True costs</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'true-costs/' | relative_url }}" title="What Does Buying Really Cost Beyond the Mortgage? | Rent or Buy 2026" aria-label="See everything in True costs">See everything in True costs</a>
 </div>
 </div>
 </div>
@@ -669,7 +734,7 @@ social_card_layout: image
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-buying-versus-rentin-b29a1f", "kind": "root", "depth": 0, "level": 1, "basename": "Buying_versus_rentin_b29a1f", "label": "Rent or Buy 2026", "display_label": "Rent or Buy 2026", "full_label": "Rent or Buy 2026", "catchy_title": "Is Buying Still Worth It in the UK in 2026?", "url": "{{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}", "parent_id": "", "count": 11, "semantic_level": "root", "child_total": 5, "level_label": "Overview", "summary": "Buying is not automatically the financially superior choice in 2026. The latest official snapshot shows the UK average private rent at £1,415 a month, up 3.6% over the 12 months to November 2026, while the average UK house price was", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Rent or Buy 2026"}, {"id": "node-buying-versus-rentin-b29a1f-deposit-tax-first-ti-74310c", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c", "label": "Deposits and taxes", "display_label": "Deposits and taxes", "full_label": "Can First Time Buyers Still Afford the Deposit in 2026? | Rent or Buy 2026", "catchy_title": "Can First Time Buyers Still Afford the Deposit in 2026?", "url": "{{ 'deposits-and-taxes/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 0, "summary": "The cash needed at completion can matter more than the monthly mortgage payment, especially for first-time buyers.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Deposits and taxes"}, {"id": "node-buying-versus-rentin-b29a1f-deposit-tax-first-ti-74310c-stamp-duty-500k-clif-3b50de", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de", "label": "Stamp duty cliff", "display_label": "Stamp duty cliff", "full_label": "Why the £500,000 stamp duty cliff hits first time buyers | Deposits and taxes", "catchy_title": "Why the £500,000 stamp duty cliff hits first time buyers", "url": "{{ 'stamp-duty-cliff/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-deposit-tax-first-ti-74310c", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "Crossing £500,000 removes first-time buyer stamp duty relief entirely, adding thousands to the cash needed on completion.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to Stamp duty cliff"}, {"id": "node-buying-versus-rentin-b29a1f-mortgage-rate-shock-468d2b", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b", "label": "Mortgage risk", "display_label": "Mortgage risk", "full_label": "Can Your Household Survive a Two Point Rate Rise? | Rent or Buy 2026", "catchy_title": "Can Your Household Survive a Two Point Rate Rise?", "url": "{{ 'mortgage-risk/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 1, "summary": "A mortgage that works at today's rate can become unaffordable after a remortgage or a base-rate rise.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Mortgage risk"}, {"id": "node-buying-versus-rentin-b29a1f-mortgage-rate-shock-468d2b-remortgage-cliff-202-8c8467", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467", "label": "2026 Remortgage Cliff", "display_label": "2026 Remortgage Cliff", "full_label": "Can Your Payment Survive the 2026 Remortgage Cliff? | Mortgage risk", "catchy_title": "Can Your Payment Survive the 2026 Remortgage Cliff?", "url": "{{ 'can-your-payment-survive-the-2026/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-mortgage-rate-shock-468d2b", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "Almost a million five-year fixes taken out in 2021 are ending in 2026, leaving borrowers to weigh higher fixed rates, trackers and cash buffers.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to 2026 Remortgage Cliff"}, {"id": "node-buying-versus-rentin-b29a1f-regional-four-nation-917f19", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19", "label": "Regional gaps", "display_label": "Regional gaps", "full_label": "Where Does Buying Still Beat Renting in 2026? | Rent or Buy 2026", "catchy_title": "Where Does Buying Still Beat Renting in 2026?", "url": "{{ 'regional-gaps/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 2, "summary": "The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Regional gaps"}, {"id": "node-buying-versus-rentin-b29a1f-regional-four-nation-917f19-scotland-rent-rules-7eb6fd", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd", "label": "In Scotland, Do Rent Increase Rules Make Buying...", "display_label": "In Scotland, Do Rent Increase Rules Make Buying...", "full_label": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary? | Regional gaps", "catchy_title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?", "url": "{{ 'in-scotland-do-rent-increase-rules-make/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-regional-four-nation-917f19", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "Scotland's rent-increase rules change how fast the renting side of the break-even grows, and whether buying's edge depends on staying put.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to In Scotland, Do Rent…", "cta_aria": "Open the guide to In Scotland, Do Rent Increase Rules Make Buying Less Necessary"}, {"id": "node-buying-versus-rentin-b29a1f-renters-rights-tenan-242505", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505", "label": "Renting rights", "display_label": "Renting rights", "full_label": "How Secure Is Renting Across the UK in 2026? | Rent or Buy 2026", "catchy_title": "How Secure Is Renting Across the UK in 2026?", "url": "{{ 'renting-rights/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 3, "summary": "Renting in 2026 is shaped by different tenancy, rent-review and deposit rules in each UK nation.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Renting rights"}, {"id": "node-buying-versus-rentin-b29a1f-renters-rights-tenan-242505-joint-tenancy-one-ou-4a1bad", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad", "label": "Joint tenancies", "display_label": "Joint tenancies", "full_label": "One Tenant Leaves: Can One Notice End Your English Tenancy? | Renting rights", "catchy_title": "One Tenant Leaves: Can One Notice End Your English Tenancy?", "url": "{{ 'joint-tenancies/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-renters-rights-tenan-242505", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "One joint tenant's notice can end the tenancy for everyone, so sharers need to know how the rule works before signing.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to Joint tenancies"}, {"id": "node-buying-versus-rentin-b29a1f-true-cost-break-even-cd96c2", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2", "label": "True costs", "display_label": "True costs", "full_label": "What Does Buying Really Cost Beyond the Mortgage? | Rent or Buy 2026", "catchy_title": "What Does Buying Really Cost Beyond the Mortgage?", "url": "{{ 'true-costs/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 4, "summary": "Monthly repayments hide maintenance, fees and lost interest, so break-even depends on how long you stay.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for True costs"}, {"id": "node-buying-versus-rentin-b29a1f-true-cost-break-even-cd96c2-deposit-opportunity-b5e1b4", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4", "label": "Deposit opportunity cost", "display_label": "Deposit opportunity cost", "full_label": "If You Invest the Deposit Instead, Does Renting Win? | True costs", "catchy_title": "If You Invest the Deposit Instead, Does Renting Win?", "url": "{{ 'if-you-invest-the-deposit-instead/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-true-cost-break-even-cd96c2", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "Assumptions about what a renter earns on the deposit can move UK break-even from roughly six years to more than a decade.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to Deposit opportunity cost"}]}</script>
+<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-buying-versus-rentin-b29a1f", "kind": "root", "depth": 0, "level": 1, "basename": "Buying_versus_rentin_b29a1f", "label": "Rent or Buy 2026", "display_label": "Rent or Buy 2026", "full_label": "Rent or Buy 2026", "catchy_title": "Is Buying Still Worth It in the UK in 2026?", "url": "{{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}", "parent_id": "", "count": 11, "semantic_level": "root", "child_total": 5, "level_label": "Overview", "summary": "Buying is not automatically the financially superior choice in 2026. The latest official snapshot shows the UK average private rent at £1,415 a month, up 3.6% over the 12 months to November 2026, while the average UK house price was", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Rent or Buy 2026"}, {"id": "node-buying-versus-rentin-b29a1f-deposit-tax-first-ti-74310c", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c", "label": "Deposits and taxes", "display_label": "Deposits and taxes", "full_label": "Can First Time Buyers Still Afford the Deposit in 2026? | Rent or Buy 2026", "catchy_title": "Can First Time Buyers Still Afford the Deposit in 2026?", "url": "{{ 'deposits-and-taxes/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 0, "summary": "The cash needed at completion can matter more than the monthly mortgage payment, especially for first-time buyers.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Deposits and taxes"}, {"id": "node-buying-versus-rentin-b29a1f-deposit-tax-first-ti-74310c-stamp-duty-500k-clif-3b50de", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de", "label": "Stamp duty cliff", "display_label": "Stamp duty cliff", "full_label": "Why the £500,000 stamp duty cliff hits first time buyers | Deposits and taxes", "catchy_title": "Why the £500,000 stamp duty cliff hits first time buyers", "url": "{{ 'stamp-duty-cliff/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-deposit-tax-first-ti-74310c", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "Crossing £500,000 removes first-time buyer stamp duty relief entirely, adding thousands to the cash needed on completion.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to Stamp duty cliff"}, {"id": "node-buying-versus-rentin-b29a1f-mortgage-rate-shock-468d2b", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b", "label": "Mortgage risk", "display_label": "Mortgage risk", "full_label": "Can Your Household Survive a Two Point Rate Rise? | Rent or Buy 2026", "catchy_title": "Can Your Household Survive a Two Point Rate Rise?", "url": "{{ 'mortgage-risk/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 1, "summary": "A mortgage that works at today's rate can become unaffordable after a remortgage or a base-rate rise.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Mortgage risk"}, {"id": "node-buying-versus-rentin-b29a1f-mortgage-rate-shock-468d2b-remortgage-cliff-202-8c8467", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467", "label": "2026 Remortgage Cliff", "display_label": "2026 Remortgage Cliff", "full_label": "Can Your Payment Survive the 2026 Remortgage Cliff? | Mortgage risk", "catchy_title": "Can Your Payment Survive the 2026 Remortgage Cliff?", "url": "{{ 'can-your-payment-survive-the-2026/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-mortgage-rate-shock-468d2b", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "Almost a million five-year fixes taken out in 2021 are ending in 2026, leaving borrowers to weigh higher fixed rates, trackers and cash buffers.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b_remortgage_cliff_202_8c8467-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to 2026 Remortgage Cliff"}, {"id": "node-buying-versus-rentin-b29a1f-regional-four-nation-917f19", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19", "label": "Regional gaps", "display_label": "Regional gaps", "full_label": "Where Does Buying Still Beat Renting in 2026? | Rent or Buy 2026", "catchy_title": "Where Does Buying Still Beat Renting in 2026?", "url": "{{ 'regional-gaps/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 2, "summary": "The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Regional gaps"}, {"id": "node-buying-versus-rentin-b29a1f-regional-four-nation-917f19-scotland-rent-rules-7eb6fd", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd", "label": "In Scotland, Do Rent Increase Rules Make Buying...", "display_label": "In Scotland, Do Rent Increase Rules Make Buying...", "full_label": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary? | Regional gaps", "catchy_title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?", "url": "{{ 'in-scotland-do-rent-increase-rules-make/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-regional-four-nation-917f19", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "Scotland's rent-increase rules change how fast the renting side of the break-even grows, and whether buying's edge depends on staying put.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to In Scotland, Do Rent…", "cta_aria": "Open the guide to In Scotland, Do Rent Increase Rules Make Buying Less Necessary"}, {"id": "node-buying-versus-rentin-b29a1f-renters-rights-tenan-242505", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505", "label": "Renting rights", "display_label": "Renting rights", "full_label": "How Secure Is Renting Across the UK in 2026? | Rent or Buy 2026", "catchy_title": "How Secure Is Renting Across the UK in 2026?", "url": "{{ 'renting-rights/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 3, "summary": "Renting in 2026 is shaped by different tenancy, rent-review and deposit rules in each UK nation.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Renting rights"}, {"id": "node-buying-versus-rentin-b29a1f-renters-rights-tenan-242505-joint-tenancy-one-ou-4a1bad", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad", "label": "Joint tenancies", "display_label": "Joint tenancies", "full_label": "One Tenant Leaves: Can One Notice End Your English Tenancy? | Renting rights", "catchy_title": "One Tenant Leaves: Can One Notice End Your English Tenancy?", "url": "{{ 'joint-tenancies/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-renters-rights-tenan-242505", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "One joint tenant's notice can end the tenancy for everyone, so sharers need to know how the rule works before signing.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to Joint tenancies"}, {"id": "node-buying-versus-rentin-b29a1f-true-cost-break-even-cd96c2", "kind": "branch", "depth": 1, "level": 2, "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2", "label": "True costs", "display_label": "True costs", "full_label": "What Does Buying Really Cost Beyond the Mortgage? | Rent or Buy 2026", "catchy_title": "What Does Buying Really Cost Beyond the Mortgage?", "url": "{{ 'true-costs/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f", "count": 2, "semantic_level": "l1", "child_total": 1, "level_label": "Topic", "slot_index": 4, "summary": "Monthly repayments hide maintenance, fees and lost interest, so break-even depends on how long you stay.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in True costs"}, {"id": "node-buying-versus-rentin-b29a1f-true-cost-break-even-cd96c2-deposit-opportunity-b5e1b4", "kind": "child", "depth": 2, "level": 3, "basename": "Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4", "label": "Deposit opportunity cost", "display_label": "Deposit opportunity cost", "full_label": "If You Invest the Deposit Instead, Does Renting Win? | True costs", "catchy_title": "If You Invest the Deposit Instead, Does Renting Win?", "url": "{{ 'if-you-invest-the-deposit-instead/' | relative_url }}", "parent_id": "node-buying-versus-rentin-b29a1f-true-cost-break-even-cd96c2", "count": 1, "semantic_level": "l2", "child_total": 0, "level_label": "Section", "summary": "Assumptions about what a renter earns on the deposit can move UK break-even from roughly six years to more than a decade.", "image": "{{ 'assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Open the guide to Deposit opportunity cost"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">

@@ -4,67 +4,67 @@
    "id": "/buying-versus-renting-a-home-in-the-uk/",
    "label": "Is Buying Still Worth It in the UK in 2026?",
    "kind": "page",
-   "words": 2883
+   "words": 2887
   },
   {
    "id": "/deposits-and-taxes/",
    "label": "Can First Time Buyers Still Afford the Deposit in 2026?",
    "kind": "page",
-   "words": 1569
+   "words": 1571
   },
   {
    "id": "/stamp-duty-cliff/",
    "label": "Why the \u00a3500,000 stamp duty cliff hits first time buyers",
    "kind": "page",
-   "words": 795
+   "words": 799
   },
   {
    "id": "/mortgage-risk/",
    "label": "Can Your Household Survive a Two Point Rate Rise?",
    "kind": "page",
-   "words": 1090
+   "words": 1094
   },
   {
    "id": "/can-your-payment-survive-the-2026/",
    "label": "Can Your Payment Survive the 2026 Remortgage Cliff?",
    "kind": "page",
-   "words": 791
+   "words": 793
   },
   {
    "id": "/regional-gaps/",
    "label": "Where Does Buying Still Beat Renting in 2026?",
    "kind": "page",
-   "words": 1277
+   "words": 1270
   },
   {
    "id": "/in-scotland-do-rent-increase-rules-make/",
    "label": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
    "kind": "page",
-   "words": 955
+   "words": 957
   },
   {
    "id": "/renting-rights/",
    "label": "How Secure Is Renting Across the UK in 2026?",
    "kind": "page",
-   "words": 921
+   "words": 922
   },
   {
    "id": "/joint-tenancies/",
    "label": "One Tenant Leaves: Can One Notice End Your English Tenancy?",
    "kind": "page",
-   "words": 670
+   "words": 672
   },
   {
    "id": "/true-costs/",
    "label": "What Does Buying Really Cost Beyond the Mortgage?",
    "kind": "page",
-   "words": 1151
+   "words": 1153
   },
   {
    "id": "/if-you-invest-the-deposit-instead/",
    "label": "If You Invest the Deposit Instead, Does Renting Win?",
    "kind": "page",
-   "words": 943
+   "words": 945
   }
  ],
  "edges": [
@@ -1155,6 +1155,11 @@
   },
   {
    "source": "/can-your-payment-survive-the-2026/",
+   "target": "/stamp-duty-cliff/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-your-payment-survive-the-2026/",
    "target": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
    "kind": "cites"
   },
@@ -1560,12 +1565,7 @@
   },
   {
    "source": "/in-scotland-do-rent-increase-rules-make/",
-   "target": "/can-your-payment-survive-the-2026/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/in-scotland-do-rent-increase-rules-make/",
-   "target": "/if-you-invest-the-deposit-instead/",
+   "target": "/deposits-and-taxes/",
    "kind": "links_to"
   },
   {
@@ -1576,6 +1576,11 @@
   {
    "source": "/in-scotland-do-rent-increase-rules-make/",
    "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "/true-costs/",
    "kind": "links_to"
   },
   {
@@ -2120,6 +2125,11 @@
   },
   {
    "source": "/joint-tenancies/",
+   "target": "/deposits-and-taxes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/joint-tenancies/",
    "target": "/in-scotland-do-rent-increase-rules-make/",
    "kind": "links_to"
   },
@@ -2130,12 +2140,17 @@
   },
   {
    "source": "/joint-tenancies/",
+   "target": "/regional-gaps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/joint-tenancies/",
    "target": "/renting-rights/",
    "kind": "links_to"
   },
   {
    "source": "/joint-tenancies/",
-   "target": "/stamp-duty-cliff/",
+   "target": "/true-costs/",
    "kind": "links_to"
   },
   {
@@ -2615,12 +2630,12 @@
   },
   {
    "source": "/if-you-invest-the-deposit-instead/",
-   "target": "/mortgage-risk/",
+   "target": "/in-scotland-do-rent-increase-rules-make/",
    "kind": "links_to"
   },
   {
    "source": "/if-you-invest-the-deposit-instead/",
-   "target": "/regional-gaps/",
+   "target": "/mortgage-risk/",
    "kind": "links_to"
   },
   {

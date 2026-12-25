@@ -7,7 +7,7 @@
    "url": "/buying-versus-renting-a-home-in-the-uk/",
    "title": "Is Buying Still Worth It in the UK in 2026?",
    "description": "Buying is not automatically the financially superior choice in 2026.",
-   "word_count": 2883,
+   "word_count": 2887,
    "section_count": 10,
    "sections": [
     {
@@ -54,7 +54,7 @@
    "citation_count": 68,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 125,
+    "statement": 126,
     "inference": 12,
     "reported_fact": 2,
     "speculation": 1
@@ -64,7 +64,7 @@
    "url": "/deposits-and-taxes/",
    "title": "Can First Time Buyers Still Afford the Deposit in 2026?",
    "description": "The cash needed at completion can matter more than the monthly mortgage payment, especially for first-time buyers.",
-   "word_count": 1569,
+   "word_count": 1571,
    "section_count": 9,
    "sections": [
     {
@@ -116,7 +116,7 @@
    "url": "/stamp-duty-cliff/",
    "title": "Why the \u00a3500,000 stamp duty cliff hits first time buyers",
    "description": "Crossing \u00a3500,000 removes first-time buyer stamp duty relief entirely, adding thousands to the cash needed on completion.",
-   "word_count": 795,
+   "word_count": 799,
    "section_count": 7,
    "sections": [
     {
@@ -151,7 +151,7 @@
    "citation_count": 35,
    "unique_sources": 9,
    "modality_counts": {
-    "statement": 28,
+    "statement": 30,
     "inference": 2,
     "reported_fact": 2,
     "speculation": 1
@@ -161,7 +161,7 @@
    "url": "/mortgage-risk/",
    "title": "Can Your Household Survive a Two Point Rate Rise?",
    "description": "A mortgage that works at today's rate can become unaffordable after a remortgage or a base-rate rise.",
-   "word_count": 1090,
+   "word_count": 1094,
    "section_count": 8,
    "sections": [
     {
@@ -201,7 +201,7 @@
    "unique_sources": 10,
    "modality_counts": {
     "statement": 48,
-    "inference": 5,
+    "inference": 6,
     "reported_fact": 2,
     "speculation": 1
    }
@@ -210,7 +210,7 @@
    "url": "/can-your-payment-survive-the-2026/",
    "title": "Can Your Payment Survive the 2026 Remortgage Cliff?",
    "description": "Almost a million five-year fixes taken out in 2021 are ending in 2026, leaving borrowers to weigh higher fixed rates, trackers and cash buffers.",
-   "word_count": 791,
+   "word_count": 793,
    "section_count": 7,
    "sections": [
     {
@@ -255,7 +255,7 @@
    "url": "/regional-gaps/",
    "title": "Where Does Buying Still Beat Renting in 2026?",
    "description": "The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland.",
-   "word_count": 1277,
+   "word_count": 1270,
    "section_count": 7,
    "sections": [
     {
@@ -290,7 +290,7 @@
    "citation_count": 50,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 48,
+    "statement": 52,
     "reported_fact": 1
    }
   },
@@ -298,7 +298,7 @@
    "url": "/in-scotland-do-rent-increase-rules-make/",
    "title": "In Scotland, Do Rent Increase Rules Make Buying Less Necessary?",
    "description": "Scotland's rent-increase rules change how fast the renting side of the break-even grows, and whether buying's edge depends on staying put.",
-   "word_count": 955,
+   "word_count": 957,
    "section_count": 6,
    "sections": [
     {
@@ -337,7 +337,7 @@
    "url": "/renting-rights/",
    "title": "How Secure Is Renting Across the UK in 2026?",
    "description": "Renting in 2026 is shaped by different tenancy, rent-review and deposit rules in each UK nation.",
-   "word_count": 921,
+   "word_count": 922,
    "section_count": 7,
    "sections": [
     {
@@ -372,7 +372,7 @@
    "citation_count": 49,
    "unique_sources": 14,
    "modality_counts": {
-    "statement": 36,
+    "statement": 38,
     "reported_fact": 2,
     "inference": 2
    }
@@ -381,7 +381,7 @@
    "url": "/joint-tenancies/",
    "title": "One Tenant Leaves: Can One Notice End Your English Tenancy?",
    "description": "One joint tenant's notice can end the tenancy for everyone, so sharers need to know how the rule works before signing.",
-   "word_count": 670,
+   "word_count": 672,
    "section_count": 6,
    "sections": [
     {
@@ -421,7 +421,7 @@
    "url": "/true-costs/",
    "title": "What Does Buying Really Cost Beyond the Mortgage?",
    "description": "Monthly repayments hide maintenance, fees and lost interest, so break-even depends on how long you stay.",
-   "word_count": 1151,
+   "word_count": 1153,
    "section_count": 9,
    "sections": [
     {
@@ -472,7 +472,7 @@
    "url": "/if-you-invest-the-deposit-instead/",
    "title": "If You Invest the Deposit Instead, Does Renting Win?",
    "description": "Assumptions about what a renter earns on the deposit can move UK break-even from roughly six years to more than a decade.",
-   "word_count": 943,
+   "word_count": 945,
    "section_count": 8,
    "sections": [
     {
@@ -1204,7 +1204,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "The OBR\u2019s October 2026 Economic and Fiscal Outlook expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031, and mortgage payments as a share of disposable income to reach 4\u00bc% by 2031, the highest since 2009 .",
+   "text": "It also expects mortgage payments as a share of disposable income to reach 4\u00bc% by 2031, the highest since 2009 .",
    "modality": "statement",
    "markers": [
     3
@@ -2566,7 +2566,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "Above \u00a3500,000, first-time buyer relief is not available at all, and the standard SDLT bands apply to the whole purchase: 0% up to \u00a3125,000, 2% from \u00a3125,001 to \u00a3250,000, 5% from \u00a3250,001 to \u00a3925,000, 10% from \u00a3925,001 to \u00a31.5 million, and 12% above that .",
+   "text": "Those bands are 0% up to \u00a3125,000, 2% from \u00a3125,001 to \u00a3250,000, 5% from \u00a3250,001 to \u00a3925,000, 10% from \u00a3925,001 to \u00a31.5 million, and 12% above that .",
    "modality": "statement",
    "markers": [
     1
@@ -2846,14 +2846,12 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "Several things could change the picture: a change to the SDLT bands or relief in a future Budget ; further falls or rises in London and South East prices ; and changes to mortgage rates, with the Bank of England Bank Rate at 4% and the OBR expecting the effective mortgage rate to rise towards 5% by 2031 .",
+   "text": "Several things could change the picture: a change to the SDLT bands or relief in a future Budget ; further falls or rises in London and South East prices ; and changes to mortgage rates.",
    "modality": "statement",
    "markers": [
     1,
     5,
-    6,
-    8,
-    9
+    6
    ],
    "refs": [
     {
@@ -2873,7 +2871,18 @@
      "href": "https://www.zoopla.co.uk/discover/house-prices/house-price-index/",
      "domain": "zoopla.co.uk",
      "label": "zoopla.co.uk"
-    },
+    }
+   ]
+  },
+  {
+   "page": "/stamp-duty-cliff/",
+   "text": "The Bank of England Bank Rate is 4%, and the OBR expects the effective mortgage rate to rise towards 5% by 2031 .",
+   "modality": "statement",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": [
     {
      "marker": 8,
      "href": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
@@ -2906,7 +2915,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "On a \u00a3245,700 repayment mortgage over 25 years \u2014 the loan on the UK average \u00a3273,000 home with a 10% deposit \u2014 a move from 4.5% to 6.5% lifts the monthly payment from roughly \u00a31,366 to \u00a31,659, about \u00a3293 more before insurance, maintenance or council tax .",
+   "text": "That is about \u00a3293 more before insurance, maintenance or council tax .",
    "modality": "inference",
    "markers": [
     1
@@ -3910,7 +3919,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "Zoopla\u2019s house price index for November 2026 tells a similar story with slightly different numbers: UK average \u00a3273,000, up 0.7% over the year, with Northern Ireland up 5.0%, the North West up 3.0%, the North East up 2.5%, Scotland up 2.3%, Wales up 2.2%, Yorkshire and the Humber up 1.3%, the West Midlands up 1.0%, the East Midlands up 0.9%, the South West down 0.3%, the East of England down 0.5%, the South East down 0.7% and London down 1.1% .",
+   "text": "The South West was down 0.3%, the East of England down 0.5%, the South East down 0.7% and London down 1.1% .",
    "modality": "statement",
    "markers": [
     2
@@ -4091,7 +4100,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "| Nation | Purchase tax | First-time buyer position | Tenancy regime | | | --- | --- | --- | --- | | | England | SDLT | No SDLT up to \u00a3300,000; 5% to \u00a3500,000; no relief above \u00a3500,000 | Renters\u2019 Rights Act 2025 applies in England | | | Northern Ireland | SDLT | Same first-time buyer relief as England | Separate Northern Ireland regime | | | Scotland | LBTT | Nil band raised to \u00a3175,000 for first-time buyers, worth up to \u00a3600 | Separate Scottish regime; rent-increase rules differ | | Wales | LTT | No first-time buyer relief; standard residential bands apply | Separate Welsh regime; Renting Homes (Wales) Act applies | |",
+   "text": "| Nation | Purchase tax | First-time buyer position | Tenancy regime | |---|---|---|---| | England | SDLT | No SDLT up to \u00a3300,000; 5% to \u00a3500,000; no relief above \u00a3500,000 | Renters\u2019 Rights Act 2025 applies in England | | Northern Ireland | SDLT | Same first-time buyer relief as England | Separate Northern Ireland regime | | Scotland | LBTT | Nil band raised to \u00a3175,000 for first-time buyers, worth up to \u00a3600 | Separate Scottish regime; rent-increase rules differ | | Wales | LTT | No first-time buyer relief; standard residential bands apply | Separate Welsh regime; Renting Homes (Wales) Act applies |",
    "modality": "statement",
    "markers": [
     7,
@@ -4190,7 +4199,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "In England and Northern Ireland, SDLT bands are 0% up to \u00a3125,000, 2% from \u00a3125,001 to \u00a3250,000, 5% from \u00a3250,001 to \u00a3925,000, 10% from \u00a3925,001 to \u00a31.5 million and 12% above \u00a31.5 million, with a 5% surcharge for additional dwellings and a 2% surcharge for non-UK residents .",
+   "text": "A 5% surcharge applies for additional dwellings and a 2% surcharge for non-UK residents .",
    "modality": "statement",
    "markers": [
     7
@@ -5299,7 +5308,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "In England, one joint tenant\u2019s notice can end a periodic tenancy for everyone, and that was true before the Act as well; what changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can operate from the start of the tenancy rather than being held off by a fixed term .",
+   "text": "What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can operate from the start of the tenancy rather than being held off by a fixed term .",
    "modality": "statement",
    "markers": [
     1,
@@ -5322,7 +5331,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "Rent increases in England are governed by the statutory procedure: a landlord can increase the rent once a year by serving a notice proposing a new rent, and the tenant can challenge the increase at the First-tier Tribunal if they think it is above market rent .",
+   "text": "The tenant can challenge the increase at the First-tier Tribunal if they think it is above market rent .",
    "modality": "statement",
    "markers": [
     1,
