@@ -10,11 +10,11 @@
    "id": "/deposits-and-taxes/",
    "label": "Can First Time Buyers Still Afford the Deposit in 2026?",
    "kind": "page",
-   "words": 1583
+   "words": 1569
   },
   {
    "id": "/stamp-duty-cliff/",
-   "label": "Why the £500,000 stamp duty cliff hits first time buyers",
+   "label": "Why the \u00a3500,000 stamp duty cliff hits first time buyers",
    "kind": "page",
    "words": 795
   },
@@ -34,7 +34,7 @@
    "id": "/regional-gaps/",
    "label": "Where Does Buying Still Beat Renting in 2026?",
    "kind": "page",
-   "words": 1298
+   "words": 1277
   },
   {
    "id": "/in-scotland-do-rent-increase-rules-make/",
@@ -765,7 +765,7 @@
   },
   {
    "source": "/stamp-duty-cliff/",
-   "target": "/regional-gaps/",
+   "target": "/renting-rights/",
    "kind": "links_to"
   },
   {
@@ -1150,12 +1150,7 @@
   },
   {
    "source": "/can-your-payment-survive-the-2026/",
-   "target": "/regional-gaps/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/can-your-payment-survive-the-2026/",
-   "target": "/stamp-duty-cliff/",
+   "target": "/renting-rights/",
    "kind": "links_to"
   },
   {
@@ -1565,17 +1560,22 @@
   },
   {
    "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "/can-your-payment-survive-the-2026/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
+   "target": "/if-you-invest-the-deposit-instead/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/in-scotland-do-rent-increase-rules-make/",
    "target": "/mortgage-risk/",
    "kind": "links_to"
   },
   {
    "source": "/in-scotland-do-rent-increase-rules-make/",
    "target": "/regional-gaps/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/in-scotland-do-rent-increase-rules-make/",
-   "target": "/renting-rights/",
    "kind": "links_to"
   },
   {
@@ -2135,6 +2135,11 @@
   },
   {
    "source": "/joint-tenancies/",
+   "target": "/stamp-duty-cliff/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/joint-tenancies/",
    "target": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
    "kind": "cites"
   },
@@ -2610,17 +2615,12 @@
   },
   {
    "source": "/if-you-invest-the-deposit-instead/",
-   "target": "/deposits-and-taxes/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/if-you-invest-the-deposit-instead/",
-   "target": "/in-scotland-do-rent-increase-rules-make/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/if-you-invest-the-deposit-instead/",
    "target": "/mortgage-risk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "/regional-gaps/",
    "kind": "links_to"
   },
   {

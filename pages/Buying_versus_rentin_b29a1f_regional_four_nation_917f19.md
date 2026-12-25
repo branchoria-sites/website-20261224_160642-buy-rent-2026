@@ -453,9 +453,9 @@ child_links:
 branch_preview_limit: 99
 up_link:
   basename: Buying_versus_rentin_b29a1f
-  title: Is Buying Still Worth It in the UK in 2026?
+  title: Buying versus renting a home in the UK in 2026
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Is Buying Still Worth It in the UK in 2026?
+  short_title: Buying versus renting a home in the UK in 2026
   heading_title: Is Buying Still Worth It in the UK in 2026?
 toc_items:
 - level: 2
@@ -493,8 +493,8 @@ next_link:
   permalink: /renting-rights/
   short_title: Renting rights
   heading_title: How Secure Is Renting Across the UK in 2026?
-date: '2026-12-25 06:24:36'
-last_modified_at: '2026-12-25 06:24:36'
+date: '2026-12-25 12:41:58'
+last_modified_at: '2026-12-25 12:41:58'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19-overview-social-35f251de3c.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19-overview.webp
@@ -516,6 +516,7 @@ role_data:
   - 'London detail: Inner London -6.9%, Outer London -0.6%, flats -6.1%.'
   - Use local data, not national averages. Check the ONS regional figures and the Land Registry UK House Price Index for your area.
   summary: In 2026, the UK-wide rent-versus-buy verdict is a weak guide to any particular postcode. The latest official data show average private rents ranging from £849 a month in Wales to £1,476 in England, and annual house-price change ranging from a 3.8% fall in London to a 7.4% rise in Northern Ireland. Rent inflation in England ranged from 2.9% in the South West to 5.2% in the North West. Those differences matter more…
+  intro: In 2026, the UK-wide rent-versus-buy verdict is a weak guide to any particular postcode. The latest official data show average private rents ranging from £849 a month in Wales to £1,476 in England, and annual house-price change ranging from a 3.8% fall in London to a 7.4% rise in Northern Ireland. Rent inflation in England ranged from 2.9% in the South West to 5.2% in the North West. Those differences matter more…
   heading: Where Does Buying Still Beat Renting in 2026?
 source_count: 17
 decision_summary:
@@ -530,7 +531,7 @@ decision_summary:
   - 'Purchase tax differs: SDLT in England and Northern Ireland, LBTT in Scotland, LTT in Wales.'
   - Private renters spend 34% of household income on housing, against 20% for mortgagors.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}).
 
@@ -575,10 +576,10 @@ On rents, Zoopla’s December 2026 rental market report put the average rent for
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
+<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
 <li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
-<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk-in-2026/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Buying versus renting a home in the UK in 2026: All Topics</span></a></li>
 </ul>
 </section>
@@ -606,9 +607,7 @@ The four nations differ in purchase tax, first-time buyer relief and tenancy law
 | Nation | Purchase tax | First-time buyer position | Tenancy regime |  |
 | --- | --- | --- | --- |  |
 | England | SDLT | No SDLT up to £300,000; 5% to £500,000; no relief above £500,000<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/stamp-duty-land-tax/residential-property-rates" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: gov.uk">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Stamp Duty Land Tax: residential property rates — GOV.UK (2024</span></span></span> | Renters’ Rights Act 2025 applies in England<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: gov.uk">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Guide to the Renters’ Rights Act — GOV.UK (2025</span></span></span> |  |
-| --- | --- | --- | --- |  |
 | Northern Ireland | SDLT | Same first-time buyer relief as England<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/stamp-duty-land-tax/residential-property-rates" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: gov.uk">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Stamp Duty Land Tax: residential property rates — GOV.UK (2024</span></span></span> | Separate Northern Ireland regime<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nidirect.gov.uk/information-and-services/property-and-housing" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: nidirect.gov.uk">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nidirect.gov.uk</span><span class="citation-popover-title">Property and housing — nidirect</span></span></span> |  |
-| --- | --- | --- | --- | --- |
 | Scotland | LBTT | Nil band raised to £175,000 for [first-time buyers]({{ 'deposits-and-taxes/' | relative_url }}), worth up to £600<span class="citation-chip-wrap"><a class="citation-chip" href="https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: revenue.scot">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">revenue.scot</span><span class="citation-popover-title">Land and Buildings Transaction Tax: residential property — Revenue Scotland</span></span></span> | Separate Scottish regime; rent-increase rules differ<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.legislation.gov.uk/ukpga/2025/26/contents" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: legislation.gov.uk">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">legislation.gov.uk</span><span class="citation-popover-title">Renters’ Rights Act 2025 — legislation.gov.uk (2025</span></span></span> |
 | Wales | LTT | No first-time buyer relief; standard residential bands apply<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.wales/land-transaction-tax-rates-and-bands" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: gov.wales">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.wales</span><span class="citation-popover-title">Land Transaction Tax rates and bands — GOV.WALES</span></span></span> | Separate Welsh regime; Renting Homes (Wales) Act applies |  |
 
@@ -721,20 +720,20 @@ The main caveat is that regional averages are a starting point, not an answer. T
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **House price index — Zoopla (2026).** [https://www.zoopla.co.uk/discover/house-prices/house-price-index/](https://www.zoopla.co.uk/discover/house-prices/house-price-index/). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Rental market report — Zoopla (2026).** [https://www.zoopla.co.uk/discover/property-news/rental-market-report/](https://www.zoopla.co.uk/discover/property-news/rental-market-report/). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Rental price tracker — Rightmove (2026).** [https://www.rightmove.co.uk/news/rental-price-tracker/](https://www.rightmove.co.uk/news/rental-price-tracker/). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **English Housing Survey 2025 to 2026: chapter 1, profile of households and dwellings — GOV.UK (2026).** [https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings](https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **English Housing Survey 2025 to 2026: chapter 2, housing costs and affordability — GOV.UK (2026).** [https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability](https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Stamp Duty Land Tax: residential property rates — GOV.UK (2024).** [https://www.gov.uk/stamp-duty-land-tax/residential-property-rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Guide to the Renters’ Rights Act — GOV.UK (2025).** [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Land and Buildings Transaction Tax: residential property — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property](https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Renters’ Rights Act 2025 — legislation.gov.uk (2025).** [https://www.legislation.gov.uk/ukpga/2025/26/contents](https://www.legislation.gov.uk/ukpga/2025/26/contents). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **Land Transaction Tax rates and bands — GOV.WALES.** [https://www.gov.wales/land-transaction-tax-rates-and-bands](https://www.gov.wales/land-transaction-tax-rates-and-bands). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **UK House Price Index — HM Land Registry.** [https://landregistry.data.gov.uk/app/ukhpi](https://landregistry.data.gov.uk/app/ukhpi). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.
-15.<a id="endnote-15"></a> **Property and housing — nidirect.** [https://www.nidirect.gov.uk/information-and-services/property-and-housing](https://www.nidirect.gov.uk/information-and-services/property-and-housing). Accessed 24 December 2026.
-16.<a id="endnote-16"></a> **Data and statistics — Registers of Scotland.** [https://www.ros.gov.uk/data-and-statistics](https://www.ros.gov.uk/data-and-statistics). Accessed 24 December 2026.
-17.<a id="endnote-17"></a> **Housing — Joseph Rowntree Foundation.** [https://www.jrf.org.uk/housing](https://www.jrf.org.uk/housing). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **House price index — Zoopla (2026).** [https://www.zoopla.co.uk/discover/house-prices/house-price-index/](https://www.zoopla.co.uk/discover/house-prices/house-price-index/). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Rental market report — Zoopla (2026).** [https://www.zoopla.co.uk/discover/property-news/rental-market-report/](https://www.zoopla.co.uk/discover/property-news/rental-market-report/). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Rental price tracker — Rightmove (2026).** [https://www.rightmove.co.uk/news/rental-price-tracker/](https://www.rightmove.co.uk/news/rental-price-tracker/). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **English Housing Survey 2025 to 2026: chapter 1, profile of households and dwellings — GOV.UK (2026).** [https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings](https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **English Housing Survey 2025 to 2026: chapter 2, housing costs and affordability — GOV.UK (2026).** [https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability](https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Stamp Duty Land Tax: residential property rates — GOV.UK (2024).** [https://www.gov.uk/stamp-duty-land-tax/residential-property-rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Guide to the Renters’ Rights Act — GOV.UK (2025).** [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Land and Buildings Transaction Tax: residential property — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property](https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Renters’ Rights Act 2025 — legislation.gov.uk (2025).** [https://www.legislation.gov.uk/ukpga/2025/26/contents](https://www.legislation.gov.uk/ukpga/2025/26/contents). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **Land Transaction Tax rates and bands — GOV.WALES.** [https://www.gov.wales/land-transaction-tax-rates-and-bands](https://www.gov.wales/land-transaction-tax-rates-and-bands). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **UK House Price Index — HM Land Registry.** [https://landregistry.data.gov.uk/app/ukhpi](https://landregistry.data.gov.uk/app/ukhpi). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.
+15. <a id="endnote-15"></a> **Property and housing — nidirect.** [https://www.nidirect.gov.uk/information-and-services/property-and-housing](https://www.nidirect.gov.uk/information-and-services/property-and-housing). Accessed 24 December 2026.
+16. <a id="endnote-16"></a> **Data and statistics — Registers of Scotland.** [https://www.ros.gov.uk/data-and-statistics](https://www.ros.gov.uk/data-and-statistics). Accessed 24 December 2026.
+17. <a id="endnote-17"></a> **Housing — Joseph Rowntree Foundation.** [https://www.jrf.org.uk/housing](https://www.jrf.org.uk/housing). Accessed 24 December 2026.

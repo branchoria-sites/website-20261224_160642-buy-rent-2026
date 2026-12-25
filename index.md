@@ -5,7 +5,7 @@ page_heading_title: "Is Buying Still Worth It in the UK in 2026?"
 heading_title: "Is Buying Still Worth It in the UK in 2026?"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 06:25:16"
+last_modified_at: "2026-12-25 12:42:34"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished

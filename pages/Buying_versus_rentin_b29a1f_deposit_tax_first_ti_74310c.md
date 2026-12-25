@@ -497,8 +497,8 @@ next_link:
   permalink: /mortgage-risk/
   short_title: Mortgage risk
   heading_title: Can Your Household Survive a Two Point Rate Rise?
-date: '2026-12-25 06:24:34'
-last_modified_at: '2026-12-25 06:24:34'
+date: '2026-12-25 12:41:52'
+last_modified_at: '2026-12-25 12:41:52'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-overview-social-e584937817.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-overview.webp
@@ -513,6 +513,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   summary: For a first-time buyer in 2026, the deposit is only one of three cash hurdles. The others are purchase tax and the professional and moving costs that fall due before or at completion. In England and Northern Ireland, first-time buyer relief means no Stamp Duty Land Tax (SDLT) on the first £300,000 of a home, 5% on the portion from £300,000 to £500,000, and no relief above £500,000. Scotland’s first-time buyer relief…
+  intro: For a first-time buyer in 2026, the deposit is only one of three cash hurdles. The others are purchase tax and the professional and moving costs that fall due before or at completion. In England and Northern Ireland, first-time buyer relief means no Stamp Duty Land Tax (SDLT) on the first £300,000 of a home, 5% on the portion from £300,000 to £500,000, and no relief above £500,000. Scotland’s first-time buyer relief…
   heading: Can First Time Buyers Still Afford the Deposit in 2026?
 source_count: 11
 decision_summary:
@@ -527,7 +528,7 @@ decision_summary:
   - 'Wales: LTT with no first-time buyer relief; 6% applies from £225,001 to £400,000.'
   - HMRC figures show 277,600 first-time buyer transactions benefited from relief in 2025-26, with £804 million relieved.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}), and [Where Does Buying Still Beat Renting in 2026]({{ 'regional-gaps/' | relative_url }}) for a related branch.
 
@@ -556,7 +557,7 @@ Deposit sources also matter. Many lenders accept gifted deposits from family mem
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/zAvnHgYaNn4" title="The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer">The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News</a></p><p class="youtube-embed-meta">Channel: BBC News</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=zAvnHgYaNn4">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/P4mPE6yGD7k" title="I Bought a House in the UK: 10 Rules I Wish I Knew Sooner" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer">I Bought a House in the UK: 10 Rules I Wish I Knew Sooner</a></p><p class="youtube-embed-meta">Channel: Chidera Peters</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=P4mPE6yGD7k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=P4mPE6yGD7k">Open on YouTube</a></p></div></div></div>
 
 ## Stamp duty in England and Northern Ireland: a lower threshold, a sharper cliff {#stamp-duty-in-england-and-northern-ireland-a-lower-threshold-a-sharper-cliff}
 
@@ -589,7 +590,6 @@ The lower £300,000 threshold has pulled more first-time buyers into paying. HMR
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" title="Renting vs Buying a Home in the UK (2026) — What No One Tells You" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
 
 ## Scotland, Wales and Northern Ireland answer differently {#scotland-wales-and-northern-ireland-answer-differently}
 
@@ -598,9 +598,7 @@ The UK does not have one purchase-tax regime. The four nations differ in both th
 | Nation | Purchase tax | First-time buyer position in 2026 |
 |---|---|---|
 | England | SDLT | No SDLT up to £300,000; 5% from £300,000 to £500,000; no relief above £500,000<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/stamp-duty-land-tax/residential-property-rates" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: gov.uk">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Stamp Duty Land Tax: residential property rates — GOV.UK (2024</span></span></span> |
-| --- | --- | --- |
 | Northern Ireland | SDLT | Same first-time buyer relief as England<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/stamp-duty-land-tax/residential-property-rates" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: gov.uk">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.uk</span><span class="citation-popover-title">Stamp Duty Land Tax: residential property rates — GOV.UK (2024</span></span></span> |
-| --- | --- | --- |
 | Scotland | LBTT | First-time buyer relief raises the nil band to £175,000, worth up to £600<span class="citation-chip-wrap"><a class="citation-chip" href="https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: revenue.scot">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">revenue.scot</span><span class="citation-popover-title">Land and Buildings Transaction Tax: residential property — Revenue Scotland</span></span></span> |
 | Wales | LTT | No first-time buyer relief; standard residential bands apply<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.wales/land-transaction-tax-rates-and-bands" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: gov.wales">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">gov.wales</span><span class="citation-popover-title">Land Transaction Tax rates and bands — GOV.WALES</span></span></span> |
 
@@ -633,7 +631,6 @@ Add legal, survey, mortgage and moving costs to each of those figures<span class
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" title="Renting vs Buying a Home in 2026 | UK Accountant Explains" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## Why cutting stamp duty is not a simple fix {#why-cutting-stamp-duty-is-not-a-simple-fix}
 
@@ -705,327 +702,16 @@ This is general information, not regulated financial or tax advice. Check the cu
 
 <figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-Illustration-2-dark.svg" | relative_url }}" alt="Regional UK Purchase Tax Rules" data-theme-src-dark="{{ "/assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Regional UK Purchase Tax Rules</span></figcaption></figure>
 
-
-<section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
-<div class="fr-section-shell">
-<div class="fr-section-header">
-<div class="fr-section-heading">
-<p class="fr-section-kicker">eBay marketplace picks</p>
-<h2 class="fr-heading" id="merchant-block-title">Marketplace Samples</h2>
-</div>
-
-<p class="fr-intro">Live-tested eBay searches with available results related to this page.</p>
-
-<div class="fr-ebay-market-toolbar">
-<label class="fr-ebay-market-label" for="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie">Shop location</label>
-<div class="fr-ebay-market-picker">
-<span class="fr-ebay-market-current">Using<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-selected-market-flag aria-hidden="true"></span><strong data-ebay-selected-market-label>UK</strong></span>
-<button type="button" class="fr-ebay-market-trigger" data-ebay-market-trigger aria-haspopup="listbox" aria-expanded="false">
-<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-trigger-market-flag aria-hidden="true"></span>
-<span data-ebay-trigger-market-label>UK</span>
-</button>
-<select class="fr-ebay-market-select" id="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie" data-ebay-market-select aria-label="Choose eBay shop location">
-<option value="EBAY_GB" selected>UK</option><option value="EBAY_US">USA</option><option value="EBAY_CA">Canada</option><option value="EBAY_AU">Australia</option><option value="EBAY_IE">Ireland</option>
-</select>
-<div class="fr-ebay-market-menu" data-ebay-market-menu role="listbox" hidden>
-<button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_GB" aria-selected="true"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" aria-hidden="true"></span><span>UK</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_US" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-us" aria-hidden="true"></span><span>USA</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_CA" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ca" aria-hidden="true"></span><span>Canada</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_AU" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-au" aria-hidden="true"></span><span>Australia</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_IE" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ie" aria-hidden="true"></span><span>Ireland</span></button>
-</div>
-</div>
-</div>
-</div>
-
-<div class="fr-ebay-market-panel" data-ebay-market-panel="EBAY_GB" data-ebay-market-default="1">
-<p class="fr-ebay-query-context">Selected from<a href="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="first poster -book -books -dvd" data-ebay-reference="deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books" target="_blank" rel="sponsored nofollow noopener noreferrer">first poster</a> on<span data-ebay-domain-label>eBay.co.uk</span>.</p>
-<div class="fr-books-grid">
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="1" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:16:24Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/227442502596?_skw=first+poster+-book+-books+-dvd&amp;hash=item34f4a12bc4%3Ag%3AUa0AAeSw7EhqYNMR&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJijDDxk1K%2BZ6siVwQiWBJWviHq4zadtv%2FMUnLQkgk%2Bx7JbZjh6Z5QfzZF9MMcUywHGVsMQ28%2BH6czn28Gwr1TkhCnUZI88uqxDaIR3Cd4y2utWcrYna8AFdGTuBHkrdmDB0eUI2ZxPqqIkRxkiAokdetlhg88pwrG7pPQXDYgBpHtROmDPnAugegUsqp5gInmIiWF9DeHS24Xyv%2BDHqliZEGwU6S%2FdzP1KzALxkGKTDs8rUK6uWityfWYUFx04NLBn4XN40dQa%2B9FXaC7c%2Fp%2BUoh%2FcrNgOZ%2BMfzILqYGSG1VuDgBYFC3nFb3%2B0hon5lQw%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Rambo Movie Poster V2 - First Blood | Official Wall Art A4 A3"><span class="fr-book-cover-fallback">eBay</span></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/227442502596?_skw=first+poster+-book+-books+-dvd&amp;hash=item34f4a12bc4%3Ag%3AUa0AAeSw7EhqYNMR&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJijDDxk1K%2BZ6siVwQiWBJWviHq4zadtv%2FMUnLQkgk%2Bx7JbZjh6Z5QfzZF9MMcUywHGVsMQ28%2BH6czn28Gwr1TkhCnUZI88uqxDaIR3Cd4y2utWcrYna8AFdGTuBHkrdmDB0eUI2ZxPqqIkRxkiAokdetlhg88pwrG7pPQXDYgBpHtROmDPnAugegUsqp5gInmIiWF9DeHS24Xyv%2BDHqliZEGwU6S%2FdzP1KzALxkGKTDs8rUK6uWityfWYUFx04NLBn4XN40dQa%2B9FXaC7c%2Fp%2BUoh%2FcrNgOZ%2BMfzILqYGSG1VuDgBYFC3nFb3%2B0hon5lQw%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Rambo Movie Poster V2 - First Blood | Official Wall Art A4 A3</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 8.99</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: morethisway (99.9% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/227442502596?_skw=first+poster+-book+-books+-dvd&amp;hash=item34f4a12bc4%3Ag%3AUa0AAeSw7EhqYNMR&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJijDDxk1K%2BZ6siVwQiWBJWviHq4zadtv%2FMUnLQkgk%2Bx7JbZjh6Z5QfzZF9MMcUywHGVsMQ28%2BH6czn28Gwr1TkhCnUZI88uqxDaIR3Cd4y2utWcrYna8AFdGTuBHkrdmDB0eUI2ZxPqqIkRxkiAokdetlhg88pwrG7pPQXDYgBpHtROmDPnAugegUsqp5gInmIiWF9DeHS24Xyv%2BDHqliZEGwU6S%2FdzP1KzALxkGKTDs8rUK6uWityfWYUFx04NLBn4XN40dQa%2B9FXaC7c%2Fp%2BUoh%2FcrNgOZ%2BMfzILqYGSG1VuDgBYFC3nFb3%2B0hon5lQw%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="2" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:16:24Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/395203691331?_skw=first+poster+-book+-books+-dvd&amp;hash=item5c03f9c343%3Ag%3A-J0AAOSwEzBnJ~q5&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLJK8nsdGqK2aHwbHiAm397PvVQPfFXgEdHcGyEqcptog9FwMeC7EkUwHRrgkwUzu6yzf31va1IYIRFkEMzvuXov1vp%2BZnsviLJljiWB2Z4xEIoTKau0Oo6gEOwii6%2FoLOra6AMw5wqNM0lD74FMCeT9kpqFOYX%2B%2BHnmXwxm0rZ%2BhI%2F78mw9RxWX5FKimbPsH%2FtM826h%2Bt1F6E0mfr4Yj6%2FUPAABpd6rjxEBFfq94dvoxQnutSZntpOCgSbQcNT%2Bxehk5kSiYmRwhZoAHBSpM3IOFnd9inAgWBfW7qJGsX6OEPivyfly%2FWUsOQ%2BRnK7Z4M%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: First Blood Rambo Newspaper Poster Print"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/56031005b66b9746c9d9.jpg' | relative_url }}" alt="Listing image for First Blood Rambo Newspaper Poster Print" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/395203691331?_skw=first+poster+-book+-books+-dvd&amp;hash=item5c03f9c343%3Ag%3A-J0AAOSwEzBnJ~q5&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLJK8nsdGqK2aHwbHiAm397PvVQPfFXgEdHcGyEqcptog9FwMeC7EkUwHRrgkwUzu6yzf31va1IYIRFkEMzvuXov1vp%2BZnsviLJljiWB2Z4xEIoTKau0Oo6gEOwii6%2FoLOra6AMw5wqNM0lD74FMCeT9kpqFOYX%2B%2BHnmXwxm0rZ%2BhI%2F78mw9RxWX5FKimbPsH%2FtM826h%2Bt1F6E0mfr4Yj6%2FUPAABpd6rjxEBFfq94dvoxQnutSZntpOCgSbQcNT%2Bxehk5kSiYmRwhZoAHBSpM3IOFnd9inAgWBfW7qJGsX6OEPivyfly%2FWUsOQ%2BRnK7Z4M%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">First Blood Rambo Newspaper Poster Print</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 21.49</span><span class="fr-listing-shipping">Shipping GBP 4.49</span><span>New</span><span>Seller: cultclippings138 (99.3% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/395203691331?_skw=first+poster+-book+-books+-dvd&amp;hash=item5c03f9c343%3Ag%3A-J0AAOSwEzBnJ~q5&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLJK8nsdGqK2aHwbHiAm397PvVQPfFXgEdHcGyEqcptog9FwMeC7EkUwHRrgkwUzu6yzf31va1IYIRFkEMzvuXov1vp%2BZnsviLJljiWB2Z4xEIoTKau0Oo6gEOwii6%2FoLOra6AMw5wqNM0lD74FMCeT9kpqFOYX%2B%2BHnmXwxm0rZ%2BhI%2F78mw9RxWX5FKimbPsH%2FtM826h%2Bt1F6E0mfr4Yj6%2FUPAABpd6rjxEBFfq94dvoxQnutSZntpOCgSbQcNT%2Bxehk5kSiYmRwhZoAHBSpM3IOFnd9inAgWBfW7qJGsX6OEPivyfly%2FWUsOQ%2BRnK7Z4M%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="3" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:16:24Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/168944361822?_skw=first+poster+-book+-books+-dvd&amp;hash=item2755de615e%3Ag%3ATucAAeSwar5rK7g~&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Oasis glossy poster print A4 - Celebrating the first 3 studio albums released."><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/6b808173ad2b9723148e.jpg' | relative_url }}" alt="Listing image for Oasis glossy poster print A4 - Celebrating the first 3 studio albums released." loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/168944361822?_skw=first+poster+-book+-books+-dvd&amp;hash=item2755de615e%3Ag%3ATucAAeSwar5rK7g~&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Oasis glossy poster print A4 - Celebrating the first 3 studio albums released.</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 14.00</span><span class="fr-listing-shipping">Shipping GBP 2.70</span><span>New</span><span>Seller: hu-277889 (0.0% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/168944361822?_skw=first+poster+-book+-books+-dvd&amp;hash=item2755de615e%3Ag%3ATucAAeSwar5rK7g~&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="4" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:16:24Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/840176502974?_skw=first+poster+-book+-books+-dvd&amp;hash=itemc39e6c08be%3Ag%3AYKMAAeSwRvlrDG1y&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLoeVemyGuU1R9gfogu2jc5gqEsnJ8LbH0A1HSlr6uw%2Ba6Fpd0D7OrxnIqDj3A9hXaJeppDAGtTU1nK8qpnOgU7CiAjd52mbUF40cJ77FO8T1Syuploh2fv8thdPkBw9t2yKTGLAPhnYt3R3%2FgVBLhsWuk07UYGABZg8gqol8knmMbkFzhoxu8YRiXjTe%2FyRYM%2B63IVYsVpUJibRfY5u55T%2BFuLExts9wW0fcSMvvRB25kA4UtaxmFir5SfWKw2prOIPuIel0dg9U50s6x5WEcJh5z5%2ByEoy%2FlfQFmW4W5msL9n8%2F7KcC9X3N4yaaT%2F2ZY%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: FIRST COW ORIGINAL UK QUAD CINEMA FILM POSTER - DRAMA POSTERS"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/fc05f1c71b85c1e5c12b.jpg' | relative_url }}" alt="Listing image for FIRST COW ORIGINAL UK QUAD CINEMA FILM POSTER - DRAMA POSTERS" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/840176502974?_skw=first+poster+-book+-books+-dvd&amp;hash=itemc39e6c08be%3Ag%3AYKMAAeSwRvlrDG1y&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLoeVemyGuU1R9gfogu2jc5gqEsnJ8LbH0A1HSlr6uw%2Ba6Fpd0D7OrxnIqDj3A9hXaJeppDAGtTU1nK8qpnOgU7CiAjd52mbUF40cJ77FO8T1Syuploh2fv8thdPkBw9t2yKTGLAPhnYt3R3%2FgVBLhsWuk07UYGABZg8gqol8knmMbkFzhoxu8YRiXjTe%2FyRYM%2B63IVYsVpUJibRfY5u55T%2BFuLExts9wW0fcSMvvRB25kA4UtaxmFir5SfWKw2prOIPuIel0dg9U50s6x5WEcJh5z5%2ByEoy%2FlfQFmW4W5msL9n8%2F7KcC9X3N4yaaT%2F2ZY%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">FIRST COW ORIGINAL UK QUAD CINEMA FILM POSTER - DRAMA POSTERS</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 21.49</span><span class="fr-listing-shipping">Shipping GBP 4.06</span><span>Used</span><span>Seller: naopete1 (100.0% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/840176502974?_skw=first+poster+-book+-books+-dvd&amp;hash=itemc39e6c08be%3Ag%3AYKMAAeSwRvlrDG1y&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLoeVemyGuU1R9gfogu2jc5gqEsnJ8LbH0A1HSlr6uw%2Ba6Fpd0D7OrxnIqDj3A9hXaJeppDAGtTU1nK8qpnOgU7CiAjd52mbUF40cJ77FO8T1Syuploh2fv8thdPkBw9t2yKTGLAPhnYt3R3%2FgVBLhsWuk07UYGABZg8gqol8knmMbkFzhoxu8YRiXjTe%2FyRYM%2B63IVYsVpUJibRfY5u55T%2BFuLExts9wW0fcSMvvRB25kA4UtaxmFir5SfWKw2prOIPuIel0dg9U50s6x5WEcJh5z5%2ByEoy%2FlfQFmW4W5msL9n8%2F7KcC9X3N4yaaT%2F2ZY%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="first poster -book -books -dvd" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-</div>
-
-<div class="fr-section-footer">
-<a class="fr-browse-more" href="https://www.ebay.co.uk/sch/i.html?_nkw=first+poster+-book+-books+-dvd&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="first poster -book -books -dvd" data-ebay-reference="deposits-and-taxes-can-first-time-buyers-still-afford-the-deposit-in-2026-buying-versus-renting-first-poster-book-books" target="_blank" rel="sponsored nofollow noopener noreferrer">
-          Browse more on<span data-ebay-domain-label>eBay.co.uk</span>
-</a>
-<p class="fr-disclosure">Example items shown for inspiration; availability and pricing can change. Buying vs Renting in the UK 2026 may earn a commission if you purchase through outbound eBay links.</p>
-</div>
-</div>
-</div>
-
-<script type="text/javascript">
-(function () {
-  if (window.PhoenixAffiliateLocation) return;
-  var localeMarketMap = {"de": "EBAY_DE", "de-at": "EBAY_AT", "de-ch": "EBAY_CH", "de-de": "EBAY_DE", "en": "EBAY_US", "en-au": "EBAY_AU", "en-ca": "EBAY_CA", "en-gb": "EBAY_GB", "en-ie": "EBAY_IE", "en-nz": "EBAY_AU", "en-uk": "EBAY_GB", "en-us": "EBAY_US", "es": "EBAY_ES", "es-es": "EBAY_ES", "fr": "EBAY_FR", "fr-be": "EBAY_BE", "fr-ca": "EBAY_CA", "fr-fr": "EBAY_FR", "it": "EBAY_IT", "it-it": "EBAY_IT", "nl": "EBAY_NL", "nl-be": "EBAY_BE", "nl-nl": "EBAY_NL"};
-  var timezoneRules = [{"market": "EBAY_IE", "pattern": "^Europe/Dublin$"}, {"market": "EBAY_GB", "pattern": "^Europe/(London|Belfast)$"}, {"market": "EBAY_CA", "pattern": "^America/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Saskatoon|Whitehorse|Dawson|Moncton|Glace_Bay|Goose_Bay|Iqaluit|Yellowknife|Inuvik|Rankin_Inlet|Resolute|Cambridge_Bay|Fort_Nelson|Creston|Dawson_Creek)$"}, {"market": "EBAY_US", "pattern": "^America/"}, {"market": "EBAY_DE", "pattern": "^Europe/Berlin$"}, {"market": "EBAY_FR", "pattern": "^Europe/Paris$"}, {"market": "EBAY_IT", "pattern": "^Europe/Rome$"}, {"market": "EBAY_ES", "pattern": "^Europe/Madrid$"}, {"market": "EBAY_AU", "pattern": "^Australia/"}, {"market": "EBAY_AU", "pattern": "^Pacific/(Auckland|Chatham)$"}];
-  function normalize(value) {
-    return String(value || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function localeMatches() {
-    var languages = [];
-    var exactMarket = '';
-    var languageMarket = '';
-    try {
-      if (navigator.languages && navigator.languages.length) languages = Array.prototype.slice.call(navigator.languages);
-      else if (navigator.language) languages = [navigator.language];
-    } catch (err) {}
-    for (var i = 0; i< languages.length; i += 1) {
-      var normalized = normalize(languages[i]);
-      if (!normalized) continue;
-      if (localeMarketMap[normalized]) {
-        exactMarket = localeMarketMap[normalized];
-        break;
-      }
-      var languageOnly = normalized.split('-')[0];
-      if (!languageMarket && localeMarketMap[languageOnly]) languageMarket = localeMarketMap[languageOnly];
-    }
-    return { exact: exactMarket, language: languageMarket };
-  }
-  function inferFromLocale() {
-    var matches = localeMatches();
-    return matches.exact || matches.language || '';
-  }
-  function inferFromTimezone() {
-    var tz = '';
-    try { tz = String(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch (err) {}
-    if (!tz) return '';
-    for (var i = 0; i< timezoneRules.length; i += 1) {
-      var rule = timezoneRules[i] || {};
-      try {
-        if (new RegExp(rule.pattern).test(tz)) return rule.market;
-      } catch (err) {}
-    }
-    return '';
-  }
-  function inferMarket(available, options) {
-    available = Array.isArray(available) ? available : [];
-    options = options || {};
-    var storageKey = options.storageKey || 'phoenix-affiliate-market';
-    try {
-      var saved = window.localStorage && localStorage.getItem(storageKey);
-      if (saved && available.indexOf(saved) >= 0) return saved;
-    } catch (err) {}
-    var timezoneMarket = inferFromTimezone();
-    if (timezoneMarket && available.indexOf(timezoneMarket) >= 0) return timezoneMarket;
-    var localeMarkets = localeMatches();
-    if (localeMarkets.exact && available.indexOf(localeMarkets.exact) >= 0) return localeMarkets.exact;
-    if (localeMarkets.language && available.indexOf(localeMarkets.language) >= 0) return localeMarkets.language;
-    if (options.defaultMarket && available.indexOf(options.defaultMarket) >= 0) return options.defaultMarket;
-    return available[0] || '';
-  }
-  window.PhoenixAffiliateLocation = {
-    normalize: normalize,
-    inferMarket: inferMarket,
-    inferFromLocale: inferFromLocale,
-    inferFromTimezone: inferFromTimezone
-  };
-})();
-</script>
-<script type="text/javascript">
-(function () {
-  var sections = document.querySelectorAll('[data-ebay-localized-links]');
-  if (!sections.length) return;
-  var markets = {"EBAY_AU": {"campaign_id": "5339151051", "domain_label": "eBay.com.au", "label": "Australia", "mkrid": "705-53470-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com.au/sch/i.html?_nkw={query}"}, "EBAY_CA": {"campaign_id": "5339151051", "domain_label": "eBay.ca", "label": "Canada", "mkrid": "706-53473-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ca/sch/i.html?_nkw={query}"}, "EBAY_GB": {"campaign_id": "5339151051", "domain_label": "eBay.co.uk", "label": "UK", "mkrid": "710-53481-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.co.uk/sch/i.html?_nkw={query}"}, "EBAY_IE": {"campaign_id": "5339151051", "domain_label": "eBay.ie", "label": "Ireland", "mkrid": "5282-53468-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ie/sch/i.html?_nkw={query}"}, "EBAY_US": {"campaign_id": "5339151051", "domain_label": "eBay.com", "label": "USA", "mkrid": "711-53200-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com/sch/i.html?_nkw={query}"}};
-  var defaultMarket = "EBAY_GB";
-  function encodeQuery(value) {
-    return encodeURIComponent(String(value || '').replace(/\s+/g, ' ').trim()).replace(/%20/g, '+');
-  }
-  function buildUrl(query, reference, marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket];
-    if (!cfg) return '#';
-    var template = String(cfg.url_template || 'https://www.ebay.com/sch/i.html?_nkw={query}');
-    var url = template.replace('{query}', encodeQuery(query || '')).replace('{query_plain}', String(query || ''));
-    var joiner = url.indexOf('?') >= 0 ? '&' : '?';
-    var params = [];
-    if (cfg.mkrid) params.push('mkrid=' + encodeURIComponent(cfg.mkrid));
-    if (cfg.campaign_id) params.push('campid=' + encodeURIComponent(cfg.campaign_id));
-    params.push('mkevt=1');
-    params.push('mkcid=1');
-    params.push('toolid=' + encodeURIComponent(cfg.tool_id || '10001'));
-    if (reference) params.push('customid=' + encodeURIComponent(reference).slice(0, 256));
-    return url + joiner + params.join('&');
-  }
-  function domainLabel(marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket] || {};
-    return cfg.domain_label || 'eBay';
-  }
-  function flagClass(marketId) {
-    return 'fr-ebay-market-flag fr-ebay-market-flag--' + String(marketId || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function closeMenu(section) {
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var picker = section.querySelector('.fr-ebay-market-picker');
-    if (menu) menu.hidden = true;
-    if (trigger) trigger.setAttribute('aria-expanded', 'false');
-    if (picker) picker.classList.remove('fr-ebay-market-picker--open');
-  }
-  function availableMarkets(section) {
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      return Array.prototype.slice.call(select.options)
-        .map(function (option) { return option.value; })
-        .filter(function (marketId) { return !!markets[marketId]; });
-    }
-    return Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]'))
-      .map(function (button) { return button.getAttribute('data-ebay-market-button'); })
-      .filter(function (marketId) { return !!markets[marketId]; });
-  }
-  function applyMarket(section, marketId, persist) {
-    var available = availableMarkets(section);
-    if (available.indexOf(marketId)< 0) marketId = available[0] || defaultMarket;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-localized-link]')).forEach(function (link) {
-      var query = link.getAttribute('data-ebay-query') || '';
-      var reference = link.getAttribute('data-ebay-reference') || '';
-      link.setAttribute('href', buildUrl(query, reference, marketId));
-    });
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select && available.indexOf(marketId) >= 0) select.value = marketId;
-    var selectedText = marketId;
-    if (select && select.selectedIndex >= 0) selectedText = select.options[select.selectedIndex].text;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-flag], [data-ebay-trigger-market-flag]')).forEach(function (flag) {
-      flag.className = flagClass(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-trigger-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-domain-label]')).forEach(function (label) {
-      label.textContent = domainLabel(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-      button.setAttribute('aria-selected', button.getAttribute('data-ebay-market-option') === marketId ? 'true' : 'false');
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      var active = button.getAttribute('data-ebay-market-button') === marketId;
-      button.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-    section.setAttribute('data-ebay-selected-market', marketId);
-    if (persist) {
-      try { if (window.localStorage) localStorage.setItem('phoenix-ebay-market', marketId); } catch (err) {}
-    }
-    closeMenu(section);
-  }
-  sections.forEach(function (section) {
-    if (section.getAttribute('data-ebay-localized-init') === '1') return;
-    section.setAttribute('data-ebay-localized-init', '1');
-    var available = availableMarkets(section);
-    var marketId = defaultMarket;
-    if (window.PhoenixAffiliateLocation && window.PhoenixAffiliateLocation.inferMarket) {
-      marketId = window.PhoenixAffiliateLocation.inferMarket(available, {
-        storageKey: 'phoenix-ebay-market',
-        defaultMarket: defaultMarket
-      });
-    } else if (available.indexOf(defaultMarket)< 0) {
-      marketId = available[0] || defaultMarket;
-    }
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      select.addEventListener('change', function () {
-        applyMarket(section, select.value, true);
-      });
-    }
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    if (trigger && menu) {
-      trigger.addEventListener('click', function (event) {
-        event.stopPropagation();
-        var expanded = trigger.getAttribute('aria-expanded') === 'true';
-        menu.hidden = expanded;
-        trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-        var picker = trigger.closest('.fr-ebay-market-picker');
-        if (picker) picker.classList.toggle('fr-ebay-market-picker--open', !expanded);
-      });
-      Array.prototype.slice.call(menu.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-        button.addEventListener('click', function (event) {
-          event.stopPropagation();
-          applyMarket(section, button.getAttribute('data-ebay-market-option'), true);
-        });
-      });
-      document.addEventListener('click', function () { closeMenu(section); });
-    }
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      button.addEventListener('click', function () {
-        applyMarket(section, button.getAttribute('data-ebay-market-button'), true);
-      });
-    });
-    applyMarket(section, marketId, false);
-  });
-})();
-</script>
-</section>
-
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Stamp Duty Land Tax: residential property rates — GOV.UK (2024).** [https://www.gov.uk/stamp-duty-land-tax/residential-property-rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Calculate Stamp Duty Land Tax — GOV.UK.** [https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/](https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Land and Buildings Transaction Tax: residential property — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property](https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Land Transaction Tax rates and bands — GOV.WALES.** [https://www.gov.wales/land-transaction-tax-rates-and-bands](https://www.gov.wales/land-transaction-tax-rates-and-bands). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **First-time buyer money tips — MoneyHelper.** [https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips](https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Buying a home — MoneyHelper.** [https://www.moneyhelper.org.uk/en/homes/buying-a-home](https://www.moneyhelper.org.uk/en/homes/buying-a-home). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Stamp duty calculator — Which? (2026).** [https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H](https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Annual stamp tax statistics 2025 to 2026: commentary — GOV.UK (2026).** [https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary](https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **The Resolution Foundation housing outlook: Q4 2026 — Resolution Foundation (2026).** [https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/](https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **How have stamp duty changes impacted the property market? — Which? (2025).** [https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS](https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Stamp Duty Land Tax: residential property rates — GOV.UK (2024).** [https://www.gov.uk/stamp-duty-land-tax/residential-property-rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Calculate Stamp Duty Land Tax — GOV.UK.** [https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/](https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Land and Buildings Transaction Tax: residential property — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property](https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Land Transaction Tax rates and bands — GOV.WALES.** [https://www.gov.wales/land-transaction-tax-rates-and-bands](https://www.gov.wales/land-transaction-tax-rates-and-bands). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **First-time buyer money tips — MoneyHelper.** [https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips](https://www.moneyhelper.org.uk/en/homes/buying-a-home/first-time-buyer-money-tips). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Buying a home — MoneyHelper.** [https://www.moneyhelper.org.uk/en/homes/buying-a-home](https://www.moneyhelper.org.uk/en/homes/buying-a-home). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Stamp duty calculator — Which? (2026).** [https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H](https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Annual stamp tax statistics 2025 to 2026: commentary — GOV.UK (2026).** [https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary](https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **The Resolution Foundation housing outlook: Q4 2026 — Resolution Foundation (2026).** [https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/](https://www.resolutionfoundation.org/publications/the-resolution-foundation-housing-outlook-q4-2026/). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **How have stamp duty changes impacted the property market? — Which? (2025).** [https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS](https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS). Accessed 24 December 2026.

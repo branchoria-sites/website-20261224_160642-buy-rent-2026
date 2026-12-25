@@ -403,15 +403,15 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: How Secure Is Renting Across the UK in 2026? | Rent or Buy 2026
+parent_title: How Secure Is Renting Across the UK in 2026? | Buying versus renting a home in the UK in 2026
 parent_permalink: /renting-rights/
 parent_nav_short_title: Renting rights
 parent_heading_title: How Secure Is Renting Across the UK in 2026?
 ancestor_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Buying versus renting a home in the UK in 2026
+  title: Is Buying Still Worth It in the UK in 2026?
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Buying versus renting a home in the UK in 2026
+  short_title: Is Buying Still Worth It in the UK in 2026?
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_renters_rights_tenan_242505
   title: Renting rights | Is Buying Still Worth It in the UK in 2026?
@@ -420,9 +420,9 @@ ancestor_links:
   heading_title: How Secure Is Renting Across the UK in 2026?
 breadcrumb_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Buying versus renting a home in the UK in 2026
+  title: Is Buying Still Worth It in the UK in 2026?
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Buying versus renting a home in the UK in 2026
+  short_title: Is Buying Still Worth It in the UK in 2026?
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_renters_rights_tenan_242505
   title: Renting rights | Is Buying Still Worth It in the UK in 2026?
@@ -457,8 +457,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 06:25:07'
-last_modified_at: '2026-12-25 06:25:07'
+date: '2026-12-25 12:42:29'
+last_modified_at: '2026-12-25 12:42:29'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-overview-social-c566411b5b.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505_joint_tenancy_one_ou_4a1bad-overview.webp
@@ -480,6 +480,7 @@ role_data:
   - Keep evidence. Keep copies of the tenancy agreement, notices and deposit information.
   - Guide to the Renters’ Rights Act — GOV.UK (2025). https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act. Accessed 24 December 2026.
   summary: 'The legal position is clear: in England, one joint tenant’s notice can end a periodic tenancy for everyone, and that was true before the Renters’ Rights Act as well. What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can now operate from the start of the tenancy rather than being held off by a fixed term. The practical risk is real but unevenly evidenced: a survey…'
+  intro: 'The legal position is clear: in England, one joint tenant’s notice can end a periodic tenancy for everyone, and that was true before the Renters’ Rights Act as well. What changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can now operate from the start of the tenancy rather than being held off by a fixed term. The practical risk is real but unevenly evidenced: a survey…'
   heading: 'One Tenant Leaves: Can One Notice End Your English Tenancy?'
 source_count: 6
 decision_summary:
@@ -494,7 +495,7 @@ decision_summary:
   - Joint and several liability means each tenant can be liable for the whole rent.
   - Agree a written plan for notice, replacements and deposit return before signing.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 For the wider context, see [Is Buying Still Worth It in the UK in 2026]({{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}), and [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}) for a related branch.
 
@@ -525,11 +526,11 @@ The rule itself is not new. In England, where a periodic tenancy is held jointly
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
-<li><a href="{{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">In Scotland, Do Rent Increase Rules Make Buying Less Necessary?</span></a></li>
-<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
-<li><a href="{{ '/renting-rights/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Renting rights: All Topics</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
+<li><a href="{{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">In Scotland, Do Rent Increase Rules Make Buying Less Necessary?</span></a></li>
+<li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
+<li><a href="{{ '/renting-rights/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Renting rights: All Topics</span></a></li>
+<li><a href="{{ '/stamp-duty-cliff/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Stamp duty cliff</span><span class="article-branch-link-heading">Why the £500,000 stamp duty cliff hits first time buyers</span></a></li>
 </ul>
 </section>
 </div>
@@ -622,9 +623,9 @@ The main caveat is that the law is still settling after the 1 May 2026 changes. 
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Guide to the Renters’ Rights Act — GOV.UK (2025).** [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Renters’ Rights Act 2025 — legislation.gov.uk (2025).** [https://www.legislation.gov.uk/ukpga/2025/26/contents](https://www.legislation.gov.uk/ukpga/2025/26/contents). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **The Renters’ Rights Act information sheet 2026 — GOV.UK (2026).** [https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026](https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Rental market report — Zoopla (2026).** [https://www.zoopla.co.uk/discover/property-news/rental-market-report/](https://www.zoopla.co.uk/discover/property-news/rental-market-report/). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Renters’ Rights Act changes for private renters — Shelter England.** [https://england.shelter.org.uk/housing\_advice/private\_renting/renters\_rights\_act\_changes\_for\_private\_renters](https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Guide to the Renters’ Rights Act — GOV.UK (2025).** [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Renters’ Rights Act 2025 — legislation.gov.uk (2025).** [https://www.legislation.gov.uk/ukpga/2025/26/contents](https://www.legislation.gov.uk/ukpga/2025/26/contents). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **The Renters’ Rights Act information sheet 2026 — GOV.UK (2026).** [https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026](https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Rental market report — Zoopla (2026).** [https://www.zoopla.co.uk/discover/property-news/rental-market-report/](https://www.zoopla.co.uk/discover/property-news/rental-market-report/). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Renters’ Rights Act changes for private renters — Shelter England.** [https://england.shelter.org.uk/housing\_advice/private\_renting/renters\_rights\_act\_changes\_for\_private\_renters](https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.

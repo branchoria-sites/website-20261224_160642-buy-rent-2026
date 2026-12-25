@@ -463,8 +463,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 06:25:00'
-last_modified_at: '2026-12-25 06:25:00'
+date: '2026-12-25 12:42:20'
+last_modified_at: '2026-12-25 12:42:20'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4-overview-social-56883f216b.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4-overview.webp
@@ -486,6 +486,7 @@ role_data:
   - Inflation. At 3.6% CPI inflation, a 4% cash return is roughly flat in real terms.
   - Withdrawal timing. Money needed for a deposit or an emergency may be withdrawn at a bad time, locking in a loss.
   summary: 'If a renter genuinely invests the deposit and the monthly savings from renting, deposit opportunity cost can move the UK break-even from roughly five to seven years into double digits — or make buying lose over a full 30-year horizon. The mechanism is simple: a £30,000 deposit left invested at 3% becomes about £40,300 after ten years; at 7% it becomes about £59,000. That £18,700 gap is a real difference in wealth…'
+  intro: 'If a renter genuinely invests the deposit and the monthly savings from renting, deposit opportunity cost can move the UK break-even from roughly five to seven years into double digits — or make buying lose over a full 30-year horizon. The mechanism is simple: a £30,000 deposit left invested at 3% becomes about £40,300 after ten years; at 7% it becomes about £59,000. That £18,700 gap is a real difference in wealth…'
   heading: If You Invest the Deposit Instead, Does Renting Win?
 source_count: 7
 decision_summary:
@@ -500,7 +501,7 @@ decision_summary:
   - Bank Rate is 4%, and the OBR expects the effective mortgage rate to rise towards 5% by 2031.
   - Tax, inflation, withdrawal timing and forced moves all affect the real return.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 For the wider context, see [Is Buying Still Worth It in the UK in 2026]({{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}), and [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}) for a related branch.
 
@@ -533,10 +534,10 @@ The right return assumption depends on what the renter would actually do with th
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/true-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">True costs</span><span class="article-branch-link-heading">What Does Buying Really Cost Beyond the Mortgage?</span></a></li>
-<li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
+<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
+<li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
 <li><a href="{{ '/true-costs/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">True costs: All Topics</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
-<li><a href="{{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">In Scotland, Do Rent Increase Rules Make Buying Less Necessary?</span></a></li>
 </ul>
 </section>
 </div>
@@ -674,10 +675,10 @@ This article is general information, not regulated financial advice. For a perso
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Is it cheaper to rent or buy? — MoneyHelper.** [https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy](https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Buying a home — MoneyHelper.** [https://www.moneyhelper.org.uk/en/homes/buying-a-home](https://www.moneyhelper.org.uk/en/homes/buying-a-home). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **House price index — Zoopla (2026).** [https://www.zoopla.co.uk/discover/house-prices/house-price-index/](https://www.zoopla.co.uk/discover/house-prices/house-price-index/). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **English Housing Survey 2025 to 2026: chapter 2, housing costs and affordability — GOV.UK (2026).** [https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability](https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Opening the door to mortgages: rules focused on better outcomes for people — Financial Conduct Authority (2026).** [https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people](https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Is it cheaper to rent or buy? — MoneyHelper.** [https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy](https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Buying a home — MoneyHelper.** [https://www.moneyhelper.org.uk/en/homes/buying-a-home](https://www.moneyhelper.org.uk/en/homes/buying-a-home). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **House price index — Zoopla (2026).** [https://www.zoopla.co.uk/discover/house-prices/house-price-index/](https://www.zoopla.co.uk/discover/house-prices/house-price-index/). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **English Housing Survey 2025 to 2026: chapter 2, housing costs and affordability — GOV.UK (2026).** [https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability](https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Opening the door to mortgages: rules focused on better outcomes for people — Financial Conduct Authority (2026).** [https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people](https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people). Accessed 24 December 2026.

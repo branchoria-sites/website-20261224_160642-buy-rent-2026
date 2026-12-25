@@ -409,9 +409,9 @@ parent_nav_short_title: Regional gaps
 parent_heading_title: Where Does Buying Still Beat Renting in 2026?
 ancestor_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Buying versus renting a home in the UK in 2026
+  title: Is Buying Still Worth It in the UK in 2026?
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Buying versus renting a home in the UK in 2026
+  short_title: Is Buying Still Worth It in the UK in 2026?
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_regional_four_nation_917f19
   title: Regional gaps | Is Buying Still Worth It in the UK in 2026?
@@ -420,9 +420,9 @@ ancestor_links:
   heading_title: Where Does Buying Still Beat Renting in 2026?
 breadcrumb_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Buying versus renting a home in the UK in 2026
+  title: Is Buying Still Worth It in the UK in 2026?
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Buying versus renting a home in the UK in 2026
+  short_title: Is Buying Still Worth It in the UK in 2026?
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_regional_four_nation_917f19
   title: Regional gaps | Is Buying Still Worth It in the UK in 2026?
@@ -457,8 +457,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 06:24:55'
-last_modified_at: '2026-12-25 06:24:55'
+date: '2026-12-25 12:42:17'
+last_modified_at: '2026-12-25 12:42:17'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd-overview-social-7169b16ade.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd-overview.webp
@@ -480,6 +480,7 @@ role_data:
   - Test a price fall. Scottish prices rose 3.1% over the year to October 2026, but a fall would still affect a buyer with a small deposit.
   - Rent increases if you have a private residential tenancy — mygov.scot. https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy. Accessed 24 December 2026.
   summary: In Scotland in 2026, the rent-increase rules do not make buying unnecessary. What they do is make the renting side of the break-even slightly more predictable in timing, not cheaper in amount. A landlord cannot raise rent more than once every 12 months, must give at least three months’ written notice using the official notice, and the tenant can challenge the increase through Rent Service Scotland. There is…
+  intro: In Scotland in 2026, the rent-increase rules do not make buying unnecessary. What they do is make the renting side of the break-even slightly more predictable in timing, not cheaper in amount. A landlord cannot raise rent more than once every 12 months, must give at least three months’ written notice using the official notice, and the tenant can challenge the increase through Rent Service Scotland. There is…
   heading: In Scotland, Do Rent Increase Rules Make Buying Less Necessary?
 source_count: 12
 decision_summary:
@@ -494,7 +495,7 @@ decision_summary:
   - There is no statutory cap on the amount unless a Rent Control Area is designated.
   - LBTT first-time buyer relief raises the nil band to £175,000, worth up to £600; the additional dwelling supplement is 8%.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 For the wider context, see [Is Buying Still Worth It in the UK in 2026]({{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}), and [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}) for a related branch.
 
@@ -533,11 +534,11 @@ There is currently no statutory cap on the size of a rent increase unless a Rent
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
-<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
+<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
 <li><a href="{{ '/regional-gaps/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Regional gaps: All Topics</span></a></li>
-<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
+<li><a href="{{ '/if-you-invest-the-deposit-instead/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposit opportunity cost</span><span class="article-branch-link-heading">If You Invest the Deposit Instead, Does Renting Win?</span></a></li>
+<li><a href="{{ '/can-your-payment-survive-the-2026/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">2026 Remortgage Cliff</span><span class="article-branch-link-heading">Can Your Payment Survive the 2026 Remortgage Cliff?</span></a></li>
 </ul>
 </section>
 </div>
@@ -634,328 +635,17 @@ The main caveat is that the Scottish rules are evolving. The Housing (Scotland) 
 
 
 
-
-<section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
-<div class="fr-section-shell">
-<div class="fr-section-header">
-<div class="fr-section-heading">
-<p class="fr-section-kicker">eBay marketplace picks</p>
-<h2 class="fr-heading" id="merchant-block-title">Marketplace Samples</h2>
-</div>
-
-<p class="fr-intro">Live-tested eBay searches with available results related to this page.</p>
-
-<div class="fr-ebay-market-toolbar">
-<label class="fr-ebay-market-label" for="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie">Shop location</label>
-<div class="fr-ebay-market-picker">
-<span class="fr-ebay-market-current">Using<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-selected-market-flag aria-hidden="true"></span><strong data-ebay-selected-market-label>UK</strong></span>
-<button type="button" class="fr-ebay-market-trigger" data-ebay-market-trigger aria-haspopup="listbox" aria-expanded="false">
-<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-trigger-market-flag aria-hidden="true"></span>
-<span data-ebay-trigger-market-label>UK</span>
-</button>
-<select class="fr-ebay-market-select" id="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie" data-ebay-market-select aria-label="Choose eBay shop location">
-<option value="EBAY_GB" selected>UK</option><option value="EBAY_US">USA</option><option value="EBAY_CA">Canada</option><option value="EBAY_AU">Australia</option><option value="EBAY_IE">Ireland</option>
-</select>
-<div class="fr-ebay-market-menu" data-ebay-market-menu role="listbox" hidden>
-<button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_GB" aria-selected="true"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" aria-hidden="true"></span><span>UK</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_US" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-us" aria-hidden="true"></span><span>USA</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_CA" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ca" aria-hidden="true"></span><span>Canada</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_AU" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-au" aria-hidden="true"></span><span>Australia</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_IE" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ie" aria-hidden="true"></span><span>Ireland</span></button>
-</div>
-</div>
-</div>
-</div>
-
-<div class="fr-ebay-market-panel" data-ebay-market-panel="EBAY_GB" data-ebay-market-default="1">
-<p class="fr-ebay-query-context">Selected from<a href="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="Scotland map print -book -books" data-ebay-reference="in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book" target="_blank" rel="sponsored nofollow noopener noreferrer">Scotland map print</a> on<span data-ebay-domain-label>eBay.co.uk</span>.</p>
-<div class="fr-books-grid">
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="1" data-offer-freshness="current" data-offer-observed-at="2026-12-24T15:51:14Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/940119814776?_skw=Scotland+map+print+-book+-books&amp;hash=itemdae381f278%3Ag%3AcSUAAeSwMVFrBbK4&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKs5CI443H37%2Bk99Y4hKGaYUQ5DzQZ2Bsk052y%2FN5jOUYeB%2B1RNMPrSUOIWG1THb0n4erMvmpTf74G1lTJ3FVRpKHy8d%2BKKqoQqO0xRMhVp1LbbXrL5L4EEmOR50c8nLo%2BTE5NfyzrLnd9P%2F%2BmL5c%2Bwv1VcvwSKuJLLW%2F7wa1U8QS28iP%2B8JBDmybDvrcvZwaL6XhItc%2BJnaucqlIJCfI6lpPxEoGREJ8ehfULGacaQPJLickJqR3OYFHkW26tk9c%2BXHbG3Vh8Q7KQorBrGvlLtVfpQz7SVCaaDOJkfIzcdwGwufVM11MScyLTnp%2F5r%2Fb0%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: 1903: Map of Scotland Antique Framing Wall Print Xmas gift gifts Filler EB14"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/796ee96bde46c4bfce93.jpg' | relative_url }}" alt="Listing image for 1903: Map of Scotland Antique Framing Wall Print Xmas gift gifts Filler EB14" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/940119814776?_skw=Scotland+map+print+-book+-books&amp;hash=itemdae381f278%3Ag%3AcSUAAeSwMVFrBbK4&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKs5CI443H37%2Bk99Y4hKGaYUQ5DzQZ2Bsk052y%2FN5jOUYeB%2B1RNMPrSUOIWG1THb0n4erMvmpTf74G1lTJ3FVRpKHy8d%2BKKqoQqO0xRMhVp1LbbXrL5L4EEmOR50c8nLo%2BTE5NfyzrLnd9P%2F%2BmL5c%2Bwv1VcvwSKuJLLW%2F7wa1U8QS28iP%2B8JBDmybDvrcvZwaL6XhItc%2BJnaucqlIJCfI6lpPxEoGREJ8ehfULGacaQPJLickJqR3OYFHkW26tk9c%2BXHbG3Vh8Q7KQorBrGvlLtVfpQz7SVCaaDOJkfIzcdwGwufVM11MScyLTnp%2F5r%2Fb0%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">1903: Map of Scotland Antique Framing Wall Print Xmas gift gifts Filler EB14</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 22.95</span><span class="fr-listing-shipping">Free shipping</span><span>Seller: hiddentreasure-uk (100.0% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/940119814776?_skw=Scotland+map+print+-book+-books&amp;hash=itemdae381f278%3Ag%3AcSUAAeSwMVFrBbK4&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKs5CI443H37%2Bk99Y4hKGaYUQ5DzQZ2Bsk052y%2FN5jOUYeB%2B1RNMPrSUOIWG1THb0n4erMvmpTf74G1lTJ3FVRpKHy8d%2BKKqoQqO0xRMhVp1LbbXrL5L4EEmOR50c8nLo%2BTE5NfyzrLnd9P%2F%2BmL5c%2Bwv1VcvwSKuJLLW%2F7wa1U8QS28iP%2B8JBDmybDvrcvZwaL6XhItc%2BJnaucqlIJCfI6lpPxEoGREJ8ehfULGacaQPJLickJqR3OYFHkW26tk9c%2BXHbG3Vh8Q7KQorBrGvlLtVfpQz7SVCaaDOJkfIzcdwGwufVM11MScyLTnp%2F5r%2Fb0%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="2" data-offer-freshness="current" data-offer-observed-at="2026-12-24T15:51:14Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/393917055550?_skw=Scotland+map+print+-book+-books&amp;hash=item5bb749423e%3Ag%3AOaQAAOSwqdFidkb8&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiL6YY%2FmrzRT4cirVJ1mwzHEgRsC4TiqmXasQ7E3d6kEqlsKgSC4gN4COD%2BsKEIj6CocXvWO2l2pjn5YdPEmEOop02IlCDx%2BO5kHO2MlqA53PRB%2BEGTmsMEpkP%2BRQCWNUOW4vdYiWz87tHM85eiB9WkzaIGzX13Z9E2f5%2FAxfQ9jPrSeb1vpn%2Bc%2BUQQdMXqM%2BgKTB5xmfROnrQZA4vfRrODUQPCnnjOqYGv6sJO9q1VUZJnVDotAJL7KoA79o0mQTuv82BqLPMwkx4Tvhj4e9hpGKUM7Xt4sy0DVh81qrGDakXUt%2F0xI9lSIsomu8xud3wA%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Edinburgh Scotland Metro Style Transport Art Map Print A3 A4"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/ea91b7b8188d580accaf.jpg' | relative_url }}" alt="Listing image for Edinburgh Scotland Metro Style Transport Art Map Print A3 A4" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/393917055550?_skw=Scotland+map+print+-book+-books&amp;hash=item5bb749423e%3Ag%3AOaQAAOSwqdFidkb8&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiL6YY%2FmrzRT4cirVJ1mwzHEgRsC4TiqmXasQ7E3d6kEqlsKgSC4gN4COD%2BsKEIj6CocXvWO2l2pjn5YdPEmEOop02IlCDx%2BO5kHO2MlqA53PRB%2BEGTmsMEpkP%2BRQCWNUOW4vdYiWz87tHM85eiB9WkzaIGzX13Z9E2f5%2FAxfQ9jPrSeb1vpn%2Bc%2BUQQdMXqM%2BgKTB5xmfROnrQZA4vfRrODUQPCnnjOqYGv6sJO9q1VUZJnVDotAJL7KoA79o0mQTuv82BqLPMwkx4Tvhj4e9hpGKUM7Xt4sy0DVh81qrGDakXUt%2F0xI9lSIsomu8xud3wA%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Edinburgh Scotland Metro Style Transport Art Map Print A3 A4</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 17.95</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: underdog-studio (100.0% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/393917055550?_skw=Scotland+map+print+-book+-books&amp;hash=item5bb749423e%3Ag%3AOaQAAOSwqdFidkb8&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiL6YY%2FmrzRT4cirVJ1mwzHEgRsC4TiqmXasQ7E3d6kEqlsKgSC4gN4COD%2BsKEIj6CocXvWO2l2pjn5YdPEmEOop02IlCDx%2BO5kHO2MlqA53PRB%2BEGTmsMEpkP%2BRQCWNUOW4vdYiWz87tHM85eiB9WkzaIGzX13Z9E2f5%2FAxfQ9jPrSeb1vpn%2Bc%2BUQQdMXqM%2BgKTB5xmfROnrQZA4vfRrODUQPCnnjOqYGv6sJO9q1VUZJnVDotAJL7KoA79o0mQTuv82BqLPMwkx4Tvhj4e9hpGKUM7Xt4sy0DVh81qrGDakXUt%2F0xI9lSIsomu8xud3wA%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="3" data-offer-freshness="current" data-offer-observed-at="2026-12-24T15:51:14Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/166965146229?_skw=Scotland+map+print+-book+-books&amp;hash=item26dfe5f275%3Ag%3AH~UAAOSwpOhm4ZY0&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKbHbH36LdFhhTGCXEuLx8mOYvmmdrlw%2F5e1YVW4z%2BcnHbiO0gwT1aCexWEMhVcoKLHz%2FYeBTdmdvsTgoahDnFhTsf%2B3HbY3UH0t3R5fL2U0EGyZALYwGFbxbGAItU%2F0TLgbha0wl7qVahV2y8HsHk18y0to1C0wu1vP8BOeSAZK%2FZhYwx3haM9KBJApGJicBc44K6oePtiOt4pM7K1InsgM1fwml8z8L5xpkjbgsM7IhRPr7vcgwZ4%2Fn%2BVutP%2Fk0jHhm3Y6FX0va5QcgW2bKfMpV%2FyPkN1iSs4w4W32S8vRTCQJpL80mm%2FQx3Sif%2BxeUU%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Physical Map of Scotland - Scottish Physical Wall Map, Poster of Scotland"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/dcacab50cc4d71a19135.jpg' | relative_url }}" alt="Listing image for Physical Map of Scotland - Scottish Physical Wall Map, Poster of Scotland" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/166965146229?_skw=Scotland+map+print+-book+-books&amp;hash=item26dfe5f275%3Ag%3AH~UAAOSwpOhm4ZY0&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKbHbH36LdFhhTGCXEuLx8mOYvmmdrlw%2F5e1YVW4z%2BcnHbiO0gwT1aCexWEMhVcoKLHz%2FYeBTdmdvsTgoahDnFhTsf%2B3HbY3UH0t3R5fL2U0EGyZALYwGFbxbGAItU%2F0TLgbha0wl7qVahV2y8HsHk18y0to1C0wu1vP8BOeSAZK%2FZhYwx3haM9KBJApGJicBc44K6oePtiOt4pM7K1InsgM1fwml8z8L5xpkjbgsM7IhRPr7vcgwZ4%2Fn%2BVutP%2Fk0jHhm3Y6FX0va5QcgW2bKfMpV%2FyPkN1iSs4w4W32S8vRTCQJpL80mm%2FQx3Sif%2BxeUU%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Physical Map of Scotland - Scottish Physical Wall Map, Poster of Scotland</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 35.99</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: xyz-maps (100.0% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/166965146229?_skw=Scotland+map+print+-book+-books&amp;hash=item26dfe5f275%3Ag%3AH~UAAOSwpOhm4ZY0&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKbHbH36LdFhhTGCXEuLx8mOYvmmdrlw%2F5e1YVW4z%2BcnHbiO0gwT1aCexWEMhVcoKLHz%2FYeBTdmdvsTgoahDnFhTsf%2B3HbY3UH0t3R5fL2U0EGyZALYwGFbxbGAItU%2F0TLgbha0wl7qVahV2y8HsHk18y0to1C0wu1vP8BOeSAZK%2FZhYwx3haM9KBJApGJicBc44K6oePtiOt4pM7K1InsgM1fwml8z8L5xpkjbgsM7IhRPr7vcgwZ4%2Fn%2BVutP%2Fk0jHhm3Y6FX0va5QcgW2bKfMpV%2FyPkN1iSs4w4W32S8vRTCQJpL80mm%2FQx3Sif%2BxeUU%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="4" data-offer-freshness="current" data-offer-observed-at="2026-12-24T15:51:14Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/397488681599?_skw=Scotland+map+print+-book+-books&amp;hash=item5c8c2bf27f%3Ag%3ABLQAAeSwFKtpZWDT&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKakq8psD27Hv8yYN%2FF%2BUol2lUMaSDOa8uBHzfcaO7H1X5EKgSLc8VNEB3NG2WY7zUM6CMby2gcitIIMOtQ7UYAHCsfrZJLvEvX%2FNgOitItAF5a854Dr238wHO16bhZ%2BagbVfMXHS37uq9zsvscT4iuAjtKBxroaS8MKM3Y5UuvGmU8y4MPMNB1Ynf2TbTVWZmWe4lvnzHnj0yABhlF5XfC%2BX16fCZQWOsoGQJueaRX6mri68KX0Ybg%2FumR9fVLmV7RZJUiQGALkWLKZIykKUBYZYSFBAVK8VyXemzF2jRIew92lCcE1SB9qy6OlEAU0l4%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Scotland Fantasy Map Print, A3 A2 A1 Scottish Poster, Geeky Gift for him her"><span class="fr-book-cover-fallback">eBay</span></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/397488681599?_skw=Scotland+map+print+-book+-books&amp;hash=item5c8c2bf27f%3Ag%3ABLQAAeSwFKtpZWDT&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKakq8psD27Hv8yYN%2FF%2BUol2lUMaSDOa8uBHzfcaO7H1X5EKgSLc8VNEB3NG2WY7zUM6CMby2gcitIIMOtQ7UYAHCsfrZJLvEvX%2FNgOitItAF5a854Dr238wHO16bhZ%2BagbVfMXHS37uq9zsvscT4iuAjtKBxroaS8MKM3Y5UuvGmU8y4MPMNB1Ynf2TbTVWZmWe4lvnzHnj0yABhlF5XfC%2BX16fCZQWOsoGQJueaRX6mri68KX0Ybg%2FumR9fVLmV7RZJUiQGALkWLKZIykKUBYZYSFBAVK8VyXemzF2jRIew92lCcE1SB9qy6OlEAU0l4%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Scotland Fantasy Map Print, A3 A2 A1 Scottish Poster, Geeky Gift for him her</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 23.57</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: chribirs0 (100.0% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/397488681599?_skw=Scotland+map+print+-book+-books&amp;hash=item5c8c2bf27f%3Ag%3ABLQAAeSwFKtpZWDT&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKakq8psD27Hv8yYN%2FF%2BUol2lUMaSDOa8uBHzfcaO7H1X5EKgSLc8VNEB3NG2WY7zUM6CMby2gcitIIMOtQ7UYAHCsfrZJLvEvX%2FNgOitItAF5a854Dr238wHO16bhZ%2BagbVfMXHS37uq9zsvscT4iuAjtKBxroaS8MKM3Y5UuvGmU8y4MPMNB1Ynf2TbTVWZmWe4lvnzHnj0yABhlF5XfC%2BX16fCZQWOsoGQJueaRX6mri68KX0Ybg%2FumR9fVLmV7RZJUiQGALkWLKZIykKUBYZYSFBAVK8VyXemzF2jRIew92lCcE1SB9qy6OlEAU0l4%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="Scotland map print -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-</div>
-
-<div class="fr-section-footer">
-<a class="fr-browse-more" href="https://www.ebay.co.uk/sch/i.html?_nkw=Scotland+map+print+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="Scotland map print -book -books" data-ebay-reference="in-scotland-do-rent-increase-rules-make-in-scotland-do-rent-increase-rules-make-buying-less-nece-scotland-map-print-book" target="_blank" rel="sponsored nofollow noopener noreferrer">
-          Browse more on<span data-ebay-domain-label>eBay.co.uk</span>
-</a>
-<p class="fr-disclosure">Example items shown for inspiration; availability and pricing can change. Buying vs Renting in the UK 2026 may earn a commission if you purchase through outbound eBay links.</p>
-</div>
-</div>
-</div>
-
-<script type="text/javascript">
-(function () {
-  if (window.PhoenixAffiliateLocation) return;
-  var localeMarketMap = {"de": "EBAY_DE", "de-at": "EBAY_AT", "de-ch": "EBAY_CH", "de-de": "EBAY_DE", "en": "EBAY_US", "en-au": "EBAY_AU", "en-ca": "EBAY_CA", "en-gb": "EBAY_GB", "en-ie": "EBAY_IE", "en-nz": "EBAY_AU", "en-uk": "EBAY_GB", "en-us": "EBAY_US", "es": "EBAY_ES", "es-es": "EBAY_ES", "fr": "EBAY_FR", "fr-be": "EBAY_BE", "fr-ca": "EBAY_CA", "fr-fr": "EBAY_FR", "it": "EBAY_IT", "it-it": "EBAY_IT", "nl": "EBAY_NL", "nl-be": "EBAY_BE", "nl-nl": "EBAY_NL"};
-  var timezoneRules = [{"market": "EBAY_IE", "pattern": "^Europe/Dublin$"}, {"market": "EBAY_GB", "pattern": "^Europe/(London|Belfast)$"}, {"market": "EBAY_CA", "pattern": "^America/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Saskatoon|Whitehorse|Dawson|Moncton|Glace_Bay|Goose_Bay|Iqaluit|Yellowknife|Inuvik|Rankin_Inlet|Resolute|Cambridge_Bay|Fort_Nelson|Creston|Dawson_Creek)$"}, {"market": "EBAY_US", "pattern": "^America/"}, {"market": "EBAY_DE", "pattern": "^Europe/Berlin$"}, {"market": "EBAY_FR", "pattern": "^Europe/Paris$"}, {"market": "EBAY_IT", "pattern": "^Europe/Rome$"}, {"market": "EBAY_ES", "pattern": "^Europe/Madrid$"}, {"market": "EBAY_AU", "pattern": "^Australia/"}, {"market": "EBAY_AU", "pattern": "^Pacific/(Auckland|Chatham)$"}];
-  function normalize(value) {
-    return String(value || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function localeMatches() {
-    var languages = [];
-    var exactMarket = '';
-    var languageMarket = '';
-    try {
-      if (navigator.languages && navigator.languages.length) languages = Array.prototype.slice.call(navigator.languages);
-      else if (navigator.language) languages = [navigator.language];
-    } catch (err) {}
-    for (var i = 0; i< languages.length; i += 1) {
-      var normalized = normalize(languages[i]);
-      if (!normalized) continue;
-      if (localeMarketMap[normalized]) {
-        exactMarket = localeMarketMap[normalized];
-        break;
-      }
-      var languageOnly = normalized.split('-')[0];
-      if (!languageMarket && localeMarketMap[languageOnly]) languageMarket = localeMarketMap[languageOnly];
-    }
-    return { exact: exactMarket, language: languageMarket };
-  }
-  function inferFromLocale() {
-    var matches = localeMatches();
-    return matches.exact || matches.language || '';
-  }
-  function inferFromTimezone() {
-    var tz = '';
-    try { tz = String(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch (err) {}
-    if (!tz) return '';
-    for (var i = 0; i< timezoneRules.length; i += 1) {
-      var rule = timezoneRules[i] || {};
-      try {
-        if (new RegExp(rule.pattern).test(tz)) return rule.market;
-      } catch (err) {}
-    }
-    return '';
-  }
-  function inferMarket(available, options) {
-    available = Array.isArray(available) ? available : [];
-    options = options || {};
-    var storageKey = options.storageKey || 'phoenix-affiliate-market';
-    try {
-      var saved = window.localStorage && localStorage.getItem(storageKey);
-      if (saved && available.indexOf(saved) >= 0) return saved;
-    } catch (err) {}
-    var timezoneMarket = inferFromTimezone();
-    if (timezoneMarket && available.indexOf(timezoneMarket) >= 0) return timezoneMarket;
-    var localeMarkets = localeMatches();
-    if (localeMarkets.exact && available.indexOf(localeMarkets.exact) >= 0) return localeMarkets.exact;
-    if (localeMarkets.language && available.indexOf(localeMarkets.language) >= 0) return localeMarkets.language;
-    if (options.defaultMarket && available.indexOf(options.defaultMarket) >= 0) return options.defaultMarket;
-    return available[0] || '';
-  }
-  window.PhoenixAffiliateLocation = {
-    normalize: normalize,
-    inferMarket: inferMarket,
-    inferFromLocale: inferFromLocale,
-    inferFromTimezone: inferFromTimezone
-  };
-})();
-</script>
-<script type="text/javascript">
-(function () {
-  var sections = document.querySelectorAll('[data-ebay-localized-links]');
-  if (!sections.length) return;
-  var markets = {"EBAY_AU": {"campaign_id": "5339151051", "domain_label": "eBay.com.au", "label": "Australia", "mkrid": "705-53470-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com.au/sch/i.html?_nkw={query}"}, "EBAY_CA": {"campaign_id": "5339151051", "domain_label": "eBay.ca", "label": "Canada", "mkrid": "706-53473-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ca/sch/i.html?_nkw={query}"}, "EBAY_GB": {"campaign_id": "5339151051", "domain_label": "eBay.co.uk", "label": "UK", "mkrid": "710-53481-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.co.uk/sch/i.html?_nkw={query}"}, "EBAY_IE": {"campaign_id": "5339151051", "domain_label": "eBay.ie", "label": "Ireland", "mkrid": "5282-53468-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ie/sch/i.html?_nkw={query}"}, "EBAY_US": {"campaign_id": "5339151051", "domain_label": "eBay.com", "label": "USA", "mkrid": "711-53200-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com/sch/i.html?_nkw={query}"}};
-  var defaultMarket = "EBAY_GB";
-  function encodeQuery(value) {
-    return encodeURIComponent(String(value || '').replace(/\s+/g, ' ').trim()).replace(/%20/g, '+');
-  }
-  function buildUrl(query, reference, marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket];
-    if (!cfg) return '#';
-    var template = String(cfg.url_template || 'https://www.ebay.com/sch/i.html?_nkw={query}');
-    var url = template.replace('{query}', encodeQuery(query || '')).replace('{query_plain}', String(query || ''));
-    var joiner = url.indexOf('?') >= 0 ? '&' : '?';
-    var params = [];
-    if (cfg.mkrid) params.push('mkrid=' + encodeURIComponent(cfg.mkrid));
-    if (cfg.campaign_id) params.push('campid=' + encodeURIComponent(cfg.campaign_id));
-    params.push('mkevt=1');
-    params.push('mkcid=1');
-    params.push('toolid=' + encodeURIComponent(cfg.tool_id || '10001'));
-    if (reference) params.push('customid=' + encodeURIComponent(reference).slice(0, 256));
-    return url + joiner + params.join('&');
-  }
-  function domainLabel(marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket] || {};
-    return cfg.domain_label || 'eBay';
-  }
-  function flagClass(marketId) {
-    return 'fr-ebay-market-flag fr-ebay-market-flag--' + String(marketId || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function closeMenu(section) {
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var picker = section.querySelector('.fr-ebay-market-picker');
-    if (menu) menu.hidden = true;
-    if (trigger) trigger.setAttribute('aria-expanded', 'false');
-    if (picker) picker.classList.remove('fr-ebay-market-picker--open');
-  }
-  function availableMarkets(section) {
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      return Array.prototype.slice.call(select.options)
-        .map(function (option) { return option.value; })
-        .filter(function (marketId) { return !!markets[marketId]; });
-    }
-    return Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]'))
-      .map(function (button) { return button.getAttribute('data-ebay-market-button'); })
-      .filter(function (marketId) { return !!markets[marketId]; });
-  }
-  function applyMarket(section, marketId, persist) {
-    var available = availableMarkets(section);
-    if (available.indexOf(marketId)< 0) marketId = available[0] || defaultMarket;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-localized-link]')).forEach(function (link) {
-      var query = link.getAttribute('data-ebay-query') || '';
-      var reference = link.getAttribute('data-ebay-reference') || '';
-      link.setAttribute('href', buildUrl(query, reference, marketId));
-    });
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select && available.indexOf(marketId) >= 0) select.value = marketId;
-    var selectedText = marketId;
-    if (select && select.selectedIndex >= 0) selectedText = select.options[select.selectedIndex].text;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-flag], [data-ebay-trigger-market-flag]')).forEach(function (flag) {
-      flag.className = flagClass(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-trigger-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-domain-label]')).forEach(function (label) {
-      label.textContent = domainLabel(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-      button.setAttribute('aria-selected', button.getAttribute('data-ebay-market-option') === marketId ? 'true' : 'false');
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      var active = button.getAttribute('data-ebay-market-button') === marketId;
-      button.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-    section.setAttribute('data-ebay-selected-market', marketId);
-    if (persist) {
-      try { if (window.localStorage) localStorage.setItem('phoenix-ebay-market', marketId); } catch (err) {}
-    }
-    closeMenu(section);
-  }
-  sections.forEach(function (section) {
-    if (section.getAttribute('data-ebay-localized-init') === '1') return;
-    section.setAttribute('data-ebay-localized-init', '1');
-    var available = availableMarkets(section);
-    var marketId = defaultMarket;
-    if (window.PhoenixAffiliateLocation && window.PhoenixAffiliateLocation.inferMarket) {
-      marketId = window.PhoenixAffiliateLocation.inferMarket(available, {
-        storageKey: 'phoenix-ebay-market',
-        defaultMarket: defaultMarket
-      });
-    } else if (available.indexOf(defaultMarket)< 0) {
-      marketId = available[0] || defaultMarket;
-    }
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      select.addEventListener('change', function () {
-        applyMarket(section, select.value, true);
-      });
-    }
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    if (trigger && menu) {
-      trigger.addEventListener('click', function (event) {
-        event.stopPropagation();
-        var expanded = trigger.getAttribute('aria-expanded') === 'true';
-        menu.hidden = expanded;
-        trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-        var picker = trigger.closest('.fr-ebay-market-picker');
-        if (picker) picker.classList.toggle('fr-ebay-market-picker--open', !expanded);
-      });
-      Array.prototype.slice.call(menu.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-        button.addEventListener('click', function (event) {
-          event.stopPropagation();
-          applyMarket(section, button.getAttribute('data-ebay-market-option'), true);
-        });
-      });
-      document.addEventListener('click', function () { closeMenu(section); });
-    }
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      button.addEventListener('click', function () {
-        applyMarket(section, button.getAttribute('data-ebay-market-button'), true);
-      });
-    });
-    applyMarket(section, marketId, false);
-  });
-})();
-</script>
-</section>
-
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Rent increases if you have a private residential tenancy — mygov.scot.** [https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy](https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Increasing the rent for a private residential tenancy — mygov.scot.** [https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy](https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Private rented housing: prescribed notices and forms — gov.scot.** [https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/](https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Get Rent Service Scotland to check a rent increase — mygov.scot.** [https://www.mygov.scot/create-rent-increase-referral](https://www.mygov.scot/create-rent-increase-referral). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **About Rent Service Scotland — gov.scot.** [https://www.gov.scot/publications/about-rent-service-scotland/](https://www.gov.scot/publications/about-rent-service-scotland/). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **House price index — Zoopla (2026).** [https://www.zoopla.co.uk/discover/house-prices/house-price-index/](https://www.zoopla.co.uk/discover/house-prices/house-price-index/). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Land and Buildings Transaction Tax: residential property — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property](https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **LBTT first-time buyer relief — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief](https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Guide to the Renters’ Rights Act — GOV.UK (2025).** [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Rent increases if you have a private residential tenancy — mygov.scot.** [https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy](https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Increasing the rent for a private residential tenancy — mygov.scot.** [https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy](https://www.mygov.scot/landlord-rent-increases/private-residential-tenancy). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Private rented housing: prescribed notices and forms — gov.scot.** [https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/](https://www.gov.scot/publications/private-residential-tenancy-prescribed-notices-forms/). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Get Rent Service Scotland to check a rent increase — mygov.scot.** [https://www.mygov.scot/create-rent-increase-referral](https://www.mygov.scot/create-rent-increase-referral). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **About Rent Service Scotland — gov.scot.** [https://www.gov.scot/publications/about-rent-service-scotland/](https://www.gov.scot/publications/about-rent-service-scotland/). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **House price index — Zoopla (2026).** [https://www.zoopla.co.uk/discover/house-prices/house-price-index/](https://www.zoopla.co.uk/discover/house-prices/house-price-index/). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Land and Buildings Transaction Tax: residential property — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property](https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **LBTT first-time buyer relief — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief](https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3010-tax-reliefs/lbtt3048-first-time-buyer-relief). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Guide to the Renters’ Rights Act — GOV.UK (2025).** [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.

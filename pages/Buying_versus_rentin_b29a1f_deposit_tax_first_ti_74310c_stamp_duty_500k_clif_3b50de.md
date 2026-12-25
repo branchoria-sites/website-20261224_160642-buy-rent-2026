@@ -403,15 +403,15 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Can First Time Buyers Still Afford the Deposit in 2026? | Buying versus renting a home in the UK in 2026
+parent_title: Can First Time Buyers Still Afford the Deposit in 2026? | Rent or Buy 2026
 parent_permalink: /deposits-and-taxes/
 parent_nav_short_title: Deposits and taxes
 parent_heading_title: Can First Time Buyers Still Afford the Deposit in 2026?
 ancestor_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Is Buying Still Worth It in the UK in 2026?
+  title: Buying versus renting a home in the UK in 2026
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Is Buying Still Worth It in the UK in 2026?
+  short_title: Buying versus renting a home in the UK in 2026
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c
   title: Deposits and taxes | Is Buying Still Worth It in the UK in 2026?
@@ -420,9 +420,9 @@ ancestor_links:
   heading_title: Can First Time Buyers Still Afford the Deposit in 2026?
 breadcrumb_links:
 - basename: Buying_versus_rentin_b29a1f
-  title: Is Buying Still Worth It in the UK in 2026?
+  title: Buying versus renting a home in the UK in 2026
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Is Buying Still Worth It in the UK in 2026?
+  short_title: Buying versus renting a home in the UK in 2026
   heading_title: Is Buying Still Worth It in the UK in 2026?
 - basename: Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c
   title: Deposits and taxes | Is Buying Still Worth It in the UK in 2026?
@@ -460,8 +460,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 06:25:03'
-last_modified_at: '2026-12-25 06:25:03'
+date: '2026-12-25 12:42:24'
+last_modified_at: '2026-12-25 12:42:24'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de-overview-social-5ac113df2a.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de-overview.webp
@@ -480,6 +480,7 @@ role_data:
   - 'At £500,001, relief is withdrawn and standard rates apply: 2% on £125,000 (£2,500) plus 5% on £250,001 (£12,500.05), giving £15,000.05.'
   - The difference is £5,000.05 for £1 of extra price — a marginal tax rate of over 500,000% at that point.
   summary: The £500,000 stamp duty cliff is real, sharp and highly relevant to first-time buyers in England and Northern Ireland. At £500,000 a qualifying first-time buyer pays £10,000 in Stamp Duty Land Tax (SDLT); at £500,001, first-time buyer relief is withdrawn completely and the bill rises to £15,000.05. That is about £5,000 more for £1 of extra price, and it must be found alongside the deposit and other completion costs.…
+  intro: The £500,000 stamp duty cliff is real, sharp and highly relevant to first-time buyers in England and Northern Ireland. At £500,000 a qualifying first-time buyer pays £10,000 in Stamp Duty Land Tax (SDLT); at £500,001, first-time buyer relief is withdrawn completely and the bill rises to £15,000.05. That is about £5,000 more for £1 of extra price, and it must be found alongside the deposit and other completion costs.…
   heading: Why the £500,000 stamp duty cliff hits first time buyers
 source_count: 9
 decision_summary:
@@ -494,13 +495,12 @@ decision_summary:
   - HMRC figures show 277,600 first-time buyer transactions benefited from relief in 2025-26, with £804 million relieved.
   - London prices fell 3.8% over the year to October 2026, so the cliff matters most in high-price areas.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 For the wider context, see [Is Buying Still Worth It in the UK in 2026]({{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}).
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/zAvnHgYaNn4" title="The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer">The strange truth about buying a house in 2026 (it’s getting SLIGHTLY easier?) | BBC News</a></p><p class="youtube-embed-meta">Channel: BBC News</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=zAvnHgYaNn4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=zAvnHgYaNn4">Open on YouTube</a></p></div></div></div>
 
 ## Introduction {#introduction}
 
@@ -538,11 +538,11 @@ The cliff is not a taper. A buyer who negotiates £1,000 off a £501,000 purchas
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
-<li><a href="{{ '/can-your-payment-survive-the-2026/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">2026 Remortgage Cliff</span><span class="article-branch-link-heading">Can Your Payment Survive the 2026 Remortgage Cliff?</span></a></li>
-<li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
 <li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
+<li><a href="{{ '/can-your-payment-survive-the-2026/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">2026 Remortgage Cliff</span><span class="article-branch-link-heading">Can Your Payment Survive the 2026 Remortgage Cliff?</span></a></li>
+<li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
 <li><a href="{{ '/deposits-and-taxes/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Deposits and taxes: All Topics</span></a></li>
+<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 </ul>
 </section>
 </div>
@@ -557,7 +557,6 @@ The cliff also interacts with falling prices in a subtle way. A buyer who stretc
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/NZCW9-opzZs" title="Renting vs Buying a Home in 2026 | UK Accountant Explains" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in 2026 | UK Accountant Explains</a></p><p class="youtube-embed-meta">Channel: MattGDoesFinance | Accountant</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=NZCW9-opzZs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=NZCW9-opzZs">Open on YouTube</a></p></div></div></div>
 
 ## How reliable is the market evidence? {#how-reliable-is-the-market-evidence}
 
@@ -640,327 +639,15 @@ Several things could change the picture: a change to the SDLT bands or relief in
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TsLjbkI3grE" title="Renting vs Buying a Home in the UK (2026) — What No One Tells You" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer">Renting vs Buying a Home in the UK (2026) — What No One Tells You</a></p><p class="youtube-embed-meta">Channel: Nexo Finance</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TsLjbkI3grE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TsLjbkI3grE">Open on YouTube</a></p></div></div></div>
-
-
-<section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
-<div class="fr-section-shell">
-<div class="fr-section-header">
-<div class="fr-section-heading">
-<p class="fr-section-kicker">eBay marketplace picks</p>
-<h2 class="fr-heading" id="merchant-block-title">Marketplace Samples</h2>
-</div>
-
-<p class="fr-intro">Live-tested eBay searches with available results related to this page.</p>
-
-<div class="fr-ebay-market-toolbar">
-<label class="fr-ebay-market-label" for="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie">Shop location</label>
-<div class="fr-ebay-market-picker">
-<span class="fr-ebay-market-current">Using<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-selected-market-flag aria-hidden="true"></span><strong data-ebay-selected-market-label>UK</strong></span>
-<button type="button" class="fr-ebay-market-trigger" data-ebay-market-trigger aria-haspopup="listbox" aria-expanded="false">
-<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-trigger-market-flag aria-hidden="true"></span>
-<span data-ebay-trigger-market-label>UK</span>
-</button>
-<select class="fr-ebay-market-select" id="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie" data-ebay-market-select aria-label="Choose eBay shop location">
-<option value="EBAY_GB" selected>UK</option><option value="EBAY_US">USA</option><option value="EBAY_CA">Canada</option><option value="EBAY_AU">Australia</option><option value="EBAY_IE">Ireland</option>
-</select>
-<div class="fr-ebay-market-menu" data-ebay-market-menu role="listbox" hidden>
-<button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_GB" aria-selected="true"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" aria-hidden="true"></span><span>UK</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_US" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-us" aria-hidden="true"></span><span>USA</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_CA" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ca" aria-hidden="true"></span><span>Canada</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_AU" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-au" aria-hidden="true"></span><span>Australia</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_IE" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ie" aria-hidden="true"></span><span>Ireland</span></button>
-</div>
-</div>
-</div>
-</div>
-
-<div class="fr-ebay-market-panel" data-ebay-market-panel="EBAY_GB" data-ebay-market-default="1">
-<p class="fr-ebay-query-context">Selected from<a href="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="first home keyring" data-ebay-reference="stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring" target="_blank" rel="sponsored nofollow noopener noreferrer">first home keyring</a> on<span data-ebay-domain-label>eBay.co.uk</span>.</p>
-<div class="fr-books-grid">
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="1" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:17:04Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/366782857840?_skw=first+home+keyring&amp;hash=item5565f64270%3Ag%3AFpAAAeSwbxZq6g7n&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK7A89JXis7hkN8JA51gu1ud6uERhRgjo2ENGPBmlATYejwcnBNQVgrLZ3lVVAjWtrS387eShCR7Cl1S5hHPaNmYPGmZcXbRTArdjCPz5fKzo5RTdNCM7VZKSJ%2BLMtBu1kiw3vrcgdsEOt9uzOK5rZetLA6cj1UbvXbaOrPkkqkuWEMctSINox9%2Bkol2pj9srQmwviQY0bHTjP6PP9vfKdH%2F2ElI7X4hkPJ1uIRJpp0woe%2BGAAbIpLN9Tq5wnOYzJaW5pEeEu5ef2G823j6M%2BslGD9B6gX3WrYiV5ZNWxE%2BAg%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Our First Home Keyring Set Couple Gift New Home Housewarming Keychains"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/d8b7507047e100529675.jpg' | relative_url }}" alt="Listing image for Our First Home Keyring Set Couple Gift New Home Housewarming Keychains" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/366782857840?_skw=first+home+keyring&amp;hash=item5565f64270%3Ag%3AFpAAAeSwbxZq6g7n&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK7A89JXis7hkN8JA51gu1ud6uERhRgjo2ENGPBmlATYejwcnBNQVgrLZ3lVVAjWtrS387eShCR7Cl1S5hHPaNmYPGmZcXbRTArdjCPz5fKzo5RTdNCM7VZKSJ%2BLMtBu1kiw3vrcgdsEOt9uzOK5rZetLA6cj1UbvXbaOrPkkqkuWEMctSINox9%2Bkol2pj9srQmwviQY0bHTjP6PP9vfKdH%2F2ElI7X4hkPJ1uIRJpp0woe%2BGAAbIpLN9Tq5wnOYzJaW5pEeEu5ef2G823j6M%2BslGD9B6gX3WrYiV5ZNWxE%2BAg%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Our First Home Keyring Set Couple Gift New Home Housewarming Keychains</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 5.20</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: smart_living_uk (99.2% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/366782857840?_skw=first+home+keyring&amp;hash=item5565f64270%3Ag%3AFpAAAeSwbxZq6g7n&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK7A89JXis7hkN8JA51gu1ud6uERhRgjo2ENGPBmlATYejwcnBNQVgrLZ3lVVAjWtrS387eShCR7Cl1S5hHPaNmYPGmZcXbRTArdjCPz5fKzo5RTdNCM7VZKSJ%2BLMtBu1kiw3vrcgdsEOt9uzOK5rZetLA6cj1UbvXbaOrPkkqkuWEMctSINox9%2Bkol2pj9srQmwviQY0bHTjP6PP9vfKdH%2F2ElI7X4hkPJ1uIRJpp0woe%2BGAAbIpLN9Tq5wnOYzJaW5pEeEu5ef2G823j6M%2BslGD9B6gX3WrYiV5ZNWxE%2BAg%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="2" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:17:04Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/285744611454?_skw=first+home+keyring&amp;hash=item4287b4c07e%3Ag%3A4lAAAOSwQ45l5F40&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Personalised First Home Keyrings, New Home Keyrings, House Keyrings Set"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/f36f41565365fc90f49a.jpg' | relative_url }}" alt="Listing image for Personalised First Home Keyrings, New Home Keyrings, House Keyrings Set" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/285744611454?_skw=first+home+keyring&amp;hash=item4287b4c07e%3Ag%3A4lAAAOSwQ45l5F40&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Personalised First Home Keyrings, New Home Keyrings, House Keyrings Set</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 7.50</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: fromwillow (99.9% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/285744611454?_skw=first+home+keyring&amp;hash=item4287b4c07e%3Ag%3A4lAAAOSwQ45l5F40&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="3" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:17:04Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/265470599864?_skw=first+home+keyring&amp;hash=item3dcf47e2b8%3Ag%3AE7IAAeSwJdhqIzIU&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Personalised Keyring - House Home Office - First New Home - Any Name - Black"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/de7ac144e70ed401cd5b.jpg' | relative_url }}" alt="Listing image for Personalised Keyring - House Home Office - First New Home - Any Name - Black" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/265470599864?_skw=first+home+keyring&amp;hash=item3dcf47e2b8%3Ag%3AE7IAAeSwJdhqIzIU&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Personalised Keyring - House Home Office - First New Home - Any Name - Black</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 4.49</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: thegiftninja-wirral (99.8% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/265470599864?_skw=first+home+keyring&amp;hash=item3dcf47e2b8%3Ag%3AE7IAAeSwJdhqIzIU&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="4" data-offer-freshness="current" data-offer-observed-at="2026-12-24T20:17:04Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/296339577487?_skw=first+home+keyring&amp;hash=item44ff371a8f%3Ag%3AfPMAAOSwapBm5AGp&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Pair of Personalised Our First Home Keyrings with Giftbox | New Home Gift | Hous"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/1f249535f00f558a4cba.jpg' | relative_url }}" alt="Listing image for Pair of Personalised Our First Home Keyrings with Giftbox | New Home Gift | Hous" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/296339577487?_skw=first+home+keyring&amp;hash=item44ff371a8f%3Ag%3AfPMAAOSwapBm5AGp&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Pair of Personalised Our First Home Keyrings with Giftbox | New Home Gift | Hous</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 9.97</span><span class="fr-listing-shipping">Free shipping</span><span>Unspecified</span><span>Seller: etchandcut (99.4% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/296339577487?_skw=first+home+keyring&amp;hash=item44ff371a8f%3Ag%3AfPMAAOSwapBm5AGp&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="first home keyring" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-</div>
-
-<div class="fr-section-footer">
-<a class="fr-browse-more" href="https://www.ebay.co.uk/sch/i.html?_nkw=first+home+keyring&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="first home keyring" data-ebay-reference="stamp-duty-cliff-why-the-500-000-stamp-duty-cliff-hits-first-time-buyers-buying-versus-renting-a-first-home-keyring" target="_blank" rel="sponsored nofollow noopener noreferrer">
-          Browse more on<span data-ebay-domain-label>eBay.co.uk</span>
-</a>
-<p class="fr-disclosure">Example items shown for inspiration; availability and pricing can change. Buying vs Renting in the UK 2026 may earn a commission if you purchase through outbound eBay links.</p>
-</div>
-</div>
-</div>
-
-<script type="text/javascript">
-(function () {
-  if (window.PhoenixAffiliateLocation) return;
-  var localeMarketMap = {"de": "EBAY_DE", "de-at": "EBAY_AT", "de-ch": "EBAY_CH", "de-de": "EBAY_DE", "en": "EBAY_US", "en-au": "EBAY_AU", "en-ca": "EBAY_CA", "en-gb": "EBAY_GB", "en-ie": "EBAY_IE", "en-nz": "EBAY_AU", "en-uk": "EBAY_GB", "en-us": "EBAY_US", "es": "EBAY_ES", "es-es": "EBAY_ES", "fr": "EBAY_FR", "fr-be": "EBAY_BE", "fr-ca": "EBAY_CA", "fr-fr": "EBAY_FR", "it": "EBAY_IT", "it-it": "EBAY_IT", "nl": "EBAY_NL", "nl-be": "EBAY_BE", "nl-nl": "EBAY_NL"};
-  var timezoneRules = [{"market": "EBAY_IE", "pattern": "^Europe/Dublin$"}, {"market": "EBAY_GB", "pattern": "^Europe/(London|Belfast)$"}, {"market": "EBAY_CA", "pattern": "^America/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Saskatoon|Whitehorse|Dawson|Moncton|Glace_Bay|Goose_Bay|Iqaluit|Yellowknife|Inuvik|Rankin_Inlet|Resolute|Cambridge_Bay|Fort_Nelson|Creston|Dawson_Creek)$"}, {"market": "EBAY_US", "pattern": "^America/"}, {"market": "EBAY_DE", "pattern": "^Europe/Berlin$"}, {"market": "EBAY_FR", "pattern": "^Europe/Paris$"}, {"market": "EBAY_IT", "pattern": "^Europe/Rome$"}, {"market": "EBAY_ES", "pattern": "^Europe/Madrid$"}, {"market": "EBAY_AU", "pattern": "^Australia/"}, {"market": "EBAY_AU", "pattern": "^Pacific/(Auckland|Chatham)$"}];
-  function normalize(value) {
-    return String(value || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function localeMatches() {
-    var languages = [];
-    var exactMarket = '';
-    var languageMarket = '';
-    try {
-      if (navigator.languages && navigator.languages.length) languages = Array.prototype.slice.call(navigator.languages);
-      else if (navigator.language) languages = [navigator.language];
-    } catch (err) {}
-    for (var i = 0; i< languages.length; i += 1) {
-      var normalized = normalize(languages[i]);
-      if (!normalized) continue;
-      if (localeMarketMap[normalized]) {
-        exactMarket = localeMarketMap[normalized];
-        break;
-      }
-      var languageOnly = normalized.split('-')[0];
-      if (!languageMarket && localeMarketMap[languageOnly]) languageMarket = localeMarketMap[languageOnly];
-    }
-    return { exact: exactMarket, language: languageMarket };
-  }
-  function inferFromLocale() {
-    var matches = localeMatches();
-    return matches.exact || matches.language || '';
-  }
-  function inferFromTimezone() {
-    var tz = '';
-    try { tz = String(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch (err) {}
-    if (!tz) return '';
-    for (var i = 0; i< timezoneRules.length; i += 1) {
-      var rule = timezoneRules[i] || {};
-      try {
-        if (new RegExp(rule.pattern).test(tz)) return rule.market;
-      } catch (err) {}
-    }
-    return '';
-  }
-  function inferMarket(available, options) {
-    available = Array.isArray(available) ? available : [];
-    options = options || {};
-    var storageKey = options.storageKey || 'phoenix-affiliate-market';
-    try {
-      var saved = window.localStorage && localStorage.getItem(storageKey);
-      if (saved && available.indexOf(saved) >= 0) return saved;
-    } catch (err) {}
-    var timezoneMarket = inferFromTimezone();
-    if (timezoneMarket && available.indexOf(timezoneMarket) >= 0) return timezoneMarket;
-    var localeMarkets = localeMatches();
-    if (localeMarkets.exact && available.indexOf(localeMarkets.exact) >= 0) return localeMarkets.exact;
-    if (localeMarkets.language && available.indexOf(localeMarkets.language) >= 0) return localeMarkets.language;
-    if (options.defaultMarket && available.indexOf(options.defaultMarket) >= 0) return options.defaultMarket;
-    return available[0] || '';
-  }
-  window.PhoenixAffiliateLocation = {
-    normalize: normalize,
-    inferMarket: inferMarket,
-    inferFromLocale: inferFromLocale,
-    inferFromTimezone: inferFromTimezone
-  };
-})();
-</script>
-<script type="text/javascript">
-(function () {
-  var sections = document.querySelectorAll('[data-ebay-localized-links]');
-  if (!sections.length) return;
-  var markets = {"EBAY_AU": {"campaign_id": "5339151051", "domain_label": "eBay.com.au", "label": "Australia", "mkrid": "705-53470-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com.au/sch/i.html?_nkw={query}"}, "EBAY_CA": {"campaign_id": "5339151051", "domain_label": "eBay.ca", "label": "Canada", "mkrid": "706-53473-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ca/sch/i.html?_nkw={query}"}, "EBAY_GB": {"campaign_id": "5339151051", "domain_label": "eBay.co.uk", "label": "UK", "mkrid": "710-53481-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.co.uk/sch/i.html?_nkw={query}"}, "EBAY_IE": {"campaign_id": "5339151051", "domain_label": "eBay.ie", "label": "Ireland", "mkrid": "5282-53468-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ie/sch/i.html?_nkw={query}"}, "EBAY_US": {"campaign_id": "5339151051", "domain_label": "eBay.com", "label": "USA", "mkrid": "711-53200-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com/sch/i.html?_nkw={query}"}};
-  var defaultMarket = "EBAY_GB";
-  function encodeQuery(value) {
-    return encodeURIComponent(String(value || '').replace(/\s+/g, ' ').trim()).replace(/%20/g, '+');
-  }
-  function buildUrl(query, reference, marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket];
-    if (!cfg) return '#';
-    var template = String(cfg.url_template || 'https://www.ebay.com/sch/i.html?_nkw={query}');
-    var url = template.replace('{query}', encodeQuery(query || '')).replace('{query_plain}', String(query || ''));
-    var joiner = url.indexOf('?') >= 0 ? '&' : '?';
-    var params = [];
-    if (cfg.mkrid) params.push('mkrid=' + encodeURIComponent(cfg.mkrid));
-    if (cfg.campaign_id) params.push('campid=' + encodeURIComponent(cfg.campaign_id));
-    params.push('mkevt=1');
-    params.push('mkcid=1');
-    params.push('toolid=' + encodeURIComponent(cfg.tool_id || '10001'));
-    if (reference) params.push('customid=' + encodeURIComponent(reference).slice(0, 256));
-    return url + joiner + params.join('&');
-  }
-  function domainLabel(marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket] || {};
-    return cfg.domain_label || 'eBay';
-  }
-  function flagClass(marketId) {
-    return 'fr-ebay-market-flag fr-ebay-market-flag--' + String(marketId || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function closeMenu(section) {
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var picker = section.querySelector('.fr-ebay-market-picker');
-    if (menu) menu.hidden = true;
-    if (trigger) trigger.setAttribute('aria-expanded', 'false');
-    if (picker) picker.classList.remove('fr-ebay-market-picker--open');
-  }
-  function availableMarkets(section) {
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      return Array.prototype.slice.call(select.options)
-        .map(function (option) { return option.value; })
-        .filter(function (marketId) { return !!markets[marketId]; });
-    }
-    return Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]'))
-      .map(function (button) { return button.getAttribute('data-ebay-market-button'); })
-      .filter(function (marketId) { return !!markets[marketId]; });
-  }
-  function applyMarket(section, marketId, persist) {
-    var available = availableMarkets(section);
-    if (available.indexOf(marketId)< 0) marketId = available[0] || defaultMarket;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-localized-link]')).forEach(function (link) {
-      var query = link.getAttribute('data-ebay-query') || '';
-      var reference = link.getAttribute('data-ebay-reference') || '';
-      link.setAttribute('href', buildUrl(query, reference, marketId));
-    });
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select && available.indexOf(marketId) >= 0) select.value = marketId;
-    var selectedText = marketId;
-    if (select && select.selectedIndex >= 0) selectedText = select.options[select.selectedIndex].text;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-flag], [data-ebay-trigger-market-flag]')).forEach(function (flag) {
-      flag.className = flagClass(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-trigger-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-domain-label]')).forEach(function (label) {
-      label.textContent = domainLabel(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-      button.setAttribute('aria-selected', button.getAttribute('data-ebay-market-option') === marketId ? 'true' : 'false');
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      var active = button.getAttribute('data-ebay-market-button') === marketId;
-      button.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-    section.setAttribute('data-ebay-selected-market', marketId);
-    if (persist) {
-      try { if (window.localStorage) localStorage.setItem('phoenix-ebay-market', marketId); } catch (err) {}
-    }
-    closeMenu(section);
-  }
-  sections.forEach(function (section) {
-    if (section.getAttribute('data-ebay-localized-init') === '1') return;
-    section.setAttribute('data-ebay-localized-init', '1');
-    var available = availableMarkets(section);
-    var marketId = defaultMarket;
-    if (window.PhoenixAffiliateLocation && window.PhoenixAffiliateLocation.inferMarket) {
-      marketId = window.PhoenixAffiliateLocation.inferMarket(available, {
-        storageKey: 'phoenix-ebay-market',
-        defaultMarket: defaultMarket
-      });
-    } else if (available.indexOf(defaultMarket)< 0) {
-      marketId = available[0] || defaultMarket;
-    }
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      select.addEventListener('change', function () {
-        applyMarket(section, select.value, true);
-      });
-    }
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    if (trigger && menu) {
-      trigger.addEventListener('click', function (event) {
-        event.stopPropagation();
-        var expanded = trigger.getAttribute('aria-expanded') === 'true';
-        menu.hidden = expanded;
-        trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-        var picker = trigger.closest('.fr-ebay-market-picker');
-        if (picker) picker.classList.toggle('fr-ebay-market-picker--open', !expanded);
-      });
-      Array.prototype.slice.call(menu.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-        button.addEventListener('click', function (event) {
-          event.stopPropagation();
-          applyMarket(section, button.getAttribute('data-ebay-market-option'), true);
-        });
-      });
-      document.addEventListener('click', function () { closeMenu(section); });
-    }
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      button.addEventListener('click', function () {
-        applyMarket(section, button.getAttribute('data-ebay-market-button'), true);
-      });
-    });
-    applyMarket(section, marketId, false);
-  });
-})();
-</script>
-</section>
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Stamp Duty Land Tax: residential property rates — GOV.UK (2024).** [https://www.gov.uk/stamp-duty-land-tax/residential-property-rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Calculate Stamp Duty Land Tax — GOV.UK.** [https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/](https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **How have stamp duty changes impacted the property market? — Which? (2025).** [https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS](https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Stamp duty calculator — Which? (2026).** [https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H](https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **House price index — Zoopla (2026).** [https://www.zoopla.co.uk/discover/house-prices/house-price-index/](https://www.zoopla.co.uk/discover/house-prices/house-price-index/). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Annual stamp tax statistics 2025 to 2026: commentary — GOV.UK (2026).** [https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary](https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Stamp Duty Land Tax: residential property rates — GOV.UK (2024).** [https://www.gov.uk/stamp-duty-land-tax/residential-property-rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Calculate Stamp Duty Land Tax — GOV.UK.** [https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/](https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **How have stamp duty changes impacted the property market? — Which? (2025).** [https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS](https://www.which.co.uk/news/article/how-have-stamp-duty-changes-impacted-the-property-market-aD3Xc9F0aWIS). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Stamp duty calculator — Which? (2026).** [https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H](https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators/stamp-duty-calculator-aFm5J2G7QA5H). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **House price index — Zoopla (2026).** [https://www.zoopla.co.uk/discover/house-prices/house-price-index/](https://www.zoopla.co.uk/discover/house-prices/house-price-index/). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Annual stamp tax statistics 2025 to 2026: commentary — GOV.UK (2026).** [https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary](https://www.gov.uk/government/statistics/uk-stamp-tax-statistics/annual-stamp-tax-statistics-2025-to-2026-commentary). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.

@@ -490,8 +490,8 @@ prev_link:
   permalink: /renting-rights/
   short_title: Renting rights
   heading_title: How Secure Is Renting Across the UK in 2026?
-date: '2026-12-25 06:24:47'
-last_modified_at: '2026-12-25 06:24:47'
+date: '2026-12-25 12:42:09'
+last_modified_at: '2026-12-25 12:42:09'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-overview-social-0df49424c9.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-overview.webp
@@ -513,6 +513,7 @@ role_data:
   - The opportunity cost of the deposit. Money used for a deposit cannot stay in savings or investments.
   - The risk of forced sale. A buyer who has to sell during a downturn can turn a temporary price fall into a permanent loss.
   summary: The true cost of buying a home in 2026 is not the monthly mortgage repayment. It is the interest that disappears, plus maintenance, buildings insurance, service charges, purchase and sale costs, and the return the deposit could have earned elsewhere. Break-even is the number of years you must stay for the cumulative unrecoverable cost of owning — after crediting equity and any price growth — to fall below the cost…
+  intro: The true cost of buying a home in 2026 is not the monthly mortgage repayment. It is the interest that disappears, plus maintenance, buildings insurance, service charges, purchase and sale costs, and the return the deposit could have earned elsewhere. Break-even is the number of years you must stay for the cumulative unrecoverable cost of owning — after crediting equity and any price growth — to fall below the cost…
   heading: What Does Buying Really Cost Beyond the Mortgage?
 source_count: 10
 decision_summary:
@@ -527,7 +528,7 @@ decision_summary:
   - The deposit’s opportunity cost can move break-even by several years.
   - Credible calculators differ because they make different assumptions about growth, inflation and investment returns.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}).
 
@@ -560,11 +561,11 @@ The ownership costs to add are:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
-<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
-<li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
 <li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
 <li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
+<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
+<li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
+<li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
 </ul>
 </section>
 </div>
@@ -748,13 +749,13 @@ This article is general information, not regulated financial advice. For a perso
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Is it cheaper to rent or buy? — MoneyHelper.** [https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy](https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Buying a home — MoneyHelper.** [https://www.moneyhelper.org.uk/en/homes/buying-a-home](https://www.moneyhelper.org.uk/en/homes/buying-a-home). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Stamp Duty Land Tax: residential property rates — GOV.UK (2024).** [https://www.gov.uk/stamp-duty-land-tax/residential-property-rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Land and Buildings Transaction Tax: residential property — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property](https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Land Transaction Tax rates and bands — GOV.WALES.** [https://www.gov.wales/land-transaction-tax-rates-and-bands](https://www.gov.wales/land-transaction-tax-rates-and-bands). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Mortgage types explained: fixed, variable or tracker — MoneySavingExpert.** [https://www.moneysavingexpert.com/mortgages/types-of-mortgage/](https://www.moneysavingexpert.com/mortgages/types-of-mortgage/). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Opening the door to mortgages: rules focused on better outcomes for people — Financial Conduct Authority (2026).** [https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people](https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Is it cheaper to rent or buy? — MoneyHelper.** [https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy](https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Buying a home — MoneyHelper.** [https://www.moneyhelper.org.uk/en/homes/buying-a-home](https://www.moneyhelper.org.uk/en/homes/buying-a-home). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Stamp Duty Land Tax: residential property rates — GOV.UK (2024).** [https://www.gov.uk/stamp-duty-land-tax/residential-property-rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Land and Buildings Transaction Tax: residential property — Revenue Scotland.** [https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property](https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Land Transaction Tax rates and bands — GOV.WALES.** [https://www.gov.wales/land-transaction-tax-rates-and-bands](https://www.gov.wales/land-transaction-tax-rates-and-bands). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Mortgage types explained: fixed, variable or tracker — MoneySavingExpert.** [https://www.moneysavingexpert.com/mortgages/types-of-mortgage/](https://www.moneysavingexpert.com/mortgages/types-of-mortgage/). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Opening the door to mortgages: rules focused on better outcomes for people — Financial Conduct Authority (2026).** [https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people](https://www.fca.org.uk/news/blogs/opening-door-mortgages-rules-focused-better-outcomes-people). Accessed 24 December 2026.

@@ -64,7 +64,7 @@
    "url": "/deposits-and-taxes/",
    "title": "Can First Time Buyers Still Afford the Deposit in 2026?",
    "description": "The cash needed at completion can matter more than the monthly mortgage payment, especially for first-time buyers.",
-   "word_count": 1583,
+   "word_count": 1569,
    "section_count": 9,
    "sections": [
     {
@@ -114,8 +114,8 @@
   },
   {
    "url": "/stamp-duty-cliff/",
-   "title": "Why the £500,000 stamp duty cliff hits first time buyers",
-   "description": "Crossing £500,000 removes first-time buyer stamp duty relief entirely, adding thousands to the cash needed on completion.",
+   "title": "Why the \u00a3500,000 stamp duty cliff hits first time buyers",
+   "description": "Crossing \u00a3500,000 removes first-time buyer stamp duty relief entirely, adding thousands to the cash needed on completion.",
    "word_count": 795,
    "section_count": 7,
    "sections": [
@@ -125,7 +125,7 @@
     },
     {
      "level": 2,
-     "text": "The bill jumps by about £5,000 at £500,001"
+     "text": "The bill jumps by about \u00a35,000 at \u00a3500,001"
     },
     {
      "level": 2,
@@ -137,7 +137,7 @@
     },
     {
      "level": 2,
-     "text": "Treat £500,000 as a negotiation boundary"
+     "text": "Treat \u00a3500,000 as a negotiation boundary"
     },
     {
      "level": 2,
@@ -170,7 +170,7 @@
     },
     {
      "level": 2,
-     "text": "A two-point shock is about £300 a month on a typical loan"
+     "text": "A two-point shock is about \u00a3300 a month on a typical loan"
     },
     {
      "level": 2,
@@ -255,7 +255,7 @@
    "url": "/regional-gaps/",
    "title": "Where Does Buying Still Beat Renting in 2026?",
    "description": "The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland.",
-   "word_count": 1298,
+   "word_count": 1277,
    "section_count": 7,
    "sections": [
     {
@@ -307,7 +307,7 @@
     },
     {
      "level": 2,
-     "text": "How Scotland’s rent-increase rules work in 2026"
+     "text": "How Scotland\u2019s rent-increase rules work in 2026"
     },
     {
      "level": 2,
@@ -346,7 +346,7 @@
     },
     {
      "level": 2,
-     "text": "England’s no-fault eviction ban changed the default"
+     "text": "England\u2019s no-fault eviction ban changed the default"
     },
     {
      "level": 2,
@@ -485,7 +485,7 @@
     },
     {
      "level": 2,
-     "text": "What £30,000 becomes over ten years"
+     "text": "What \u00a330,000 becomes over ten years"
     },
     {
      "level": 2,
@@ -501,7 +501,7 @@
     },
     {
      "level": 2,
-     "text": "When buying still wins — and when renting wins"
+     "text": "When buying still wins \u2014 and when renting wins"
     },
     {
      "level": 2,
@@ -744,7 +744,7 @@
  "claims": [
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "The latest official snapshot shows the UK average private rent at £1,415 a month, up 3.6% over the 12 months to November 2026, while the average UK house price was £273,000, up 1.1% over the 12 months to October 2026 .",
+   "text": "The latest official snapshot shows the UK average private rent at \u00a31,415 a month, up 3.6% over the 12 months to November 2026, while the average UK house price was \u00a3273,000, up 1.1% over the 12 months to October 2026 .",
    "modality": "statement",
    "markers": [
     1
@@ -815,7 +815,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Average rent was £1,476 in England (+3.8%), £849 in Wales (+3.6%), £1,017 in Scotland (+0.5%) and £874 in Northern Ireland (+0.4%) .",
+   "text": "Average rent was \u00a31,476 in England (+3.8%), \u00a3849 in Wales (+3.6%), \u00a31,017 in Scotland (+0.5%) and \u00a3874 in Northern Ireland (+0.4%) .",
    "modality": "statement",
    "markers": [
     1
@@ -847,7 +847,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Average prices were £292,000 in England (+0.6%), £217,000 in Wales (+3.0%), £199,000 in Scotland (+3.1%) and £207,000 in Northern Ireland (+7.4%) .",
+   "text": "Average prices were \u00a3292,000 in England (+0.6%), \u00a3217,000 in Wales (+3.0%), \u00a3199,000 in Scotland (+3.1%) and \u00a3207,000 in Northern Ireland (+7.4%) .",
    "modality": "statement",
    "markers": [
     1
@@ -895,7 +895,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Zoopla’s house price index put the average UK house price at £273,000 in November 2026, up 0.7% over the year, with Northern Ireland up 5.0% and London down 1.1% .",
+   "text": "Zoopla\u2019s house price index put the average UK house price at \u00a3273,000 in November 2026, up 0.7% over the year, with Northern Ireland up 5.0% and London down 1.1% .",
    "modality": "statement",
    "markers": [
     4
@@ -911,7 +911,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Zoopla’s rental market report put the average rent for a new let at £1,354 a month in December 2026, up 3.0% over the year, or £39 a month and £468 a year more .",
+   "text": "Zoopla\u2019s rental market report put the average rent for a new let at \u00a31,354 a month in December 2026, up 3.0% over the year, or \u00a339 a month and \u00a3468 a year more .",
    "modality": "statement",
    "markers": [
     5
@@ -927,7 +927,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Rightmove’s rental price tracker put average advertised rents at £1,418 outside London and £2,825 in London, up 3.2% .",
+   "text": "Rightmove\u2019s rental price tracker put average advertised rents at \u00a31,418 outside London and \u00a32,825 in London, up 3.2% .",
    "modality": "statement",
    "markers": [
     6
@@ -943,7 +943,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "These measures cover different populations — new lets versus all rented homes, asking rents versus achieved rents — so they should not be treated as interchangeable .",
+   "text": "These measures cover different populations \u2014 new lets versus all rented homes, asking rents versus achieved rents \u2014 so they should not be treated as interchangeable .",
    "modality": "statement",
    "markers": [
     1,
@@ -982,7 +982,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Zoopla’s regional index shows Northern Ireland up 5.0% and the North West up 3.0%, against falls in the South West (-0.3%), the East of England (-0.5%), the South East (-0.7%) and London (-1.1%) .",
+   "text": "Zoopla\u2019s regional index shows Northern Ireland up 5.0% and the North West up 3.0%, against falls in the South West (-0.3%), the East of England (-0.5%), the South East (-0.7%) and London (-1.1%) .",
    "modality": "statement",
    "markers": [
     4
@@ -1030,7 +1030,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "The mean private rent was £269 a week, ranging from £439 in London to £219 outside London .",
+   "text": "The mean private rent was \u00a3269 a week, ranging from \u00a3439 in London to \u00a3219 outside London .",
    "modality": "statement",
    "markers": [
     8
@@ -1078,7 +1078,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Take the average UK home at £273,000 with a 10% deposit of £27,300, leaving a mortgage of £245,700 .",
+   "text": "Take the average UK home at \u00a3273,000 with a 10% deposit of \u00a327,300, leaving a mortgage of \u00a3245,700 .",
    "modality": "statement",
    "markers": [
     1
@@ -1094,7 +1094,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "A common planning assumption is to budget 1–2% of property value a year for maintenance, which on a £273,000 home would be £2,730 to £5,460 .",
+   "text": "A common planning assumption is to budget 1\u20132% of property value a year for maintenance, which on a \u00a3273,000 home would be \u00a32,730 to \u00a35,460 .",
    "modality": "statement",
    "markers": [
     9
@@ -1110,7 +1110,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "The 1–2% rule is a blunt planning assumption, not a prediction, but it is a useful reminder that boilers, roofs and decoration do not wait for a convenient year .",
+   "text": "The 1\u20132% rule is a blunt planning assumption, not a prediction, but it is a useful reminder that boilers, roofs and decoration do not wait for a convenient year .",
    "modality": "statement",
    "markers": [
     9
@@ -1204,7 +1204,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "The OBR’s October 2026 Economic and Fiscal Outlook expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031, and mortgage payments as a share of disposable income to reach 4¼% by 2031, the highest since 2009 .",
+   "text": "The OBR\u2019s October 2026 Economic and Fiscal Outlook expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031, and mortgage payments as a share of disposable income to reach 4\u00bc% by 2031, the highest since 2009 .",
    "modality": "statement",
    "markers": [
     3
@@ -1220,7 +1220,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "On a £245,700 loan over 25 years, a half-percentage-point rise adds roughly £70 a month; a full point adds about £140; a two-point rise adds close to £290 .",
+   "text": "On a \u00a3245,700 loan over 25 years, a half-percentage-point rise adds roughly \u00a370 a month; a full point adds about \u00a3140; a two-point rise adds close to \u00a3290 .",
    "modality": "inference",
    "markers": [
     2
@@ -1236,7 +1236,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "The risk comes at the end of the fix, when you remortgage or move to a lender’s standard variable rate .",
+   "text": "The risk comes at the end of the fix, when you remortgage or move to a lender\u2019s standard variable rate .",
    "modality": "statement",
    "markers": [
     13
@@ -1300,7 +1300,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "In England, the Renters’ Rights Act 2025 abolished section 21 “no-fault” evictions and converted assured shorthold tenancies into periodic tenancies, with implementation from 1 May 2026 .",
+   "text": "In England, the Renters\u2019 Rights Act 2025 abolished section 21 \u201cno-fault\u201d evictions and converted assured shorthold tenancies into periodic tenancies, with implementation from 1 May 2026 .",
    "modality": "statement",
    "markers": [
     15,
@@ -1369,7 +1369,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Zoopla’s December 2026 report put new-let rent growth at 3.0% over the year, with average new-let rents at £1,354 a month .",
+   "text": "Zoopla\u2019s December 2026 report put new-let rent growth at 3.0% over the year, with average new-let rents at \u00a31,354 a month .",
    "modality": "statement",
    "markers": [
     5
@@ -1385,7 +1385,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Rightmove reported average advertised rents of £1,418 outside London and £2,825 in London, up 3.2% .",
+   "text": "Rightmove reported average advertised rents of \u00a31,418 outside London and \u00a32,825 in London, up 3.2% .",
    "modality": "reported_fact",
    "markers": [
     6
@@ -1502,7 +1502,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Renting is not “throwing money away” if it preserves the option to move and keeps your savings liquid .",
+   "text": "Renting is not \u201cthrowing money away\u201d if it preserves the option to move and keeps your savings liquid .",
    "modality": "statement",
    "markers": [
     9
@@ -1518,7 +1518,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Average London rent was £2,825 a month in Rightmove’s advertised-rent data, and London house prices fell 3.8% in the year to October 2026 .",
+   "text": "Average London rent was \u00a32,825 a month in Rightmove\u2019s advertised-rent data, and London house prices fell 3.8% in the year to October 2026 .",
    "modality": "statement",
    "markers": [
     1,
@@ -1557,7 +1557,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "On the latest figures, the buyer pays about £1,366 a month against £1,415 rent, but the first-year interest is about £11,000 and maintenance could add £2,730–£5,460 .",
+   "text": "On the latest figures, the buyer pays about \u00a31,366 a month against \u00a31,415 rent, but the first-year interest is about \u00a311,000 and maintenance could add \u00a32,730\u2013\u00a35,460 .",
    "modality": "inference",
    "markers": [
     1,
@@ -1580,7 +1580,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "The buyer’s case rests on staying long enough for principal repayment and any price growth to outweigh those costs, and on being able to resist a forced sale .",
+   "text": "The buyer\u2019s case rests on staying long enough for principal repayment and any price growth to outweigh those costs, and on being able to resist a forced sale .",
    "modality": "statement",
    "markers": [
     9
@@ -1628,7 +1628,7 @@
   },
   {
    "page": "/buying-versus-renting-a-home-in-the-uk/",
-   "text": "Treating the Renters’ Rights Act or Scottish rent rules as if the same rules apply across the UK .",
+   "text": "Treating the Renters\u2019 Rights Act or Scottish rent rules as if the same rules apply across the UK .",
    "modality": "statement",
    "markers": [
     15,
@@ -1690,7 +1690,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "In England and Northern Ireland, first-time buyer relief means no Stamp Duty Land Tax (SDLT) on the first £300,000 of a home, 5% on the portion from £300,000 to £500,000, and no relief above £500,000 .",
+   "text": "In England and Northern Ireland, first-time buyer relief means no Stamp Duty Land Tax (SDLT) on the first \u00a3300,000 of a home, 5% on the portion from \u00a3300,000 to \u00a3500,000, and no relief above \u00a3500,000 .",
    "modality": "statement",
    "markers": [
     1,
@@ -1713,7 +1713,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "Scotland’s first-time buyer relief raises the nil band to £175,000, worth up to £600, while Wales has no first-time buyer relief .",
+   "text": "Scotland\u2019s first-time buyer relief raises the nil band to \u00a3175,000, worth up to \u00a3600, while Wales has no first-time buyer relief .",
    "modality": "statement",
    "markers": [
     3,
@@ -1736,7 +1736,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "A 5% deposit may secure a mortgage, but 10–20% can widen lender choice and lower rates .",
+   "text": "A 5% deposit may secure a mortgage, but 10\u201320% can widen lender choice and lower rates .",
    "modality": "statement",
    "markers": [
     5
@@ -1782,7 +1782,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "MoneyHelper’s guidance on buying a home sets out the range of costs beyond the deposit, including conveyancing, searches, surveys, mortgage fees, removals and insurance .",
+   "text": "MoneyHelper\u2019s guidance on buying a home sets out the range of costs beyond the deposit, including conveyancing, searches, surveys, mortgage fees, removals and insurance .",
    "modality": "statement",
    "markers": [
     6
@@ -1814,7 +1814,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "Conveyancing, searches, a survey, a mortgage product fee, removals, insurance and Land Registry costs all belong in the cash plan, not in a separate “later” budget .",
+   "text": "Conveyancing, searches, a survey, a mortgage product fee, removals, insurance and Land Registry costs all belong in the cash plan, not in a separate \u201clater\u201d budget .",
    "modality": "statement",
    "markers": [
     6,
@@ -1940,7 +1940,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "In England and Northern Ireland, first-time buyers pay no SDLT up to £300,000 and 5% on the portion from £300,000 to £500,000 .",
+   "text": "In England and Northern Ireland, first-time buyers pay no SDLT up to \u00a3300,000 and 5% on the portion from \u00a3300,000 to \u00a3500,000 .",
    "modality": "statement",
    "markers": [
     1,
@@ -1963,7 +1963,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "Those standard bands are 0% up to £125,000, 2% from £125,001 to £250,000, 5% from £250,001 to £925,000, 10% from £925,001 to £1.5 million, and 12% above that .",
+   "text": "Those standard bands are 0% up to \u00a3125,000, 2% from \u00a3125,001 to \u00a3250,000, 5% from \u00a3250,001 to \u00a3925,000, 10% from \u00a3925,001 to \u00a31.5 million, and 12% above that .",
    "modality": "statement",
    "markers": [
     1
@@ -2011,7 +2011,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "Just above £500,000, the relief disappears and standard rates apply, producing a bill of £15,000.05 at £500,001 — about £5,000 more for £1 of extra price .",
+   "text": "Just above \u00a3500,000, the relief disappears and standard rates apply, producing a bill of \u00a315,000.05 at \u00a3500,001 \u2014 about \u00a35,000 more for \u00a31 of extra price .",
    "modality": "inference",
    "markers": [
     1,
@@ -2034,7 +2034,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "HMRC’s annual stamp tax statistics for 2025-26 show 277,600 first-time buyer transactions benefited from first-time buyers’ relief, with £804 million relieved .",
+   "text": "HMRC\u2019s annual stamp tax statistics for 2025-26 show 277,600 first-time buyer transactions benefited from first-time buyers\u2019 relief, with \u00a3804 million relieved .",
    "modality": "statement",
    "markers": [
     8
@@ -2050,7 +2050,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "Total SDLT receipts were £15,160 million, up 9%, and residential SDLT receipts were £11,585 million, up 12% .",
+   "text": "Total SDLT receipts were \u00a315,160 million, up 9%, and residential SDLT receipts were \u00a311,585 million, up 12% .",
    "modality": "statement",
    "markers": [
     8
@@ -2066,7 +2066,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "| Nation | Purchase tax | First-time buyer position in 2026 | |---|---|---| | England | SDLT | No SDLT up to £300,000; 5% from £300,000 to £500,000; no relief above £500,000 | | --- | --- | --- | | Northern Ireland | SDLT | Same first-time buyer relief as England | | --- | --- | --- | | Scotland | LBTT | First-time buyer relief raises the nil band to £175,000, worth up to £600 | | Wales | LTT | No first-time buyer relief; standard residential bands apply |",
+   "text": "| Nation | Purchase tax | First-time buyer position in 2026 | |---|---|---| | England | SDLT | No SDLT up to \u00a3300,000; 5% from \u00a3300,000 to \u00a3500,000; no relief above \u00a3500,000 | | Northern Ireland | SDLT | Same first-time buyer relief as England | | Scotland | LBTT | First-time buyer relief raises the nil band to \u00a3175,000, worth up to \u00a3600 | | Wales | LTT | No first-time buyer relief; standard residential bands apply |",
    "modality": "statement",
    "markers": [
     1,
@@ -2096,7 +2096,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "For Scotland, LBTT bands are 0% up to £145,000, 2% from £145,001 to £250,000, 5% from £250,001 to £325,000, 10% from £325,001 to £750,000 and 12% above £750,000 .",
+   "text": "For Scotland, LBTT bands are 0% up to \u00a3145,000, 2% from \u00a3145,001 to \u00a3250,000, 5% from \u00a3250,001 to \u00a3325,000, 10% from \u00a3325,001 to \u00a3750,000 and 12% above \u00a3750,000 .",
    "modality": "statement",
    "markers": [
     3
@@ -2112,7 +2112,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "First-time buyer relief raises the nil band to £175,000, saving up to £600 .",
+   "text": "First-time buyer relief raises the nil band to \u00a3175,000, saving up to \u00a3600 .",
    "modality": "statement",
    "markers": [
     3
@@ -2144,7 +2144,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "For Wales, LTT bands are 0% up to £225,000, 6% from £225,001 to £400,000, 7.5% from £400,001 to £750,000, 10% from £750,001 to £1.5 million and 12% above £1.5 million, with higher rates for additional dwellings .",
+   "text": "For Wales, LTT bands are 0% up to \u00a3225,000, 6% from \u00a3225,001 to \u00a3400,000, 7.5% from \u00a3400,001 to \u00a3750,000, 10% from \u00a3750,001 to \u00a31.5 million and 12% above \u00a31.5 million, with higher rates for additional dwellings .",
    "modality": "statement",
    "markers": [
     4
@@ -2229,7 +2229,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "The Resolution Foundation says that on paper it would halve the deposit needed and cut lenders’ income requirements by 18% .",
+   "text": "The Resolution Foundation says that on paper it would halve the deposit needed and cut lenders\u2019 income requirements by 18% .",
    "modality": "reported_fact",
    "markers": [
     9
@@ -2300,7 +2300,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "Take the UK average house price of £273,000 from the ONS .",
+   "text": "Take the UK average house price of \u00a3273,000 from the ONS .",
    "modality": "statement",
    "markers": [
     10
@@ -2316,7 +2316,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "In England or Northern Ireland, a £273,000 first-time purchase would pay no SDLT under the £300,000 threshold .",
+   "text": "In England or Northern Ireland, a \u00a3273,000 first-time purchase would pay no SDLT under the \u00a3300,000 threshold .",
    "modality": "statement",
    "markers": [
     1
@@ -2332,7 +2332,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "A mover buying the same home would pay £3,650: 2% on the £125,000 between £125,001 and £250,000 (£2,500), plus 5% on the £23,000 between £250,001 and £273,000 (£1,150) .",
+   "text": "A mover buying the same home would pay \u00a33,650: 2% on the \u00a3125,000 between \u00a3125,001 and \u00a3250,000 (\u00a32,500), plus 5% on the \u00a323,000 between \u00a3250,001 and \u00a3273,000 (\u00a31,150) .",
    "modality": "statement",
    "markers": [
     1
@@ -2348,7 +2348,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "In Scotland, a first-time buyer at £273,000 would pay £2,650 in LBTT after relief, against £3,250 without relief .",
+   "text": "In Scotland, a first-time buyer at \u00a3273,000 would pay \u00a32,650 in LBTT after relief, against \u00a33,250 without relief .",
    "modality": "statement",
    "markers": [
     3
@@ -2364,7 +2364,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "In Wales, a buyer at £273,000 would pay £2,880 in LTT, with no first-time buyer relief .",
+   "text": "In Wales, a buyer at \u00a3273,000 would pay \u00a32,880 in LTT, with no first-time buyer relief .",
    "modality": "statement",
    "markers": [
     4
@@ -2435,7 +2435,7 @@
   },
   {
    "page": "/deposits-and-taxes/",
-   "text": "The Resolution Foundation’s housing outlook examines how demand-side support interacts with supply constraints .",
+   "text": "The Resolution Foundation\u2019s housing outlook examines how demand-side support interacts with supply constraints .",
    "modality": "reported_fact",
    "markers": [
     9
@@ -2481,7 +2481,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "At £500,000 a qualifying first-time buyer pays £10,000 in Stamp Duty Land Tax (SDLT); at £500,001, first-time buyer relief is withdrawn completely and the bill rises to £15,000.05 .",
+   "text": "At \u00a3500,000 a qualifying first-time buyer pays \u00a310,000 in Stamp Duty Land Tax (SDLT); at \u00a3500,001, first-time buyer relief is withdrawn completely and the bill rises to \u00a315,000.05 .",
    "modality": "statement",
    "markers": [
     1,
@@ -2543,7 +2543,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "In England and Northern Ireland, first-time buyers pay no SDLT up to £300,000 and 5% on the portion from £300,000 to £500,000 .",
+   "text": "In England and Northern Ireland, first-time buyers pay no SDLT up to \u00a3300,000 and 5% on the portion from \u00a3300,000 to \u00a3500,000 .",
    "modality": "statement",
    "markers": [
     1,
@@ -2566,7 +2566,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "Above £500,000, first-time buyer relief is not available at all, and the standard SDLT bands apply to the whole purchase: 0% up to £125,000, 2% from £125,001 to £250,000, 5% from £250,001 to £925,000, 10% from £925,001 to £1.5 million, and 12% above that .",
+   "text": "Above \u00a3500,000, first-time buyer relief is not available at all, and the standard SDLT bands apply to the whole purchase: 0% up to \u00a3125,000, 2% from \u00a3125,001 to \u00a3250,000, 5% from \u00a3250,001 to \u00a3925,000, 10% from \u00a3925,001 to \u00a31.5 million, and 12% above that .",
    "modality": "statement",
    "markers": [
     1
@@ -2582,7 +2582,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "At £500,000, a first-time buyer pays 5% of the £200,000 above £300,000, which is £10,000 .",
+   "text": "At \u00a3500,000, a first-time buyer pays 5% of the \u00a3200,000 above \u00a3300,000, which is \u00a310,000 .",
    "modality": "statement",
    "markers": [
     1
@@ -2598,7 +2598,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "At £500,001, relief is withdrawn and standard rates apply: 2% on £125,000 (£2,500) plus 5% on £250,001 (£12,500.05), giving £15,000.05 .",
+   "text": "At \u00a3500,001, relief is withdrawn and standard rates apply: 2% on \u00a3125,000 (\u00a32,500) plus 5% on \u00a3250,001 (\u00a312,500.05), giving \u00a315,000.05 .",
    "modality": "statement",
    "markers": [
     1,
@@ -2621,7 +2621,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "A buyer who negotiates £1,000 off a £501,000 purchase saves £5,000 in tax, which is why the threshold is a genuine negotiation boundary rather than a round number .",
+   "text": "A buyer who negotiates \u00a31,000 off a \u00a3501,000 purchase saves \u00a35,000 in tax, which is why the threshold is a genuine negotiation boundary rather than a round number .",
    "modality": "statement",
    "markers": [
     1,
@@ -2660,7 +2660,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "Zoopla’s index put London prices down 1.1% over the year to November 2026 .",
+   "text": "Zoopla\u2019s index put London prices down 1.1% over the year to November 2026 .",
    "modality": "statement",
    "markers": [
     6
@@ -2676,7 +2676,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "Even with those falls, London and the South East have the largest concentration of homes near and above £500,000, so the threshold affects more buyers there than in lower-price regions .",
+   "text": "Even with those falls, London and the South East have the largest concentration of homes near and above \u00a3500,000, so the threshold affects more buyers there than in lower-price regions .",
    "modality": "statement",
    "markers": [
     5,
@@ -2699,7 +2699,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "A buyer who stretches to £505,000 and then sees local prices fall 3% may find themselves with a loan close to the value of the home, while also having paid the higher tax bill .",
+   "text": "A buyer who stretches to \u00a3505,000 and then sees local prices fall 3% may find themselves with a loan close to the value of the home, while also having paid the higher tax bill .",
    "modality": "statement",
    "markers": [
     5
@@ -2738,7 +2738,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "HMRC’s annual stamp tax statistics for 2025-26 show 277,600 first-time buyer transactions benefited from first-time buyers’ relief, with £804 million relieved .",
+   "text": "HMRC\u2019s annual stamp tax statistics for 2025-26 show 277,600 first-time buyer transactions benefited from first-time buyers\u2019 relief, with \u00a3804 million relieved .",
    "modality": "statement",
    "markers": [
     7
@@ -2754,7 +2754,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "Consumer and estate-agency analyses suggest that a significant share of first-time buyers in London and the South East buy above £300,000 and that the £500,000 threshold shapes behaviour .",
+   "text": "Consumer and estate-agency analyses suggest that a significant share of first-time buyers in London and the South East buy above \u00a3300,000 and that the \u00a3500,000 threshold shapes behaviour .",
    "modality": "statement",
    "markers": [
     3,
@@ -2800,7 +2800,7 @@
   },
   {
    "page": "/stamp-duty-cliff/",
-   "text": "A £1,000 reduction from £501,000 to £500,000 saves about £5,000 in tax, which is worth more than many other concessions a seller might offer .",
+   "text": "A \u00a31,000 reduction from \u00a3501,000 to \u00a3500,000 saves about \u00a35,000 in tax, which is worth more than many other concessions a seller might offer .",
    "modality": "inference",
    "markers": [
     1,
@@ -2906,7 +2906,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "On a £245,700 repayment mortgage over 25 years — the loan on the UK average £273,000 home with a 10% deposit — a move from 4.5% to 6.5% lifts the monthly payment from roughly £1,366 to £1,659, about £293 more before insurance, maintenance or council tax .",
+   "text": "On a \u00a3245,700 repayment mortgage over 25 years \u2014 the loan on the UK average \u00a3273,000 home with a 10% deposit \u2014 a move from 4.5% to 6.5% lifts the monthly payment from roughly \u00a31,366 to \u00a31,659, about \u00a3293 more before insurance, maintenance or council tax .",
    "modality": "inference",
    "markers": [
     1
@@ -2938,7 +2938,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "The Office for Budget Responsibility expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031, and mortgage payments as a share of disposable income to reach 4¼% by 2031, the highest since 2009 .",
+   "text": "The Office for Budget Responsibility expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031, and mortgage payments as a share of disposable income to reach 4\u00bc% by 2031, the highest since 2009 .",
    "modality": "statement",
    "markers": [
     3
@@ -2954,7 +2954,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "At 5.5% the payment is about £1,509, at 6.5% about £1,659, and at 7.5% about £1,816 .",
+   "text": "At 5.5% the payment is about \u00a31,509, at 6.5% about \u00a31,659, and at 7.5% about \u00a31,816 .",
    "modality": "inference",
    "markers": [
     1
@@ -2970,7 +2970,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "Each percentage point adds roughly £140–£150 a month on this loan size; two points add about £293 .",
+   "text": "Each percentage point adds roughly \u00a3140\u2013\u00a3150 a month on this loan size; two points add about \u00a3293 .",
    "modality": "inference",
    "markers": [
     1
@@ -2986,7 +2986,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "The OBR’s October 2026 forecast expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031 as fixed deals expire and borrowers remortgage at higher rates .",
+   "text": "The OBR\u2019s October 2026 forecast expects the effective mortgage rate on the outstanding stock of loans to rise from around 4% in 2026 towards 5% by 2031 as fixed deals expire and borrowers remortgage at higher rates .",
    "modality": "statement",
    "markers": [
     3
@@ -3002,7 +3002,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "Mortgage payments as a share of disposable income are expected to reach 4¼% by 2031, the highest since 2009 .",
+   "text": "Mortgage payments as a share of disposable income are expected to reach 4\u00bc% by 2031, the highest since 2009 .",
    "modality": "statement",
    "markers": [
     3
@@ -3073,7 +3073,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "The risk comes at the end of the fix, when you remortgage or move to a lender’s standard variable rate .",
+   "text": "The risk comes at the end of the fix, when you remortgage or move to a lender\u2019s standard variable rate .",
    "modality": "statement",
    "markers": [
     5
@@ -3176,7 +3176,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "Third, test the remortgage date: what rate would you need to pay if you remortgaged at the OBR’s expected effective rate of around 5% ?",
+   "text": "Third, test the remortgage date: what rate would you need to pay if you remortgaged at the OBR\u2019s expected effective rate of around 5% ?",
    "modality": "statement",
    "markers": [
     3
@@ -3192,7 +3192,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "The Resolution Foundation’s housing outlook examines how mortgage costs and housing costs interact for different households .",
+   "text": "The Resolution Foundation\u2019s housing outlook examines how mortgage costs and housing costs interact for different households .",
    "modality": "reported_fact",
    "markers": [
     6
@@ -3240,7 +3240,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "Zoopla’s index put London prices down 1.1% over the year to November 2026 .",
+   "text": "Zoopla\u2019s index put London prices down 1.1% over the year to November 2026 .",
    "modality": "statement",
    "markers": [
     9
@@ -3288,7 +3288,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "MoneyHelper’s guidance on buying a home recommends budgeting for costs beyond the deposit and keeping an emergency fund .",
+   "text": "MoneyHelper\u2019s guidance on buying a home recommends budgeting for costs beyond the deposit and keeping an emergency fund .",
    "modality": "statement",
    "markers": [
     10
@@ -3368,7 +3368,7 @@
   },
   {
    "page": "/mortgage-risk/",
-   "text": "The OBR’s expected effective rate of around 5% by 2031 is a projection, not a promise .",
+   "text": "The OBR\u2019s expected effective rate of around 5% by 2031 is a projection, not a promise .",
    "modality": "statement",
    "markers": [
     3
@@ -3512,7 +3512,7 @@
   },
   {
    "page": "/can-your-payment-survive-the-2026/",
-   "text": "The OBR’s forecast is about the stock of mortgages, not a single cohort .",
+   "text": "The OBR\u2019s forecast is about the stock of mortgages, not a single cohort .",
    "modality": "inference",
    "markers": [
     1
@@ -3528,7 +3528,7 @@
   },
   {
    "page": "/can-your-payment-survive-the-2026/",
-   "text": "The OBR expects the effective rate on the outstanding stock to rise from around 4% in 2026 towards 5% by 2031, and mortgage payments as a share of disposable income to reach 4¼% by 2031, the highest since 2009 .",
+   "text": "The OBR expects the effective rate on the outstanding stock to rise from around 4% in 2026 towards 5% by 2031, and mortgage payments as a share of disposable income to reach 4\u00bc% by 2031, the highest since 2009 .",
    "modality": "statement",
    "markers": [
     1
@@ -3567,7 +3567,7 @@
   },
   {
    "page": "/can-your-payment-survive-the-2026/",
-   "text": "On a £245,700 loan over 25 years, a two-point rise adds about £293 a month .",
+   "text": "On a \u00a3245,700 loan over 25 years, a two-point rise adds about \u00a3293 a month .",
    "modality": "inference",
    "markers": [
     4
@@ -3654,7 +3654,7 @@
   },
   {
    "page": "/can-your-payment-survive-the-2026/",
-   "text": "Third, test the remortgage date: what rate would you need to pay if you remortgaged at the OBR’s expected effective rate of around 5% ?",
+   "text": "Third, test the remortgage date: what rate would you need to pay if you remortgaged at the OBR\u2019s expected effective rate of around 5% ?",
    "modality": "statement",
    "markers": [
     1
@@ -3670,7 +3670,7 @@
   },
   {
    "page": "/can-your-payment-survive-the-2026/",
-   "text": "The Resolution Foundation’s housing outlook examines how mortgage costs and housing costs interact for different households .",
+   "text": "The Resolution Foundation\u2019s housing outlook examines how mortgage costs and housing costs interact for different households .",
    "modality": "reported_fact",
    "markers": [
     6
@@ -3718,7 +3718,7 @@
   },
   {
    "page": "/can-your-payment-survive-the-2026/",
-   "text": "Zoopla’s index put London prices down 1.1% over the year to November 2026 .",
+   "text": "Zoopla\u2019s index put London prices down 1.1% over the year to November 2026 .",
    "modality": "statement",
    "markers": [
     9
@@ -3766,7 +3766,7 @@
   },
   {
    "page": "/can-your-payment-survive-the-2026/",
-   "text": "MoneyHelper’s guidance on buying a home recommends budgeting for costs beyond the deposit and keeping an emergency fund .",
+   "text": "MoneyHelper\u2019s guidance on buying a home recommends budgeting for costs beyond the deposit and keeping an emergency fund .",
    "modality": "statement",
    "markers": [
     10
@@ -3782,7 +3782,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "The latest official data show average private rents ranging from £849 a month in Wales to £1,476 in England, and annual house-price change ranging from a 3.8% fall in London to a 7.4% rise in Northern Ireland .",
+   "text": "The latest official data show average private rents ranging from \u00a3849 a month in Wales to \u00a31,476 in England, and annual house-price change ranging from a 3.8% fall in London to a 7.4% rise in Northern Ireland .",
    "modality": "statement",
    "markers": [
     1
@@ -3830,7 +3830,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "Average private rent: England £1,476 (+3.8% over 12 months), Wales £849 (+3.6%), Scotland £1,017 (+0.5%), Northern Ireland £874 (+0.4%) .",
+   "text": "Average private rent: England \u00a31,476 (+3.8% over 12 months), Wales \u00a3849 (+3.6%), Scotland \u00a31,017 (+0.5%), Northern Ireland \u00a3874 (+0.4%) .",
    "modality": "statement",
    "markers": [
     1
@@ -3862,7 +3862,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "Average house price: England £292,000 (+0.6%), Wales £217,000 (+3.0%), Scotland £199,000 (+3.1%), Northern Ireland £207,000 (+7.4%) .",
+   "text": "Average house price: England \u00a3292,000 (+0.6%), Wales \u00a3217,000 (+3.0%), Scotland \u00a3199,000 (+3.1%), Northern Ireland \u00a3207,000 (+7.4%) .",
    "modality": "statement",
    "markers": [
     1
@@ -3910,7 +3910,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "Zoopla’s house price index for November 2026 tells a similar story with slightly different numbers: UK average £273,000, up 0.7% over the year, with Northern Ireland up 5.0%, the North West up 3.0%, the North East up 2.5%, Scotland up 2.3%, Wales up 2.2%, Yorkshire and the Humber up 1.3%, the West Midlands up 1.0%, the East Midlands up 0.9%, the South West down 0.3%, the East of England down 0.5%, the South East down 0.7% and London down 1.1% .",
+   "text": "Zoopla\u2019s house price index for November 2026 tells a similar story with slightly different numbers: UK average \u00a3273,000, up 0.7% over the year, with Northern Ireland up 5.0%, the North West up 3.0%, the North East up 2.5%, Scotland up 2.3%, Wales up 2.2%, Yorkshire and the Humber up 1.3%, the West Midlands up 1.0%, the East Midlands up 0.9%, the South West down 0.3%, the East of England down 0.5%, the South East down 0.7% and London down 1.1% .",
    "modality": "statement",
    "markers": [
     2
@@ -3942,7 +3942,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "On rents, Zoopla’s December 2026 rental market report put the average rent for a new let at £1,354 a month, up 3.0% over the year, with the UK excluding London at £1,110, up 2.6% .",
+   "text": "On rents, Zoopla\u2019s December 2026 rental market report put the average rent for a new let at \u00a31,354 a month, up 3.0% over the year, with the UK excluding London at \u00a31,110, up 2.6% .",
    "modality": "statement",
    "markers": [
     3
@@ -3958,7 +3958,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "Rightmove’s rental price tracker put average advertised rents at £1,418 outside London and £2,825 in London, up 3.2% .",
+   "text": "Rightmove\u2019s rental price tracker put average advertised rents at \u00a31,418 outside London and \u00a32,825 in London, up 3.2% .",
    "modality": "statement",
    "markers": [
     4
@@ -3974,7 +3974,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "The ONS measure covers all rented homes rather than new lets, which is why its UK average of £1,415 sits between the new-let and advertised-rent figures .",
+   "text": "The ONS measure covers all rented homes rather than new lets, which is why its UK average of \u00a31,415 sits between the new-let and advertised-rent figures .",
    "modality": "statement",
    "markers": [
     1,
@@ -4004,7 +4004,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "London has the highest rents — Rightmove puts average advertised rents at £2,825 a month — but house prices have been falling, down 3.8% over the year to October 2026 on the ONS measure .",
+   "text": "London has the highest rents \u2014 Rightmove puts average advertised rents at \u00a32,825 a month \u2014 but house prices have been falling, down 3.8% over the year to October 2026 on the ONS measure .",
    "modality": "statement",
    "markers": [
     1,
@@ -4075,7 +4075,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "The mean private rent was £269 a week, ranging from £439 in London to £219 outside London .",
+   "text": "The mean private rent was \u00a3269 a week, ranging from \u00a3439 in London to \u00a3219 outside London .",
    "modality": "statement",
    "markers": [
     6
@@ -4091,7 +4091,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "| Nation | Purchase tax | First-time buyer position | Tenancy regime | | | --- | --- | --- | --- | | | England | SDLT | No SDLT up to £300,000; 5% to £500,000; no relief above £500,000 | Renters’ Rights Act 2025 applies in England | | | --- | --- | --- | --- | | | Northern Ireland | SDLT | Same first-time buyer relief as England | Separate Northern Ireland regime | | | --- | --- | --- | --- | --- | | Scotland | LBTT | Nil band raised to £175,000 for first-time buyers, worth up to £600 | Separate Scottish regime; rent-increase rules differ | | Wales | LTT | No first-time buyer relief; standard residential bands apply | Separate Welsh regime; Renting Homes (Wales) Act applies | |",
+   "text": "| Nation | Purchase tax | First-time buyer position | Tenancy regime | | | --- | --- | --- | --- | | | England | SDLT | No SDLT up to \u00a3300,000; 5% to \u00a3500,000; no relief above \u00a3500,000 | Renters\u2019 Rights Act 2025 applies in England | | | Northern Ireland | SDLT | Same first-time buyer relief as England | Separate Northern Ireland regime | | | Scotland | LBTT | Nil band raised to \u00a3175,000 for first-time buyers, worth up to \u00a3600 | Separate Scottish regime; rent-increase rules differ | | Wales | LTT | No first-time buyer relief; standard residential bands apply | Separate Welsh regime; Renting Homes (Wales) Act applies | |",
    "modality": "statement",
    "markers": [
     7,
@@ -4142,7 +4142,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "For Scotland, LBTT bands are 0% up to £145,000, 2% from £145,001 to £250,000, 5% from £250,001 to £325,000, 10% from £325,001 to £750,000 and 12% above £750,000, with an 8% additional dwelling supplement .",
+   "text": "For Scotland, LBTT bands are 0% up to \u00a3145,000, 2% from \u00a3145,001 to \u00a3250,000, 5% from \u00a3250,001 to \u00a3325,000, 10% from \u00a3325,001 to \u00a3750,000 and 12% above \u00a3750,000, with an 8% additional dwelling supplement .",
    "modality": "statement",
    "markers": [
     9
@@ -4174,7 +4174,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "For Wales, LTT bands are 0% up to £225,000, 6% from £225,001 to £400,000, 7.5% from £400,001 to £750,000, 10% from £750,001 to £1.5 million and 12% above £1.5 million, with higher rates for additional dwellings .",
+   "text": "For Wales, LTT bands are 0% up to \u00a3225,000, 6% from \u00a3225,001 to \u00a3400,000, 7.5% from \u00a3400,001 to \u00a3750,000, 10% from \u00a3750,001 to \u00a31.5 million and 12% above \u00a31.5 million, with higher rates for additional dwellings .",
    "modality": "statement",
    "markers": [
     11
@@ -4190,7 +4190,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "In England and Northern Ireland, SDLT bands are 0% up to £125,000, 2% from £125,001 to £250,000, 5% from £250,001 to £925,000, 10% from £925,001 to £1.5 million and 12% above £1.5 million, with a 5% surcharge for additional dwellings and a 2% surcharge for non-UK residents .",
+   "text": "In England and Northern Ireland, SDLT bands are 0% up to \u00a3125,000, 2% from \u00a3125,001 to \u00a3250,000, 5% from \u00a3250,001 to \u00a3925,000, 10% from \u00a3925,001 to \u00a31.5 million and 12% above \u00a31.5 million, with a 5% surcharge for additional dwellings and a 2% surcharge for non-UK residents .",
    "modality": "statement",
    "markers": [
     7
@@ -4337,7 +4337,7 @@
   },
   {
    "page": "/regional-gaps/",
-   "text": "The Renters’ Rights Act 2025 applies in England; Scotland, Wales and Northern Ireland have separate regimes .",
+   "text": "The Renters\u2019 Rights Act 2025 applies in England; Scotland, Wales and Northern Ireland have separate regimes .",
    "modality": "statement",
    "markers": [
     8,
@@ -4422,7 +4422,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "A landlord cannot raise rent more than once every 12 months, must give at least three months’ written notice using the official notice, and the tenant can challenge the increase through Rent Service Scotland .",
+   "text": "A landlord cannot raise rent more than once every 12 months, must give at least three months\u2019 written notice using the official notice, and the tenant can challenge the increase through Rent Service Scotland .",
    "modality": "statement",
    "markers": [
     1,
@@ -4500,7 +4500,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "Under the PRT rules, a landlord can increase the rent no more than once in any 12-month period, and must give the tenant at least three months’ written notice using the prescribed rent-increase notice form .",
+   "text": "Under the PRT rules, a landlord can increase the rent no more than once in any 12-month period, and must give the tenant at least three months\u2019 written notice using the prescribed rent-increase notice form .",
    "modality": "statement",
    "markers": [
     1,
@@ -4663,7 +4663,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "The Scottish rules make rent increases predictable in timing: at most once a year, with three months’ notice, and with a route to challenge the amount .",
+   "text": "The Scottish rules make rent increases predictable in timing: at most once a year, with three months\u2019 notice, and with a route to challenge the amount .",
    "modality": "statement",
    "markers": [
     1,
@@ -4686,7 +4686,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "The ONS reports that the average private rent in Scotland was £1,017 a month in November 2026, up 0.5% over the year — the slowest growth of the four nations .",
+   "text": "The ONS reports that the average private rent in Scotland was \u00a31,017 a month in November 2026, up 0.5% over the year \u2014 the slowest growth of the four nations .",
    "modality": "statement",
    "markers": [
     6
@@ -4702,7 +4702,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "Zoopla’s index put Scottish house prices up 2.3% over the year to November 2026 , and the ONS put average Scottish house prices at £199,000, up 3.1% over the year to October 2026 .",
+   "text": "Zoopla\u2019s index put Scottish house prices up 2.3% over the year to November 2026 , and the ONS put average Scottish house prices at \u00a3199,000, up 3.1% over the year to October 2026 .",
    "modality": "statement",
    "markers": [
     6,
@@ -4764,7 +4764,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "The residential bands are 0% up to £145,000, 2% from £145,001 to £250,000, 5% from £250,001 to £325,000, 10% from £325,001 to £750,000 and 12% above £750,000 .",
+   "text": "The residential bands are 0% up to \u00a3145,000, 2% from \u00a3145,001 to \u00a3250,000, 5% from \u00a3250,001 to \u00a3325,000, 10% from \u00a3325,001 to \u00a3750,000 and 12% above \u00a3750,000 .",
    "modality": "statement",
    "markers": [
     8
@@ -4780,7 +4780,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "First-time buyer relief raises the nil band to £175,000, saving up to £600 .",
+   "text": "First-time buyer relief raises the nil band to \u00a3175,000, saving up to \u00a3600 .",
    "modality": "statement",
    "markers": [
     9
@@ -4812,7 +4812,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "On the average Scottish house price of £199,000, a first-time buyer would pay £480 in LBTT after relief: 2% on the £24,000 between £175,001 and £199,000 .",
+   "text": "On the average Scottish house price of \u00a3199,000, a first-time buyer would pay \u00a3480 in LBTT after relief: 2% on the \u00a324,000 between \u00a3175,001 and \u00a3199,000 .",
    "modality": "statement",
    "markers": [
     8,
@@ -4835,7 +4835,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "Without relief, the bill would be £1,080: 2% on the £54,000 between £145,001 and £199,000 .",
+   "text": "Without relief, the bill would be \u00a31,080: 2% on the \u00a354,000 between \u00a3145,001 and \u00a3199,000 .",
    "modality": "statement",
    "markers": [
     8
@@ -4897,7 +4897,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "That is a different balance from England’s Renters’ Rights Act 2025, which applies in England .",
+   "text": "That is a different balance from England\u2019s Renters\u2019 Rights Act 2025, which applies in England .",
    "modality": "statement",
    "markers": [
     10
@@ -4952,7 +4952,7 @@
   },
   {
    "page": "/in-scotland-do-rent-increase-rules-make/",
-   "text": "First-time buyer relief saves up to £600, but maintenance, insurance and transaction costs still apply .",
+   "text": "First-time buyer relief saves up to \u00a3600, but maintenance, insurance and transaction costs still apply .",
    "modality": "statement",
    "markers": [
     8,
@@ -5083,7 +5083,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "The Renters’ Rights Act 2025 abolished section 21 “no-fault” evictions and converted assured shorthold tenancies into periodic tenancies .",
+   "text": "The Renters\u2019 Rights Act 2025 abolished section 21 \u201cno-fault\u201d evictions and converted assured shorthold tenancies into periodic tenancies .",
    "modality": "statement",
    "markers": [
     1,
@@ -5152,7 +5152,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "The Renters’ Rights Act 2025 received Royal Assent in 2025 and its main provisions came into force on 1 May 2026 .",
+   "text": "The Renters\u2019 Rights Act 2025 received Royal Assent in 2025 and its main provisions came into force on 1 May 2026 .",
    "modality": "statement",
    "markers": [
     1,
@@ -5214,7 +5214,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "The Act also introduced a range of other measures: a national database of landlords and properties, a Decent Homes Standard for the private rented sector, Awaab’s Law on hazards such as damp and mould, and restrictions on discrimination against tenants with children or on benefits .",
+   "text": "The Act also introduced a range of other measures: a national database of landlords and properties, a Decent Homes Standard for the private rented sector, Awaab\u2019s Law on hazards such as damp and mould, and restrictions on discrimination against tenants with children or on benefits .",
    "modality": "statement",
    "markers": [
     1,
@@ -5299,7 +5299,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "In England, one joint tenant’s notice can end a periodic tenancy for everyone, and that was true before the Act as well; what changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can operate from the start of the tenancy rather than being held off by a fixed term .",
+   "text": "In England, one joint tenant\u2019s notice can end a periodic tenancy for everyone, and that was true before the Act as well; what changed on 1 May 2026 is that fixed-term assured shorthold tenancies were abolished, so the rule can operate from the start of the tenancy rather than being held off by a fixed term .",
    "modality": "statement",
    "markers": [
     1,
@@ -5384,7 +5384,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "The Decent Homes Standard and Awaab’s Law add new duties on hazards and conditions, with timescales for repairs .",
+   "text": "The Decent Homes Standard and Awaab\u2019s Law add new duties on hazards and conditions, with timescales for repairs .",
    "modality": "statement",
    "markers": [
     1,
@@ -5423,7 +5423,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "The Renters’ Rights Act 2025 is largely England-only .",
+   "text": "The Renters\u2019 Rights Act 2025 is largely England-only .",
    "modality": "statement",
    "markers": [
     1,
@@ -5501,7 +5501,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "The ONS reports that the average UK private rent was £1,415 a month in November 2026, up 3.6% over the year, with England at £1,476 .",
+   "text": "The ONS reports that the average UK private rent was \u00a31,415 a month in November 2026, up 3.6% over the year, with England at \u00a31,476 .",
    "modality": "statement",
    "markers": [
     7
@@ -5517,7 +5517,7 @@
   },
   {
    "page": "/renting-rights/",
-   "text": "Zoopla’s December 2026 report put new-let rent growth at 3.0% , and Rightmove’s tracker put average advertised rents at £1,418 outside London and £2,825 in London, up 3.2% .",
+   "text": "Zoopla\u2019s December 2026 report put new-let rent growth at 3.0% , and Rightmove\u2019s tracker put average advertised rents at \u00a31,418 outside London and \u00a32,825 in London, up 3.2% .",
    "modality": "statement",
    "markers": [
     8,
@@ -5756,7 +5756,7 @@
   },
   {
    "page": "/joint-tenancies/",
-   "text": "What changed on 1 May 2026 is that the Renters’ Rights Act 2025 abolished fixed-term assured shorthold tenancies and converted them into periodic tenancies .",
+   "text": "What changed on 1 May 2026 is that the Renters\u2019 Rights Act 2025 abolished fixed-term assured shorthold tenancies and converted them into periodic tenancies .",
    "modality": "statement",
    "markers": [
     1
@@ -5795,7 +5795,7 @@
   },
   {
    "page": "/joint-tenancies/",
-   "text": "Scotland, Wales and Northern Ireland have separate tenancy regimes, and the Renters’ Rights Act is largely England-only .",
+   "text": "Scotland, Wales and Northern Ireland have separate tenancy regimes, and the Renters\u2019 Rights Act is largely England-only .",
    "modality": "statement",
    "markers": [
     1,
@@ -6130,7 +6130,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "Take the UK average house price of £273,000 from the ONS, with a 10% deposit of £27,300 and a mortgage of £245,700 .",
+   "text": "Take the UK average house price of \u00a3273,000 from the ONS, with a 10% deposit of \u00a327,300 and a mortgage of \u00a3245,700 .",
    "modality": "statement",
    "markers": [
     5
@@ -6146,7 +6146,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "The average UK private rent was £1,415 a month in November 2026, or £16,980 a year .",
+   "text": "The average UK private rent was \u00a31,415 a month in November 2026, or \u00a316,980 a year .",
    "modality": "statement",
    "markers": [
     5
@@ -6201,7 +6201,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "A common planning assumption is 1–2% of property value a year; on £273,000 that is £2,730–£5,460 .",
+   "text": "A common planning assumption is 1\u20132% of property value a year; on \u00a3273,000 that is \u00a32,730\u2013\u00a35,460 .",
    "modality": "statement",
    "markers": [
     2
@@ -6233,7 +6233,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "Purchase tax — SDLT in England and Northern Ireland, LBTT in Scotland, LTT in Wales — plus legal, survey, valuation and moving costs, and estate-agent and legal costs when you sell .",
+   "text": "Purchase tax \u2014 SDLT in England and Northern Ireland, LBTT in Scotland, LTT in Wales \u2014 plus legal, survey, valuation and moving costs, and estate-agent and legal costs when you sell .",
    "modality": "statement",
    "markers": [
     6,
@@ -6295,7 +6295,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "For a first-time buyer in England at £273,000, SDLT is £0 because the price is below the £300,000 nil band .",
+   "text": "For a first-time buyer in England at \u00a3273,000, SDLT is \u00a30 because the price is below the \u00a3300,000 nil band .",
    "modality": "statement",
    "markers": [
     6
@@ -6311,7 +6311,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "In Scotland, a first-time buyer at £273,000 pays £2,650 in LBTT after relief; in Wales, a buyer pays £2,880 in LTT with no first-time buyer relief .",
+   "text": "In Scotland, a first-time buyer at \u00a3273,000 pays \u00a32,650 in LBTT after relief; in Wales, a buyer pays \u00a32,880 in LTT with no first-time buyer relief .",
    "modality": "statement",
    "markers": [
     7,
@@ -6387,7 +6387,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "A £27,300 deposit invested at 4% for ten years becomes about £40,400; at 7% it becomes about £53,700 .",
+   "text": "A \u00a327,300 deposit invested at 4% for ten years becomes about \u00a340,400; at 7% it becomes about \u00a353,700 .",
    "modality": "inference",
    "markers": [
     1
@@ -6474,7 +6474,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "The net effect depends on the local market and the household’s horizon .",
+   "text": "The net effect depends on the local market and the household\u2019s horizon .",
    "modality": "statement",
    "markers": [
     4,
@@ -6559,7 +6559,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "Interest, maintenance, insurance, purchase tax, transaction costs and the deposit’s opportunity cost .",
+   "text": "Interest, maintenance, insurance, purchase tax, transaction costs and the deposit\u2019s opportunity cost .",
    "modality": "statement",
    "markers": [
     1,
@@ -6676,7 +6676,7 @@
   },
   {
    "page": "/true-costs/",
-   "text": "Ignoring the deposit’s opportunity cost .",
+   "text": "Ignoring the deposit\u2019s opportunity cost .",
    "modality": "statement",
    "markers": [
     1
@@ -6763,7 +6763,7 @@
   },
   {
    "page": "/if-you-invest-the-deposit-instead/",
-   "text": "The mechanism is simple: a £30,000 deposit left invested at 3% becomes about £40,300 after ten years; at 7% it becomes about £59,000 .",
+   "text": "The mechanism is simple: a \u00a330,000 deposit left invested at 3% becomes about \u00a340,300 after ten years; at 7% it becomes about \u00a359,000 .",
    "modality": "inference",
    "markers": [
     1,
@@ -6841,7 +6841,7 @@
   },
   {
    "page": "/if-you-invest-the-deposit-instead/",
-   "text": "If the deposit would sit in a cash ISA or savings account, a return around 3–4% is a reasonable planning assumption .",
+   "text": "If the deposit would sit in a cash ISA or savings account, a return around 3\u20134% is a reasonable planning assumption .",
    "modality": "statement",
    "markers": [
     3
@@ -6880,7 +6880,7 @@
   },
   {
    "page": "/if-you-invest-the-deposit-instead/",
-   "text": "The difference between 3% and 7% is about £18,700 over ten years — a real difference in wealth .",
+   "text": "The difference between 3% and 7% is about \u00a318,700 over ten years \u2014 a real difference in wealth .",
    "modality": "inference",
    "markers": [
     1,
@@ -6903,7 +6903,7 @@
   },
   {
    "page": "/if-you-invest-the-deposit-instead/",
-   "text": "On the UK average figures, the buyer’s unrecoverable monthly cost is about £1,042 (interest, maintenance and insurance) against £1,415 rent, a difference of about £373 a month .",
+   "text": "On the UK average figures, the buyer\u2019s unrecoverable monthly cost is about \u00a31,042 (interest, maintenance and insurance) against \u00a31,415 rent, a difference of about \u00a3373 a month .",
    "modality": "inference",
    "markers": [
     4
@@ -6919,7 +6919,7 @@
   },
   {
    "page": "/if-you-invest-the-deposit-instead/",
-   "text": "Invested at 4% over ten years, £373 a month becomes about £55,000 .",
+   "text": "Invested at 4% over ten years, \u00a3373 a month becomes about \u00a355,000 .",
    "modality": "inference",
    "markers": [
     1
@@ -6935,7 +6935,7 @@
   },
   {
    "page": "/if-you-invest-the-deposit-instead/",
-   "text": "On the renting side, the renter’s costs are rent and moving costs — but the renter also keeps the deposit and any monthly saving, which can be invested .",
+   "text": "On the renting side, the renter\u2019s costs are rent and moving costs \u2014 but the renter also keeps the deposit and any monthly saving, which can be invested .",
    "modality": "statement",
    "markers": [
     1,
@@ -6958,7 +6958,7 @@
   },
   {
    "page": "/if-you-invest-the-deposit-instead/",
-   "text": "The break-even year is when the buyer’s equity growth overtakes the renter’s investment growth plus the difference in unrecoverable costs .",
+   "text": "The break-even year is when the buyer\u2019s equity growth overtakes the renter\u2019s investment growth plus the difference in unrecoverable costs .",
    "modality": "statement",
    "markers": [
     1,
@@ -7162,7 +7162,7 @@
   },
   {
    "page": "/if-you-invest-the-deposit-instead/",
-   "text": "Zoopla’s index put London prices down 1.1% over the year to November 2026 .",
+   "text": "Zoopla\u2019s index put London prices down 1.1% over the year to November 2026 .",
    "modality": "statement",
    "markers": [
     5
@@ -7240,7 +7240,7 @@
   },
   {
    "page": "/if-you-invest-the-deposit-instead/",
-   "text": "That gap is a reminder that the monthly comparison matters, but it is not the whole story: the deposit’s opportunity cost and the buyer’s transaction costs can change the answer over a multi-year horizon .",
+   "text": "That gap is a reminder that the monthly comparison matters, but it is not the whole story: the deposit\u2019s opportunity cost and the buyer\u2019s transaction costs can change the answer over a multi-year horizon .",
    "modality": "statement",
    "markers": [
     1,

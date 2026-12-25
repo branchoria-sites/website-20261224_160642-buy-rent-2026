@@ -490,8 +490,8 @@ next_link:
   permalink: /true-costs/
   short_title: True costs
   heading_title: What Does Buying Really Cost Beyond the Mortgage?
-date: '2026-12-25 06:24:44'
-last_modified_at: '2026-12-25 06:24:44'
+date: '2026-12-25 12:42:02'
+last_modified_at: '2026-12-25 12:42:02'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-overview-social-762d905afd.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-overview.webp
@@ -512,6 +512,7 @@ role_data:
   - How long will you stay? If a move is likely within two to three years, purchase and sale costs are hard to recover.
   - Can you absorb a rate rise? Bank Rate is 4%, and the OBR expects the effective mortgage rate to rise towards 5% by 2031.
   summary: 'Since 1 May 2026, private renters in England have had a substantially different legal position from tenants elsewhere in the UK. The Renters’ Rights Act 2025 abolished section 21 “no-fault” evictions and converted assured shorthold tenancies into periodic tenancies. Scotland, Wales and Northern Ireland remain separate regimes: the Act is largely England-only, although specific provisions extend to Scotland and…'
+  intro: 'Since 1 May 2026, private renters in England have had a substantially different legal position from tenants elsewhere in the UK. The Renters’ Rights Act 2025 abolished section 21 “no-fault” evictions and converted assured shorthold tenancies into periodic tenancies. Scotland, Wales and Northern Ireland remain separate regimes: the Act is largely England-only, although specific provisions extend to Scotland and…'
   heading: How Secure Is Renting Across the UK in 2026?
 source_count: 14
 decision_summary:
@@ -526,7 +527,7 @@ decision_summary:
   - Scotland, Wales and Northern Ireland have separate tenancy regimes.
   - Private renters in England spend 34% of household income on housing, against 20% for mortgagors.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}).
 
@@ -566,9 +567,9 @@ The new regime changes how tenancies end. A tenant on a periodic tenancy can usu
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
-<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
+<li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
+<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
 <li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk-in-2026/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Buying versus renting a home in the UK in 2026: All Topics</span></a></li>
 </ul>
@@ -689,17 +690,17 @@ The main caveat is that the Act’s effects are still working through the market
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Guide to the Renters’ Rights Act — GOV.UK (2025).** [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Renters’ Rights Act 2025 — legislation.gov.uk (2025).** [https://www.legislation.gov.uk/ukpga/2025/26/contents](https://www.legislation.gov.uk/ukpga/2025/26/contents). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **The Renters’ Rights Act information sheet 2026 — GOV.UK (2026).** [https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026](https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Renters’ Rights Act changes for private renters — Shelter England.** [https://england.shelter.org.uk/housing\_advice/private\_renting/renters\_rights\_act\_changes\_for\_private\_renters](https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Private renting — Shelter England.** [https://england.shelter.org.uk/housing\_advice/private\_renting](https://england.shelter.org.uk/housing_advice/private_renting). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Rent increases if you have a private residential tenancy — mygov.scot.** [https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy](https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Rental market report — Zoopla (2026).** [https://www.zoopla.co.uk/discover/property-news/rental-market-report/](https://www.zoopla.co.uk/discover/property-news/rental-market-report/). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Rental price tracker — Rightmove (2026).** [https://www.rightmove.co.uk/news/rental-price-tracker/](https://www.rightmove.co.uk/news/rental-price-tracker/). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **English Housing Survey 2025 to 2026: chapter 2, housing costs and affordability — GOV.UK (2026).** [https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability](https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **Is it cheaper to rent or buy? — MoneyHelper.** [https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy](https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Housing — Citizens Advice.** [https://www.citizensadvice.org.uk/housing/](https://www.citizensadvice.org.uk/housing/). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Guide to the Renters’ Rights Act — GOV.UK (2025).** [https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Renters’ Rights Act 2025 — legislation.gov.uk (2025).** [https://www.legislation.gov.uk/ukpga/2025/26/contents](https://www.legislation.gov.uk/ukpga/2025/26/contents). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **The Renters’ Rights Act information sheet 2026 — GOV.UK (2026).** [https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026](https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Renters’ Rights Act changes for private renters — Shelter England.** [https://england.shelter.org.uk/housing\_advice/private\_renting/renters\_rights\_act\_changes\_for\_private\_renters](https://england.shelter.org.uk/housing_advice/private_renting/renters_rights_act_changes_for_private_renters). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Private renting — Shelter England.** [https://england.shelter.org.uk/housing\_advice/private\_renting](https://england.shelter.org.uk/housing_advice/private_renting). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Rent increases if you have a private residential tenancy — mygov.scot.** [https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy](https://www.mygov.scot/tenant-rent-increase/private-residential-tenancy). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Private rent and house prices, UK: December 2026 — Office for National Statistics (2026).** [https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Rental market report — Zoopla (2026).** [https://www.zoopla.co.uk/discover/property-news/rental-market-report/](https://www.zoopla.co.uk/discover/property-news/rental-market-report/). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Rental price tracker — Rightmove (2026).** [https://www.rightmove.co.uk/news/rental-price-tracker/](https://www.rightmove.co.uk/news/rental-price-tracker/). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **English Housing Survey 2025 to 2026: chapter 2, housing costs and affordability — GOV.UK (2026).** [https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability](https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **Is it cheaper to rent or buy? — MoneyHelper.** [https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy](https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Monetary Policy Summary and minutes: December 2026 — Bank of England (2026).** [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **Economic and fiscal outlook: October 2026 — Office for Budget Responsibility (2026).** [https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Housing — Citizens Advice.** [https://www.citizensadvice.org.uk/housing/](https://www.citizensadvice.org.uk/housing/). Accessed 24 December 2026.
