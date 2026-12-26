@@ -490,8 +490,8 @@ prev_link:
   permalink: /renting-rights/
   short_title: Renting rights
   heading_title: How Secure Is Renting Across the UK in 2026?
-date: '2026-12-25 22:08:53'
-last_modified_at: '2026-12-25 22:08:53'
+date: '2026-12-26 01:16:50'
+last_modified_at: '2026-12-26 01:16:50'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-overview-social-0df49424c9.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2-overview.webp
@@ -526,8 +526,25 @@ decision_summary:
   - Principal repayment builds equity but is illiquid and depends on holding long enough.
   - The deposit’s opportunity cost can move break-even by several years.
   - Credible calculators differ because they make different assumptions about growth, inflation and investment returns.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'Mortgage interest versus rent: the payment is not the price'
+    href: '#mortgage-interest-versus-rent-the-payment-is-not-the-price'
+  - label: 'Maintenance, insurance and transaction costs: the bills that decide the margin'
+    href: '#maintenance-insurance-and-transaction-costs-the-bills-that-decide-the-margin'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}).
 
@@ -554,17 +571,17 @@ The ownership costs to add are:
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
-<li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
 <li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
+<li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
 </ul>
 </section>
 </div>

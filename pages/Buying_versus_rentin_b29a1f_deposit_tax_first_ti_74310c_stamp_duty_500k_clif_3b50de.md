@@ -460,8 +460,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 22:09:19'
-last_modified_at: '2026-12-25 22:09:19'
+date: '2026-12-26 01:17:08'
+last_modified_at: '2026-12-26 01:17:08'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de-overview-social-5ac113df2a.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c_stamp_duty_500k_clif_3b50de-overview.webp
@@ -494,8 +494,21 @@ decision_summary:
   - First-time buyer relief is not available above £500,000; standard bands apply to the whole purchase.
   - HMRC figures show 277,600 first-time buyer transactions benefited from relief in 2025-26, with £804 million relieved.
   - London prices fell 3.8% over the year to October 2026, so the cliff matters most in high-price areas.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps: []
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 For the wider context, see [Is Buying Still Worth It in the UK in 2026]({{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}).
 
@@ -532,15 +545,15 @@ The cliff is not a taper. A buyer who negotiates £1,000 off a £501,000 purchas
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/can-your-payment-survive-the-2026/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">2026 Remortgage Cliff</span><span class="article-branch-link-heading">Can Your Payment Survive the 2026 Remortgage Cliff?</span></a></li>
-<li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
+<li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
 <li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
 <li><a href="{{ '/deposits-and-taxes/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Deposits and taxes: All Topics</span></a></li>
 </ul>

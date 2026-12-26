@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of Rent or Buy 2026."
-last_modified_at: "2026-12-25 22:09:42"
+last_modified_at: "2026-12-26 01:17:17"
 structured_data_article: false
 toc_items:
   - level: 2

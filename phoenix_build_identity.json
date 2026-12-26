@@ -1,7 +1,7 @@
 {
-  "computed_at_utc": "2026-12-25T22:28:00.106654+00:00",
+  "computed_at_utc": "2026-12-26T01:24:55.121318+00:00",
   "generator": "phoenix-master",
-  "generator_dirty": true,
-  "generator_git_sha": "f38c20610ae212e6454d685bba78289ae4070bf0",
+  "generator_dirty": false,
+  "generator_git_sha": "ea64de56bcd8ddaf51a730b812d45c4e8ad2a441",
   "manifest_version": 1
 }

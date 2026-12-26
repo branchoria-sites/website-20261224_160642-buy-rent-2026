@@ -403,7 +403,7 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: What Does Buying Really Cost Beyond the Mortgage? | Buying versus renting a home in the UK in 2026
+parent_title: What Does Buying Really Cost Beyond the Mortgage? | Rent or Buy 2026
 parent_permalink: /true-costs/
 parent_nav_short_title: True costs
 parent_heading_title: What Does Buying Really Cost Beyond the Mortgage?
@@ -463,8 +463,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: true
-date: '2026-12-25 22:09:17'
-last_modified_at: '2026-12-25 22:09:17'
+date: '2026-12-26 01:17:05'
+last_modified_at: '2026-12-26 01:17:05'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4-overview-social-56883f216b.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_true_cost_break_even_cd96c2_deposit_opportunity_b5e1b4-overview.webp
@@ -499,8 +499,25 @@ decision_summary:
   - The opportunity cost only counts if the renter actually invests the deposit and monthly savings.
   - Bank Rate is 4%, and the OBR expects the effective mortgage rate to rise towards 5% by 2031.
   - Tax, inflation, withdrawal timing and forced moves all affect the real return.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'Why calculators disagree: 4% versus 7% and the renter who spends the gap'
+    href: '#why-calculators-disagree-4-versus-7-and-the-renter-who-spends-the-gap'
+  - label: 'Stress-testing the assumption: tax, inflation, withdrawal timing and forced moves'
+    href: '#stress-testing-the-assumption-tax-inflation-withdrawal-timing-and-forced-moves'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 For the wider context, see [Is Buying Still Worth It in the UK in 2026]({{ 'buying-versus-renting-a-home-in-the-uk/' | relative_url }}), and [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}) for a related branch.
 
@@ -526,14 +543,14 @@ The right return assumption depends on what the renter would actually do with th
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
 <li><a href="{{ '/true-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">True costs</span><span class="article-branch-link-heading">What Does Buying Really Cost Beyond the Mortgage?</span></a></li>
+<li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
 <li><a href="{{ '/true-costs/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">True costs: All Topics</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">In Scotland, Do Rent Increase Rules Make Buying Less Necessary?</span></a></li>

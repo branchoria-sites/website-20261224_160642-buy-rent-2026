@@ -497,8 +497,8 @@ next_link:
   permalink: /mortgage-risk/
   short_title: Mortgage risk
   heading_title: Can Your Household Survive a Two Point Rate Rise?
-date: '2026-12-25 22:08:19'
-last_modified_at: '2026-12-25 22:08:19'
+date: '2026-12-26 01:16:37'
+last_modified_at: '2026-12-26 01:16:37'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-overview-social-e584937817.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-overview.webp
@@ -533,8 +533,21 @@ decision_summary:
   - 'Scotland: LBTT first-time buyer relief raises the nil band to £175,000, worth up to £600.'
   - 'Wales: LTT with no first-time buyer relief; 6% applies from £225,001 to £400,000.'
   - HMRC figures show 277,600 first-time buyer transactions benefited from relief in 2025-26, with £804 million relieved.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps: []
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}), and [Where Does Buying Still Beat Renting in 2026]({{ 'regional-gaps/' | relative_url }}) for a related branch.
 
@@ -573,11 +586,11 @@ In England and Northern Ireland, first-time buyers pay no SDLT up to £300,000 a
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>

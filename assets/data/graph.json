@@ -4,7 +4,7 @@
    "id": "/buying-versus-renting-a-home-in-the-uk/",
    "label": "Is Buying Still Worth It in the UK in 2026?",
    "kind": "page",
-   "words": 2887
+   "words": 2893
   },
   {
    "id": "/deposits-and-taxes/",
@@ -765,7 +765,7 @@
   },
   {
    "source": "/stamp-duty-cliff/",
-   "target": "/renting-rights/",
+   "target": "/regional-gaps/",
    "kind": "links_to"
   },
   {
@@ -1150,7 +1150,7 @@
   },
   {
    "source": "/can-your-payment-survive-the-2026/",
-   "target": "/renting-rights/",
+   "target": "/regional-gaps/",
    "kind": "links_to"
   },
   {
@@ -1565,11 +1565,6 @@
   },
   {
    "source": "/in-scotland-do-rent-increase-rules-make/",
-   "target": "/deposits-and-taxes/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/in-scotland-do-rent-increase-rules-make/",
    "target": "/mortgage-risk/",
    "kind": "links_to"
   },
@@ -1580,7 +1575,7 @@
   },
   {
    "source": "/in-scotland-do-rent-increase-rules-make/",
-   "target": "/true-costs/",
+   "target": "/renting-rights/",
    "kind": "links_to"
   },
   {
@@ -2125,11 +2120,6 @@
   },
   {
    "source": "/joint-tenancies/",
-   "target": "/deposits-and-taxes/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/joint-tenancies/",
    "target": "/in-scotland-do-rent-increase-rules-make/",
    "kind": "links_to"
   },
@@ -2140,17 +2130,7 @@
   },
   {
    "source": "/joint-tenancies/",
-   "target": "/regional-gaps/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/joint-tenancies/",
    "target": "/renting-rights/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/joint-tenancies/",
-   "target": "/true-costs/",
    "kind": "links_to"
   },
   {
@@ -2626,6 +2606,11 @@
   {
    "source": "/if-you-invest-the-deposit-instead/",
    "target": "/buying-versus-renting-a-home-in-the-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/if-you-invest-the-deposit-instead/",
+   "target": "/deposits-and-taxes/",
    "kind": "links_to"
   },
   {

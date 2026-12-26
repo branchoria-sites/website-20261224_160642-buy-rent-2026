@@ -496,8 +496,8 @@ next_link:
   permalink: /regional-gaps/
   short_title: Regional gaps
   heading_title: Where Does Buying Still Beat Renting in 2026?
-date: '2026-12-25 22:08:56'
-last_modified_at: '2026-12-25 22:08:56'
+date: '2026-12-26 01:16:32'
+last_modified_at: '2026-12-26 01:16:32'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b-overview-social-01d3b6edfd.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b-overview.webp
@@ -532,8 +532,25 @@ decision_summary:
   - The OBR expects the effective mortgage rate to rise from around 4% in 2026 towards 5% by 2031.
   - A two-point rise on a £245,700 loan over 25 years adds about £293 a month.
   - Fixed rates give certainty for the fix period; trackers follow Bank Rate plus a margin.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: Fixed, tracker and term-length trade-offs
+    href: '#fixed-tracker-and-term-length-trade-offs'
+  - label: Five questions that decide fixed versus tracker
+    href: '#five-questions-that-decide-fixed-versus-tracker'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 For the wider context, see [Can First Time Buyers Still Afford the Deposit in 2026]({{ 'deposits-and-taxes/' | relative_url }}), and [Where Does Buying Still Beat Renting in 2026]({{ 'regional-gaps/' | relative_url }}) for a related branch.
 
@@ -572,11 +589,11 @@ The Financial Conduct Authority has been reviewing mortgage rules to improve out
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>

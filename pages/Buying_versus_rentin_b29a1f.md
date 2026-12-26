@@ -457,8 +457,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 22:08:23'
-last_modified_at: '2026-12-25 22:08:23'
+date: '2026-12-26 01:16:26'
+last_modified_at: '2026-12-26 01:16:26'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f-overview-social-0654255c53.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f-overview.webp
@@ -493,8 +493,27 @@ decision_summary:
   - London house prices fell 3.8% over the year to October 2026, while North East prices rose 4.9%.
   - The Bank of England Bank Rate is 4%, and the OBR expects the effective mortgage rate to rise towards 5% by 2031.
   - Private renters in England spend 34% of household income on housing, against 20% for mortgagors.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The national snapshot: rents rising faster than prices'
+    href: '#the-national-snapshot-rents-rising-faster-than-prices'
+  - label: The true cost of buying starts with interest, not the repayment
+    href: '#the-true-cost-of-buying-starts-with-interest-not-the-repayment'
+  - label: A practical decision framework for 2026
+    href: '#a-practical-decision-framework-for-2026'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}).
 
@@ -537,11 +556,11 @@ The mortgage repayment is not the cost of owning a home. It contains two very di
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
 <li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
@@ -623,7 +642,7 @@ Start with your likely holding period, then test the local arithmetic. A sensibl
 
 As a quick screen:
 
-- **Buying deserves serious consideration if** you expect to stay for several years, your income is stable, you have a deposit plus a separate emergency fund, the local cost of buying is close to or below renting after ownership costs, and you could absorb a 10–20% price fall and a two-point rate rise without being forced to sell.
+- **Buying deserves serious consideration if** you expect to stay for several years, your income is stable, and you have a deposit plus a separate emergency fund. It also helps if the local cost of buying is close to or below renting after ownership costs, and if you could absorb a 10–20% price fall and a two-point rate rise without being forced to sell.
 - **Renting deserves serious consideration if** you may move within two to three years, your job or relationship is uncertain, buying would exhaust your savings, local price-to-rent is high, or you need flexibility for care responsibilities. Renting is not “throwing money away” if it preserves the option to move and keeps your savings liquid<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.moneyhelper.org.uk/en/blog/buy-or-rent-a-home/no-place-like-home-is-it-cheaper-to-rent-or-buy" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: moneyhelper.org.uk">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">moneyhelper.org.uk</span><span class="citation-popover-title">Is it cheaper to rent or buy? — MoneyHelper (2026</span></span></span>.
 
 

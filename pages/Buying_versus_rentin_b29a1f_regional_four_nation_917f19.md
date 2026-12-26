@@ -453,9 +453,9 @@ child_links:
 branch_preview_limit: 99
 up_link:
   basename: Buying_versus_rentin_b29a1f
-  title: Buying versus renting a home in the UK in 2026
+  title: Is Buying Still Worth It in the UK in 2026?
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Buying versus renting a home in the UK in 2026
+  short_title: Is Buying Still Worth It in the UK in 2026?
   heading_title: Is Buying Still Worth It in the UK in 2026?
 toc_items:
 - level: 2
@@ -493,8 +493,8 @@ next_link:
   permalink: /renting-rights/
   short_title: Renting rights
   heading_title: How Secure Is Renting Across the UK in 2026?
-date: '2026-12-25 22:08:35'
-last_modified_at: '2026-12-25 22:08:35'
+date: '2026-12-26 01:16:39'
+last_modified_at: '2026-12-26 01:16:39'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19-overview-social-35f251de3c.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19-overview.webp
@@ -529,8 +529,27 @@ decision_summary:
   - 'Annual house-price change: North East +4.9%, London -3.8%, Northern Ireland +7.4% (ONS, October 2026).'
   - 'Purchase tax differs: SDLT in England and Northern Ireland, LBTT in Scotland, LTT in Wales.'
   - Private renters spend 34% of household income on housing, against 20% for mortgagors.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'London versus the North and Midlands: the yield gap explained'
+    href: '#london-versus-the-north-and-midlands-the-yield-gap-explained'
+  - label: 'Scotland, Wales and Northern Ireland: rules that break a single national comparison'
+    href: '#scotland-wales-and-northern-ireland-rules-that-break-a-single-national-comparison'
+  - label: 'Local price-to-rent and price-change evidence: what is missing'
+    href: '#local-price-to-rent-and-price-change-evidence-what-is-missing'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}).
 
@@ -569,14 +588,14 @@ On rents, Zoopla’s December 2026 rental market report put the average rent for
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
+<li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
 <li><a href="{{ '/renting-rights/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Renting rights</span><span class="article-branch-link-heading">How Secure Is Renting Across the UK in 2026?</span></a></li>
 <li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk-in-2026/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Buying versus renting a home in the UK in 2026: All Topics</span></a></li>

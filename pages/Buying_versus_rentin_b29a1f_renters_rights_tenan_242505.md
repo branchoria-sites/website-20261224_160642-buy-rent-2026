@@ -453,9 +453,9 @@ child_links:
 branch_preview_limit: 99
 up_link:
   basename: Buying_versus_rentin_b29a1f
-  title: Is Buying Still Worth It in the UK in 2026?
+  title: Buying versus renting a home in the UK in 2026
   permalink: /buying-versus-renting-a-home-in-the-uk/
-  short_title: Is Buying Still Worth It in the UK in 2026?
+  short_title: Buying versus renting a home in the UK in 2026
   heading_title: Is Buying Still Worth It in the UK in 2026?
 toc_items:
 - level: 2
@@ -490,8 +490,8 @@ next_link:
   permalink: /true-costs/
   short_title: True costs
   heading_title: What Does Buying Really Cost Beyond the Mortgage?
-date: '2026-12-25 22:08:41'
-last_modified_at: '2026-12-25 22:08:41'
+date: '2026-12-26 01:16:44'
+last_modified_at: '2026-12-26 01:16:44'
 header:
   og_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-overview-social-762d905afd.jpg
   preview_image: /assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-overview.webp
@@ -526,8 +526,23 @@ decision_summary:
   - Rent can be increased once a year through the statutory procedure, and tenants can challenge at the First-tier Tribunal.
   - Scotland, Wales and Northern Ireland have separate tenancy regimes.
   - Private renters in England spend 34% of household income on housing, against 20% for mortgagors.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: What this means for a 2026 buy-or-rent decision
+    href: '#what-this-means-for-a-2026-buy-or-rent-decision'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 For the wider context, see [Can Your Household Survive a Two Point Rate Rise]({{ 'mortgage-risk/' | relative_url }}).
 
@@ -561,15 +576,15 @@ The new regime changes how tenancies end. A tenant on a periodic tenancy can usu
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
+<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Buying versus renting a home in the UK in 2026</span><span class="article-branch-link-heading">Is Buying Still Worth It in the UK in 2026?</span></a></li>
 <li><a href="{{ '/deposits-and-taxes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Deposits and taxes</span><span class="article-branch-link-heading">Can First Time Buyers Still Afford the Deposit in 2026?</span></a></li>
-<li><a href="{{ '/mortgage-risk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mortgage risk</span><span class="article-branch-link-heading">Can Your Household Survive a Two Point Rate Rise?</span></a></li>
 <li><a href="{{ '/regional-gaps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Regional gaps</span><span class="article-branch-link-heading">Where Does Buying Still Beat Renting in 2026?</span></a></li>
 <li><a href="{{ '/buying-versus-renting-a-home-in-the-uk-in-2026/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Buying versus renting a home in the UK in 2026: All Topics</span></a></li>
 </ul>

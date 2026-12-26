@@ -5,7 +5,7 @@ page_heading_title: "Is Buying Still Worth It in the UK in 2026?"
 heading_title: "Is Buying Still Worth It in the UK in 2026?"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 22:09:45"
+last_modified_at: "2026-12-26 01:17:20"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -370,12 +370,18 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-e4d15502f2.jpg
-  preview_image: /assets/images/social-preview-social-e4d15502f2.jpg
-image: /assets/images/social-preview-social-e4d15502f2.jpg
+  og_image: /assets/images/social-preview-social-51293c8e62.jpg
+  preview_image: /assets/images/social-preview-social-51293c8e62.jpg
+image: /assets/images/social-preview-social-51293c8e62.jpg
 site_image_description: A couple stands on a UK pavement between a rented flat entrance and a terraced house with a sold board, comparing mortgage papers...
 social_image_alt: Preview card for "Is Buying Still Worth It in the UK in 2026?", with the article title in Rent or Buy 2026 branding.
 social_card_layout: image
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  role: home
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--focused-tree" data-home-public-intro>
 <div class="home-structure-intro-copy">
@@ -419,23 +425,11 @@ social_card_layout: image
 <li class="ed-home-step">
 <article class="ed-home-card">
 <figure class="ed-home-card-media">
-<img src="{{ 'assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19_scotland_rent_rules_7eb6fd-Illustration-1-dark.svg' | relative_url }}" alt="Scotland&#x27;s rent-increase rules change how fast the renting side of the break-even grows, and whether buying&#x27;s edge depends…" loading="lazy" decoding="async">
-</figure>
-<div class="ed-home-card-body">
-<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
-<h3 class="ed-home-card-title"><a href="{{ '/in-scotland-do-rent-increase-rules-make/' | relative_url }}">In Scotland, Do Rent Increase Rules Make Buying Less Necessary?</a></h3>
-<p class="ed-home-card-summary">Scotland&#x27;s rent-increase rules change how fast the renting side of the break-even grows, and whether buying&#x27;s edge depends on staying put.</p>
-</div>
-</article>
-</li>
-<li class="ed-home-step">
-<article class="ed-home-card">
-<figure class="ed-home-card-media">
 <img src="{{ 'assets/images/Buying_versus_rentin_b29a1f-Illustration-1-dark.svg' | relative_url }}" alt="Buying is not automatically the financially superior choice in 2026." loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}">Buying versus renting a home in the UK in 2026</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/buying-versus-renting-a-home-in-the-uk/' | relative_url }}">Is Buying Still Worth It in the UK in 2026?</a></h3>
 <p class="ed-home-card-summary">Buying is not automatically the financially superior choice in 2026.</p>
 </div>
 </article>
@@ -446,8 +440,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/Buying_versus_rentin_b29a1f_mortgage_rate_shock_468d2b-Illustration-1-dark.svg' | relative_url }}" alt="A mortgage that works at today&#x27;s rate can become unaffordable after a remortgage or a base-rate rise." loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/mortgage-risk/' | relative_url }}">Mortgage risk</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/mortgage-risk/' | relative_url }}">Can Your Household Survive a Two Point Rate Rise?</a></h3>
 <p class="ed-home-card-summary">A mortgage that works at today&#x27;s rate can become unaffordable after a remortgage or a base-rate rise.</p>
 </div>
 </article>
@@ -458,8 +452,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/Buying_versus_rentin_b29a1f_deposit_tax_first_ti_74310c-Illustration-1-dark.svg' | relative_url }}" alt="The cash needed at completion can matter more than the monthly mortgage payment, especially for first-time buyers." loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/deposits-and-taxes/' | relative_url }}">Deposits and taxes</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/deposits-and-taxes/' | relative_url }}">Can First Time Buyers Still Afford the Deposit in 2026?</a></h3>
 <p class="ed-home-card-summary">The cash needed at completion can matter more than the monthly mortgage payment, especially for first-time buyers.</p>
 </div>
 </article>
@@ -470,9 +464,21 @@ social_card_layout: image
 <img src="{{ 'assets/images/Buying_versus_rentin_b29a1f_regional_four_nation_917f19-Illustration-1-dark.svg' | relative_url }}" alt="The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland." loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/regional-gaps/' | relative_url }}">Regional gaps</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/regional-gaps/' | relative_url }}">Where Does Buying Still Beat Renting in 2026?</a></h3>
 <p class="ed-home-card-summary">The national average hides sharp gaps between London, the North, Scotland, Wales and Northern Ireland.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Buying_versus_rentin_b29a1f_renters_rights_tenan_242505-Illustration-1-dark.svg' | relative_url }}" alt="Renting in 2026 is shaped by different tenancy, rent-review and deposit rules in each UK nation." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/renting-rights/' | relative_url }}">How Secure Is Renting Across the UK in 2026?</a></h3>
+<p class="ed-home-card-summary">Renting in 2026 is shaped by different tenancy, rent-review and deposit rules in each UK nation.</p>
 </div>
 </article>
 </li>

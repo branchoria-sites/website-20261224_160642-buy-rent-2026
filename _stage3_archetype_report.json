@@ -92,6 +92,7 @@
       "educational": 0.0,
       "historical": 2.0999999999999996
     },
+    "site_plan_found": false,
     "source": "brief",
     "workflow_config_found": true
   }
